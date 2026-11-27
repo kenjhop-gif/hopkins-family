@@ -1,5 +1,5 @@
 // Offline support for the Hopkins Family app (used when hosted on its own site).
-const CACHE='hopkins-v1';
+const CACHE='hopkins-v2';
 const FILES=["./", "index.html", "data.json", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "favicon.png", "img/courier1856_sealers.jpg", "img/dn1939_roadwork.jpg", "img/et1880_auction.jpg", "img/et1881_gun_accident.jpg", "img/et1958_agnes.jpg", "img/et1964_accident.jpg", "img/et1964_obit.jpg", "img/fs1879_affidavit.jpg", "img/fs1879_docket.jpg", "img/hgs1882_horse.jpg", "img/pc1882_back.jpg", "img/pc1882_front.jpg", "img/tree_poster.jpg", "img/tree_poster_story.jpg"];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});

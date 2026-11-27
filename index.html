@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>Hopkins Family Tree</title>
+<script>try{var ap=localStorage.getItem('hf-appear')||'light';if(ap!=='auto')document.documentElement.dataset.theme=ap}catch(e){document.documentElement.dataset.theme='light'}</script>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0b63c5">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -337,10 +338,14 @@ const SCHEMES=[
  {k:'slate',n:'Slate',d:'Professional, low colour',sw:['#eceff3','#1f2937','#6b86a8','#b98a99']},
  {k:'warm',n:'Warm',d:'Soft and homely',sw:['#f4f1ec','#2f6b4f','#6d8fb3','#c8714f']},
  {k:'night',n:'Night',d:'Always dark',sw:['#0b1016','#6cb2ff','#6f9fe0','#e27fa5']}];
+let appear=store.get('hf-appear','light');
+function applyAppear(){const r=document.documentElement;if(appear==='auto')delete r.dataset.theme;else r.dataset.theme=appear;const dark=appear==='dark'||(appear==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches)||scheme==='night';const m=document.querySelector('meta[name=theme-color]');if(m)m.content=dark?'#0f141b':'#ffffff'}
 let scheme=store.get('hf-scheme','classic'),avStyle=store.get('hf-avatar','sil'),homeId=store.get('hf-home','');
-const applyScheme=()=>{document.documentElement.dataset.scheme=scheme};applyScheme();
+const applyScheme=()=>{document.documentElement.dataset.scheme=scheme;applyAppear()};applyScheme();
 function openSettings(){
   $('setBody').innerHTML=`<button class="x" id="sx" aria-label="Close" style="position:relative;float:right;right:0;top:0">${ic('x')}</button><h2>Settings</h2>
+  <h3 style="font-size:15px;margin:6px 0 10px">Light or dark</h3>
+  <div class="opts">${[['light','Light'],['dark','Dark'],['auto','Match my phone']].map(([k,l])=>`<button data-ap="${k}" class="${appear===k?'on':''}">${l}</button>`).join('')}</div>
   <h3 style="font-size:15px;margin:6px 0 10px">Colour scheme</h3>
   <div class="schemes">${SCHEMES.map(s=>`<button class="sch ${s.k===scheme?'on':''}" data-s="${s.k}"><span class="sw">${s.sw.map(c=>`<span style="background:${c}"></span>`).join('')}</span><b>${s.n}</b><small>${s.d}</small></button>`).join('')}</div>
   <h3 style="font-size:15px;margin:6px 0 10px">People without a photo show</h3>
@@ -352,6 +357,7 @@ function openSettings(){
   $('ovSet').classList.add('on');
   $('sx').onclick=()=>$('ovSet').classList.remove('on');
   $('setBody').querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{scheme=b.dataset.s;store.set('hf-scheme',scheme);applyScheme();openSettings()});
+  $('setBody').querySelectorAll('[data-ap]').forEach(b=>b.onclick=()=>{appear=b.dataset.ap;store.set('hf-appear',appear);applyAppear();openSettings()});
   $('setBody').querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{avStyle=b.dataset.a;store.set('hf-avatar',avStyle);redraw();openSettings()});
   const rh=$('rh');if(rh)rh.onclick=()=>{homeId='';store.set('hf-home','');openSettings()};
 }
