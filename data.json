@@ -1,0 +1,3740 @@
+{
+ "captions": {
+  "tree_poster_story.jpg": {
+   "alt": "The Hopkins family tree",
+   "caption": "The family tree at a glance. Solid blue lines are proven by a record; dashed red lines are leads."
+  },
+  "courier1856_sealers.jpg": {
+   "alt": "Sealers from the South-Side of Trinity Bay, Spring 1856",
+   "caption": "\"Sealers from the South-Side of Trinity Bay, Spring 1856\", with the Apollo under William Hopkins and three more Hopkins masters. The Courier (St. John's), 22 March 1856, page 3. Memorial University Digital Archives Initiative."
+  },
+  "et1881_gun_accident.jpg": {
+   "alt": "An accident off Heart's Content, March 1881",
+   "caption": "\"An accident occurred off Heart's Content on Monday last. A man named John Hopkins was out seal-hunting; his gun burst shattering his hand severely.\" Reprinted from the Harbor Grace Standard in The Evening Telegram (St. John's), 29 March 1881, page 1. Memorial University Digital Archives Initiative."
+  },
+  "pc1882_front.jpg": {
+   "alt": "Postcard to Mr John Hopkins, Heart's Content, 1882 (front)",
+   "caption": "Postal card from London to Mr John Hopkins, Heart's Content, postmarked 23 May 1882 and received at Heart's Content in June 1882. Family collection."
+  },
+  "pc1882_back.jpg": {
+   "alt": "Postcard to Mr John Hopkins, 1882 (back)",
+   "caption": "Davies, Turner & Co. advise that \"one parcel Arm Socket\" from A. J. Stump of London is on its way by the steamer Phoenician, 23 May 1882. Family collection."
+  },
+  "fs1879_affidavit.jpg": {
+   "alt": "George Hopkins's affidavit, 25 April 1879",
+   "caption": "George Hopkins's affidavit, sworn at Heart's Content on 25 April 1879, naming William's widow \"Maryann\" and seven children. His mark is at the bottom right, beside Richard A. Penney's signature. Supreme Court of Newfoundland, estate of William Hopkins, 1880 file no. 252 (FamilySearch, film 008301630, image 595)."
+  },
+  "fs1879_docket.jpg": {
+   "alt": "The court docket for William's estate",
+   "caption": "The back of Gibb's petition. Left: \"Let Admon be granted to the widow Mary Hannah Hopkins on giving the usual security\", May 3/79. Right, written later: administration granted to Hugh M. Gibb, Sept 15th 1880. (FamilySearch, film 008301630, image 604.)"
+  },
+  "et1880_auction.jpg": {
+   "alt": "The auction notice, Evening Telegram, 12 November 1880",
+   "caption": "The auction notice for William's house, stable, store, stage and land. The Evening Telegram (St. John's), Friday 12 November 1880, page 1."
+  },
+  "hgs1882_horse.jpg": {
+   "alt": "The horse case, 1882",
+   "caption": "\"R. M. Gibb, St. John's (per Robert Cranford, Greens Harbor, Trinity Bay) vs. Abraham Collins\": John Hopkins, \"a son of the deceased\", proves the horse was his own. Harbor Grace Standard, 4 March 1882. Memorial University Digital Archives Initiative."
+  },
+  "dn1939_roadwork.jpg": {
+   "alt": "Green's Harbour Asks Road Work, 1939",
+   "caption": "\"Green's Harbour Asks Road Work\", signed by the Citizens of Green's Harbour, including Albert Hopkins and John Hopkins Jr. (right column, near the bottom). The Daily News (St. John's), 3 August 1939, page 5. Memorial University Digital Archives Initiative."
+  },
+  "et1958_agnes.jpg": {
+   "alt": "Mrs. Albert Hopkins home from the Sanatorium",
+   "caption": "From the Green's Harbour news column. The Evening Telegram, 12 April 1958. Memorial University Digital Archives Initiative."
+  },
+  "et1964_accident.jpg": {
+   "alt": "Jumps from truck, man, 66, killed",
+   "caption": "\"Jumps from truck, man, 66, killed.\" The Evening Telegram, 22 September 1964, page 4. Memorial University Digital Archives Initiative."
+  },
+  "et1964_obit.jpg": {
+   "alt": "Obituary of Albert Hopkins",
+   "caption": "Albert's obituary. The Evening Telegram, 9 October 1964. Memorial University Digital Archives Initiative. His photo in uniform is on his Find a Grave memorial."
+  }
+ },
+ "updated": "26 Nov 2026",
+ "root": "RIC",
+ "ken": "KE",
+ "people": [
+  {
+   "id": "W4",
+   "name": "William Hopkins",
+   "surname": "Hopkins",
+   "sex": "M",
+   "living": false,
+   "direct": true,
+   "relation": "3x great-grandfather",
+   "famc": [
+    "FE5"
+   ],
+   "fams": [
+    "F4",
+    "F5"
+   ],
+   "born": 1830,
+   "died": 1879,
+   "events": {
+    "birt": {
+     "date": "about 1830",
+     "place": "Heart's Content, Trinity Bay, Newfoundland",
+     "note": "",
+     "url": "",
+     "status": ""
+    },
+    "buri": {
+     "date": "23 Feb 1879",
+     "place": "Green's Harbour, Trinity Bay, Newfoundland",
+     "note": "Buried Green's Harbour Methodist, aged 49",
+     "url": "https://ngb.chebucto.org/Parish/tb/grn-hbr-meth-bur-1874-1913-tb.shtml",
+     "status": "v"
+    }
+   },
+   "summary": "Planter/fisherman. Died Feb 1879, intestate; estate file 1880 no. 252. Parents NOT proven: not a son of John Hopkins d. 1852 (1853 estate file). Best lead John & Elizabeth Hopkins of Heart's Content; do not add parents yet.",
+   "known_as": "Planter and fisherman of Heart's Content and Green's Harbour",
+   "work": [
+    "Planter and fisherman {v}",
+    "Possibly master of the sealing brig *Apollo*, 1856 {s}",
+    "Possibly rebuilt the brig *Native* at Hopkins' dock, 1852 {s}"
+   ],
+   "death": "Died in or about February 1879, aged 49, with no will {v}. The cause is unknown: no death notice appeared in the St. John's or Harbour Grace papers, and Newfoundland kept no civil death records until 1891. Buried 23 Feb 1879 at Green's Harbour by the Methodist minister George Paine {v}. A mid-winter death, before sealing and fishing began, points to illness or an accident rather than loss at sea {l}.",
+   "story": [
+    "## Heart's Content",
+    "Born at Heart's Content about 1830, William grew up in a harbour of shipwrights, sealers and merchants, many of them his kin. In 1850 he gave to the Church Society in his own name, and in 1855 to the Patriotic Fund for the Crimean War, alongside many Hopkins, Rowes and Warrens {v}.",
+    "In March 1856 a William Hopkins was master of the sealing brig *Apollo*, 133 tons and 49 men, sailing from Heart's Content for W. & H. Thomas & Co. {s}. Our William would have been about 26. In 1852 a William Hopkins also rebuilt the brig *Native* at Hopkins' dock {s}.",
+    "{img:courier1856_sealers.jpg|Sealers from the South-Side of Trinity Bay, 1856}",
+    "## Two marriages",
+    "His **first wife** was **Levinia Rowe**, the mother of John Thomas and the ancestor of the Green's Harbour family. They married about 1850 {s}. Their children were Emma (about 1850), Leah (about 1854), **John Thomas** (about 1860), Cecilia (about 1861) and probably Archibald (about 1866) {v}. Levinia died about 1870, when John Thomas was about nine {l}. No burial survives, because the Heart's Content registers for those years are lost.",
+    "Between about 1864 and 1871 William moved the family across the isthmus to **Green's Harbour** {v}. There he built up a dwelling house and stable, a store with a fishing stage, boats and fishing gear, and about six acres of fenced land, half of it cultivated {v}.",
+    "His **second wife** was the widow **Mary Hannah (Butler) Martin** of Port de Grave. They married at New Harbour on 24 Jan 1873 {v}. She brought her daughter Velina Martin, born 1860, and they had two children of their own: Ethel Minnie (17 Dec 1873) and James Benjamin Butler (baptised 13 May 1877) {v}.",
+    "## His death, February 1879",
+    "William died in or about February 1879, aged 49, with no will {v}. He was buried at Green's Harbour on 23 Feb 1879 {v}. His was one of only two burials in the village that whole year, so there was no epidemic {l}.",
+    "He left Mary Hannah, their two little ones, and the children of his first marriage: **seven children in all**, two over 21 and five under {v}. The adults were Emma, married to James Reid since 1872, and probably Leah. John Thomas, about 18, was one of the minors {l}.",
+    "## The merchant's petition",
+    "On 19 Apr 1879, less than two months after the burial, the St. John's merchant **Hugh M. Gibb** of H. M. Gibb & Co. petitioned the Supreme Court {v}. He said William owed the firm \"three hundred dollars and upwards for goods sold and delivered\", that the house, premises, boats and gear were worth no more than $800, and that William had left \"a widow but, as petitioner believes, no children\" {v}.",
+    "Gibb also said \"a considerable quantity of goods supplied by the said firm\" was in the widow's hands {v}. That was almost certainly the spring supply of salt, food and gear William had taken on credit for the coming season. He died before he could catch any fish to pay for it {l}.",
+    "## George speaks for the children",
+    "On 25 Apr 1879 **George Hopkins** of Heart's Content, probably William's brother {l}, swore an affidavit that William left a widow \"and seven children, two of whom are now over the age of 21 years, the other five are minors\" {v}. The clerk had first copied Gibb's words \"but no children\". They are **struck through** on the page. George could not write, so he signed with his mark {v}.",
+    "{img:fs1879_affidavit.jpg|George Hopkins's affidavit, 25 April 1879}",
+    "## The widow's administration",
+    "On 3 May 1879 the court ordered: \"Let admon be granted to the widow Mary Hannah Hopkins on giving the usual security\" {v}. So Mary Hannah was first given the right to settle the estate.",
+    "To act, she had to post a bond backed by men willing to stand surety. With five children and an estate already in debt to the merchant, she could hardly find them {l}. Sixteen months later, on 15 Sep 1880, the court granted administration instead to **Hugh M. Gibb, a creditor** {v}. Gibb swore the oath that day and valued the estate under $850 {v}.",
+    "{img:fs1879_docket.jpg|The court docket for William's estate}",
+    "## The auction, November 1880",
+    "Gibb advertised the \"Insolvent Estate of William Hopkins\" in *The Newfoundlander* and *The Evening Telegram* {v}. The notice, headed \"Desirable Investment in Trinity Bay\", offered the dwelling house and stable, the store with its stage, and six acres \"suitable either for carrying on a general fishing trade, or for Agricultural purposes\" {v}. The sale was set for **26 Nov 1880**, \"unless previously disposed of by private sale\" {v}.",
+    "{img:et1880_auction.jpg|The auction notice, Evening Telegram, 12 November 1880}",
+    "The sale did not go ahead on the 26th. From that day the advertisement was headed **\"POSTPONED SALE\"**, and it moved the auction to **Monday 6 Dec 1880**, at one o'clock in the Commercial Sale-Room in St. John's, still \"unless previously disposed of by private sale\" {v}. Buyers were to apply to Hugh M. Gibb, administrator, or to the brokers W. H. Mare, Son & Co. {v}. The notice ran in sixteen issues of the *Telegram*, from 12 Nov to 4 Dec, and then stopped, so the property was most likely sold on 6 Dec or privately just before {l}. So William's home was most likely sold in a sale-room in St. John's, a long way from Green's Harbour.",
+    "No newspaper from 1880 to 1883 names the buyer {v}. One lead is that Gibb's agent at Green's Harbour was **Robert Cranford**, and William's daughter Cecilia married a Cranford in 1881, but no record shows that the family or an in-law bought it {l}. The buyer, the price and the exact boundaries should be in the conveyance from Hugh M. Gibb at the Registry of Deeds in St. John's. No record shows whether anything was left for the widow and children after the debt and court costs.",
+    "## A hard winter in Trinity Bay",
+    "The same fortnight that William's house was being sold, **diphtheria** was sweeping Heart's Content, the harbour he had grown up in. On 4 Dec 1880 the *Harbor Grace Standard* reported the disease \"raging with great violence\". Twelve children had died, most of them within a day or two of falling ill, and there were more than twenty new cases {v}. Among the dead was **Catherine Hopkins, aged 6**. Her parents are not named, so it is not known how she was related to William {v}. Diphtheria, a throat infection that could suffocate a child in days, was one of the most feared diseases of the time; there was no antitoxin until the 1890s.",
+    "## The land",
+    "Much outport land in Newfoundland was held simply by long occupation, without any grant or deed. No Crown grant or licence to any Hopkins at Green's Harbour appears in the Crown Lands indexes that are online {v}. William's neighbours who do appear include John Brace and William Cole Brace (1864), William Harman (1866), William Harnum and Francis Howell (1867), and Lin and Ebenezer Marsh (1872) {v}. The online indexes do not cover 1884 to 1929, when John Thomas and Albert would have taken up land, so any later family grant would have to be found in person at the Crown Lands Registry {v}.",
+    "## Afterwards",
+    "Mary Hannah is not found after 1880. Her daughter Ethel Minnie went to Chelsea, Massachusetts, in 1887 at 13, and Velina was there too, so Mary Hannah very likely went with them {l}.",
+    "John Thomas stayed at Green's Harbour. In 1882, at about 21, Gibb sued a neighbour over a horse that John had sold, claiming it for the estate. John stood up in court, proved the horse was his own, and Gibb withdrew the case {v}.",
+    "{img:hgs1882_horse.jpg|The horse case, 1882}",
+    "## His parents",
+    "His parents are not proven. The best lead is John and Elizabeth Hopkins of Heart's Content, the parents of George {l}. He was **not** a son of the John Hopkins who died in 1852, whose widow's petition names seven children without him {x}."
+   ],
+   "sources": [
+    [
+     "v",
+     "Burial, Green's Harbour Methodist, 23 Feb 1879, aged 49",
+     "https://ngb.chebucto.org/Parish/tb/grn-hbr-meth-bur-1874-1913-tb.shtml"
+    ],
+    [
+     "v",
+     "Marriage to Mary Hannah Martin, New Harbour, 24 Jan 1873",
+     "https://www.familysearch.org/ark:/61903/1:1:QK9T-PVLH"
+    ],
+    [
+     "v",
+     "Church Society list, Heart's Content, 1850",
+     "https://ngb.chebucto.org/Church_Rpt/hearts-content-1850-tb.shtml"
+    ],
+    [
+     "v",
+     "Lovell's Province of Newfoundland Directory, 1871: \"William, of Green's Harbour\"",
+     "https://www.canadiana.ca/view/oocihm.8_00111_1"
+    ],
+    [
+     "v",
+     "Supreme Court estate file 1880 no. 252, Green Harbour (FamilySearch film 008301630, images 591-606): Gibb's petition (600-602), citation (597-599), George's affidavit (595), docket (604), administrator's oath (592)",
+     ""
+    ],
+    [
+     "v",
+     "Auction notice, The Evening Telegram, 12 Nov 1880, p. 1; The Newfoundlander, 16 Nov - 10 Dec 1880",
+     ""
+    ],
+    [
+     "v",
+     "Horse case, District Court, 27 Feb 1882: Harbor Grace Standard, 4 Mar 1882",
+     ""
+    ],
+    [
+     "v",
+     "\"Postponed Sale\", Evening Telegram, 26 Nov 1880, p. 1",
+     "https://collections.mun.ca/digital/collection/telegram18/id/23833"
+    ],
+    [
+     "v",
+     "\"Postponed Sale\", Evening Telegram, 4 Dec 1880, p. 1 (last appearance)",
+     "https://collections.mun.ca/digital/collection/telegram18/id/23863"
+    ],
+    [
+     "v",
+     "Gibb's creditors' notice, The Newfoundlander, to 10 Dec 1880",
+     "https://collections.mun.ca/digital/collection/newfoundland/id/22284"
+    ],
+    [
+     "v",
+     "Diphtheria at Heart's Content, Harbor Grace Standard, 4 Dec 1880",
+     "https://collections.mun.ca/digital/collection/hgstandard/id/5645"
+    ],
+    [
+     "v",
+     "Crown Lands registry indexes (NGB)",
+     "https://ngb.chebucto.org/Legal-Documents/1registry-idx.shtml"
+    ],
+    [
+     "s",
+     "Master of the Apollo: The Courier, 22 Mar 1856; Morning Post, 20 Mar 1856",
+     "https://collections.mun.ca/digital/collection/morncourier/id/6160"
+    ]
+   ],
+   "media": [
+    "courier1856_sealers.jpg",
+    "fs1879_affidavit.jpg",
+    "fs1879_docket.jpg",
+    "et1880_auction.jpg",
+    "hgs1882_horse.jpg"
+   ],
+   "chapters": [
+    7,
+    9
+   ],
+   "lead": false,
+   "line": true
+  },
+  {
+   "id": "LR",
+   "name": "Levinia Rowe",
+   "surname": "Rowe",
+   "sex": "F",
+   "living": false,
+   "direct": true,
+   "relation": "3x great-grandmother",
+   "famc": [],
+   "fams": [
+    "F4"
+   ],
+   "born": 1830,
+   "died": 1870,
+   "events": {
+    "birt": {
+     "date": "about 1830",
+     "place": "Heart's Content, Trinity Bay, Newfoundland",
+     "note": "",
+     "url": "",
+     "status": ""
+    },
+    "deat": {
+     "date": "about 1870",
+     "place": "Trinity Bay, Newfoundland",
+     "note": "",
+     "url": "",
+     "status": ""
+    }
+   },
+   "summary": "Strong lead for maiden name ROWE (FamilySearch tree L25Z-HDG, unsourced; \"Levina Hopkins\" Rowe baptised Green's Harbour 1872). Marriage and burial not found. Parents unknown; do not add.",
+   "known_as": "The ancestor the family remembered",
+   "work": [],
+   "death": "Died about 1870, aged about 40. Cause, place and burial unknown; the Heart's Content registers for her lifetime are lost {l}.",
+   "story": [
+    "Levinia has left the fewest records and the deepest mark. Her maiden name **Rowe** comes from an unsourced online tree {s}, supported by a Rowe baby baptised at Green's Harbour in 1872 as \"Levina Hopkins Rowe\".",
+    "She was very likely from one of the Heart's Content Rowe shipbuilding families {l}. She was mother of at least Emma, Leah, John Thomas, Cecilia and probably Archibald {v}.",
+    "Her name carried on: her son John Thomas named daughters Mary Lavinia (1888) and Lavinia (1895), and her great-granddaughter was Winnie Levinia (1942-1947) {v}."
+   ],
+   "sources": [
+    [
+     "s",
+     "\"Levina Hopkins Rowe\" baptism, 7 Feb 1872",
+     "https://ngb.chebucto.org/Vstats/pre-1891-bay-roberts-meth-bap-1867-1886-p-53-83-pdg.shtml"
+    ],
+    [
+     "l",
+     "FamilySearch tree L25Z-HDG (unsourced)",
+     ""
+    ]
+   ],
+   "media": [],
+   "chapters": [
+    8
+   ],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "MH",
+   "name": "Mary Hannah Butler",
+   "surname": "Butler",
+   "sex": "F",
+   "living": false,
+   "direct": false,
+   "relation": "second wife of Ken's 3x great-grandfather",
+   "famc": [],
+   "fams": [
+    "F1",
+    "F5"
+   ],
+   "born": 1837,
+   "died": null,
+   "events": {
+    "birt": {
+     "date": "2 Jun 1837",
+     "place": "Port de Grave, Conception Bay, Newfoundland",
+     "note": "Bap. Port de Grave Methodist, dau. of John & Mary Butler",
+     "url": "https://ngb.chebucto.org/Vstats/pre-1891-bay-roberts-meth-bap-1836-1851-p-1-24-pdg.shtml",
+     "status": "v"
+    }
+   },
+   "summary": "Married 1st William Martin 1856, 2nd William Hopkins 1873. Not found after 1880; may have gone to Chelsea, Massachusetts.",
+   "known_as": "William's second wife, stepmother to his children",
+   "work": [],
+   "death": "Not found after 1880. She very likely went to Massachusetts with her daughters, perhaps remarrying {l}.",
+   "story": [
+    "Born 2 June 1837 at Port de Grave, daughter of John and Mary Butler, Methodists {v}. At 19 she married William Martin, and their daughter Velina was born in 1860 {v}.",
+    "Widowed young, she married William Hopkins in 1873 and moved to Green's Harbour, taking on five stepchildren {v}. She had Ethel Minnie (1873) and James Benjamin Butler (1877) {v}.",
+    "Widowed again in 1879 at about 41, the court first gave her the estate, but she could not find men to stand security, and it went to the merchant {v}. The house was auctioned in November 1880 {v}."
+   ],
+   "sources": [
+    [
+     "v",
+     "Baptism, Port de Grave Methodist",
+     "https://ngb.chebucto.org/Vstats/pre-1891-bay-roberts-meth-bap-1836-1851-p-1-24-pdg.shtml"
+    ],
+    [
+     "v",
+     "First marriage, 11 Dec 1856",
+     "https://www.familysearch.org/ark:/61903/1:1:QK9T-FF2N"
+    ],
+    [
+     "v",
+     "Court docket, 3 May 1879",
+     ""
+    ]
+   ],
+   "media": [
+    "fs1879_docket.jpg"
+   ],
+   "chapters": [
+    10
+   ],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "WM",
+   "name": "William Martin",
+   "surname": "Martin",
+   "sex": "M",
+   "living": false,
+   "direct": false,
+   "relation": "first husband of Mary Hannah",
+   "famc": [],
+   "fams": [
+    "F1"
+   ],
+   "born": null,
+   "died": 1860,
+   "events": {
+    "deat": {
+     "date": "between 1860 and 1873",
+     "place": "Newfoundland",
+     "note": "",
+     "url": "",
+     "status": ""
+    }
+   },
+   "summary": "First husband of Mary Hannah Butler.",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [],
+   "sources": [],
+   "media": [],
+   "chapters": [],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "VM",
+   "name": "Velina Martin",
+   "surname": "Martin",
+   "sex": "F",
+   "living": false,
+   "direct": false,
+   "relation": "stepdaughter of Ken's 3x great-grandfather",
+   "famc": [
+    "F1"
+   ],
+   "fams": [
+    "F2",
+    "F3"
+   ],
+   "born": 1860,
+   "died": 1912,
+   "events": {
+    "birt": {
+     "date": "29 Feb 1860",
+     "place": "Port de Grave, Conception Bay, Newfoundland",
+     "note": "",
+     "url": "",
+     "status": ""
+    },
+    "deat": {
+     "date": "12 May 1912",
+     "place": "Boston, Suffolk, Massachusetts, USA",
+     "note": "Death record names parents Wm Martin & Mary H. Butler",
+     "url": "https://www.familysearch.org/ark:/61903/1:1:N4QC-FB1",
+     "status": "v"
+    },
+    "buri": {
+     "date": "1912",
+     "place": "Garden Cemetery, Chelsea, Massachusetts, USA",
+     "note": "Find a Grave 199128701",
+     "url": "",
+     "status": "v"
+    }
+   },
+   "summary": "Stepdaughter of William Hopkins from 1873.",
+   "known_as": "William's stepdaughter, who made a life in Boston",
+   "work": [],
+   "death": "Died 12 May 1912 in Boston, aged 52, of cancer of the uterus {s}. Buried at Garden Cemetery, Chelsea, Massachusetts {v}.",
+   "story": [
+    "Born on leap day, 29 Feb 1860, at Port de Grave {v}. She became William's stepdaughter at 13.",
+    "She married John C. Moore; their son William was born in Newfoundland about 1884, and by 1890 they were in Massachusetts {v}. John died in 1893, the year their daughter Ethel May was born at Chelsea {v}.",
+    "She then made a life with Fred M. Wilband of Saint John, New Brunswick, living with him by 1900 and formally marrying him in 1907 {v}."
+   ],
+   "sources": [
+    [
+     "v",
+     "Death record naming her parents",
+     "https://www.familysearch.org/ark:/61903/1:1:N4QC-FB1"
+    ],
+    [
+     "v",
+     "Marriage to Frederick Wilband, 1907",
+     "https://www.familysearch.org/ark:/61903/1:1:N4XV-9T7"
+    ],
+    [
+     "v",
+     "Find a Grave 199128701",
+     "https://www.findagrave.com/memorial/199128701/velina-wilband"
+    ]
+   ],
+   "media": [],
+   "chapters": [
+    10
+   ],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "JCM",
+   "name": "John C. Moore",
+   "surname": "Moore",
+   "sex": "M",
+   "living": false,
+   "direct": false,
+   "relation": "first husband of Velina",
+   "famc": [],
+   "fams": [
+    "F2"
+   ],
+   "born": 1860,
+   "died": 1893,
+   "events": {
+    "birt": {
+     "date": "about 1860",
+     "place": "",
+     "note": "",
+     "url": "",
+     "status": ""
+    },
+    "deat": {
+     "date": "1893",
+     "place": "",
+     "note": "",
+     "url": "",
+     "status": ""
+    }
+   },
+   "summary": "First husband of Velina Martin.",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [],
+   "sources": [],
+   "media": [],
+   "chapters": [],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "FW",
+   "name": "Frederick Miles Wilband",
+   "surname": "Wilband",
+   "sex": "M",
+   "living": false,
+   "direct": false,
+   "relation": "second husband of Velina",
+   "famc": [],
+   "fams": [
+    "F3"
+   ],
+   "born": 1860,
+   "died": null,
+   "events": {
+    "birt": {
+     "date": "1860",
+     "place": "Saint John, New Brunswick, Canada",
+     "note": "",
+     "url": "",
+     "status": ""
+    }
+   },
+   "summary": "Married Velina (Martin) Moore 24 Feb 1907. https://www.familysearch.org/ark:/61903/1:1:N4XV-9T7",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [],
+   "sources": [],
+   "media": [],
+   "chapters": [],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "EM",
+   "name": "Emma Hopkins",
+   "surname": "Hopkins",
+   "sex": "F",
+   "living": false,
+   "direct": false,
+   "relation": "2x great-grandaunt",
+   "famc": [
+    "F4"
+   ],
+   "fams": [
+    "F6"
+   ],
+   "born": 1850,
+   "died": 1915,
+   "events": {
+    "birt": {
+     "date": "about 1850",
+     "place": "Heart's Content, Trinity Bay, Newfoundland",
+     "note": "",
+     "url": "",
+     "status": ""
+    },
+    "deat": {
+     "date": "16 Aug 1915",
+     "place": "Green's Harbour, Trinity Bay, Newfoundland",
+     "note": "\"Heart trouble\", aged 65",
+     "url": "https://ngb.chebucto.org/Parish/tb/grn-hbr-meth-bur-1913-1934-tb.shtml",
+     "status": "v"
+    }
+   },
+   "summary": "",
+   "known_as": "William's eldest daughter",
+   "work": [],
+   "death": "Died 16 Aug 1915 at Green's Harbour of \"heart trouble\", aged 65, ten months after her husband. Attended by Dr. Tait {v}.",
+   "story": [
+    "Emma married **James Reid** of Old Perlican at New Harbour in November 1872 {v}. In April 1879 the constable served the court papers on her as \"Emma Read\" {v}. She and James raised a family at Green's Harbour, including Archibald George Reid (b. 1888) {v}."
+   ],
+   "sources": [
+    [
+     "v",
+     "Marriage, 28 Nov 1872",
+     "https://www.familysearch.org/ark:/61903/1:1:QK9T-PVL3"
+    ],
+    [
+     "v",
+     "Green's Harbour Methodist burials 1913-34",
+     "https://ngb.chebucto.org/Parish/tb/grn-hbr-meth-bur-1913-1934-tb.shtml"
+    ]
+   ],
+   "media": [],
+   "chapters": [
+    11
+   ],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "JR",
+   "name": "James Reid",
+   "surname": "Reid",
+   "sex": "M",
+   "living": false,
+   "direct": false,
+   "relation": "husband of Ken's 2x great-grandaunt",
+   "famc": [],
+   "fams": [
+    "F6"
+   ],
+   "born": 1849,
+   "died": 1914,
+   "events": {
+    "birt": {
+     "date": "about 1849",
+     "place": "Old Perlican, Trinity Bay, Newfoundland",
+     "note": "",
+     "url": "",
+     "status": ""
+    },
+    "deat": {
+     "date": "12 Oct 1914",
+     "place": "Green's Harbour, Trinity Bay, Newfoundland",
+     "note": "Pulmonary tuberculosis, aged 65",
+     "url": "",
+     "status": ""
+    }
+   },
+   "summary": "Also spelled Reed.",
+   "known_as": "",
+   "work": [],
+   "death": "Died 12 Oct 1914 at Green's Harbour of pulmonary tuberculosis, aged 65 {v}.",
+   "story": [],
+   "sources": [],
+   "media": [],
+   "chapters": [
+    11
+   ],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "LE",
+   "name": "Leah Hopkins",
+   "surname": "Hopkins",
+   "sex": "F",
+   "living": false,
+   "direct": false,
+   "relation": "2x great-grandaunt",
+   "famc": [
+    "F4"
+   ],
+   "fams": [
+    "F7"
+   ],
+   "born": 1854,
+   "died": 1917,
+   "events": {
+    "birt": {
+     "date": "about 1854",
+     "place": "Heart's Content, Trinity Bay, Newfoundland",
+     "note": "",
+     "url": "",
+     "status": ""
+    },
+    "deat": {
+     "date": "1917",
+     "place": "",
+     "note": "",
+     "url": "",
+     "status": ""
+    }
+   },
+   "summary": "",
+   "known_as": "Married the week of the auction",
+   "work": [],
+   "death": "",
+   "story": [
+    "Leah married **John Reed** at Green's Harbour on 20 Nov 1880, six days before her late father's house was auctioned {v}. Their son, born the next September, was named William James, very likely for her father {v}. She died in 1917."
+   ],
+   "sources": [
+    [
+     "v",
+     "Marriage, 20 Nov 1880",
+     "https://ngb.chebucto.org/Vstats/pre-1891-greens-hbr-ang-mar-1874-1890-p-22-33-tb.shtml"
+    ]
+   ],
+   "media": [],
+   "chapters": [
+    11
+   ],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "JRE",
+   "name": "John Reed",
+   "surname": "Reed",
+   "sex": "M",
+   "living": false,
+   "direct": false,
+   "relation": "husband of Ken's 2x great-grandaunt",
+   "famc": [],
+   "fams": [
+    "F7"
+   ],
+   "born": null,
+   "died": null,
+   "events": {},
+   "summary": "Also spelled Reid.",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [],
+   "sources": [],
+   "media": [],
+   "chapters": [],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "JT",
+   "name": "John Thomas Hopkins",
+   "surname": "Hopkins",
+   "sex": "M",
+   "living": false,
+   "direct": true,
+   "relation": "2x great-grandfather",
+   "famc": [
+    "F4"
+   ],
+   "fams": [
+    "F10"
+   ],
+   "born": 1861,
+   "died": 1938,
+   "events": {
+    "birt": {
+     "date": "May 1861",
+     "place": "Heart's Content, Trinity Bay, Newfoundland",
+     "note": "1921 census. 1889 voters list: \"John, 28, born Heart's Content, father William Hopkins\"",
+     "url": "https://ngb.chebucto.org/Lists/89vl-greens-hr-tb.shtml",
+     "status": "v"
+    },
+    "deat": {
+     "date": "14 Apr 1938",
+     "place": "Green's Harbour, Trinity Bay, Newfoundland",
+     "note": "Govt death register 1938-41, entry 31, aged 77",
+     "url": "https://www.familysearch.org/ark:/61903/1:1:QKQF-874G",
+     "status": "v"
+    },
+    "buri": {
+     "date": "1938",
+     "place": "United Church Cemetery, Green's Harbour, Newfoundland",
+     "note": "Headstone reads 1859-1939",
+     "url": "",
+     "status": ""
+    }
+   },
+   "summary": "Fisherman and carpenter.",
+   "known_as": "Fisherman, carpenter and schooner master of Green's Harbour",
+   "work": [
+    "Fisherman and carpenter {v}",
+    "Master of the schooner *Water Lilly*, 1905-1909, and the *Ocean Bride*, 1909 {s}"
+   ],
+   "death": "Died 14 Apr 1938 at Green's Harbour, aged 77 {v}. Buried at the United Church Cemetery, Green's Harbour; the headstone reads 1859-1939, but the death register is the better source.",
+   "story": [
+    "Born at Heart's Content in May 1861 {v}, John Thomas lost his mother at about 9 and his father at about 18, and at 19 saw the family home sold at auction.",
+    "In 1882, about 21, he stood up in court at Harbour Grace when the merchant Hugh Gibb sued over a horse John had sold. John proved the horse was his own, and Gibb lost {v}.",
+    "The 1889 voters list records him as \"John, 28, born Heart's Content, father William Hopkins\", the record that proves the line back to William {v}.",
+    "He married **Maria McKenny** of Henley Harbour, Labrador, about 1887, very likely after meeting her on the summer Labrador fishery {s}.",
+    "From 1905 to 1909 a John Hopkins of Green's Harbour was master of the schooner *Water Lilly*, carrying lumber, shingles and supplies to and from St. John's {s}. In old age he lived with both sons' families in one house, still head of the household at 75 {v}."
+   ],
+   "sources": [
+    [
+     "v",
+     "1889 voters list, Green's Harbour",
+     "https://ngb.chebucto.org/Lists/89vl-greens-hr-tb.shtml"
+    ],
+    [
+     "v",
+     "Death register 1938-41, entry 31",
+     "https://www.familysearch.org/ark:/61903/1:1:QKQF-874G"
+    ],
+    [
+     "v",
+     "The horse case, Harbor Grace Standard, 4 Mar 1882",
+     "https://collections.mun.ca/digital/collection/hgstandard/id/4633"
+    ],
+    [
+     "s",
+     "Water Lilly: Daily News, 20 Nov 1905; Evening Telegram, 23 Nov 1905",
+     ""
+    ]
+   ],
+   "media": [
+    "hgs1882_horse.jpg"
+   ],
+   "chapters": [
+    12
+   ],
+   "lead": false,
+   "line": true
+  },
+  {
+   "id": "CE",
+   "name": "Cecilia Hopkins",
+   "surname": "Hopkins",
+   "sex": "F",
+   "living": false,
+   "direct": false,
+   "relation": "2x great-grandaunt",
+   "famc": [
+    "F4"
+   ],
+   "fams": [
+    "F8"
+   ],
+   "born": 1861,
+   "died": 1912,
+   "events": {
+    "birt": {
+     "date": "about 1861",
+     "place": "Heart's Content, Trinity Bay, Newfoundland",
+     "note": "",
+     "url": "",
+     "status": ""
+    },
+    "deat": {
+     "date": "1912",
+     "place": "",
+     "note": "",
+     "url": "",
+     "status": ""
+    }
+   },
+   "summary": "\"Cisley\". Marriage record proven; that she is William's daughter is a strong lead (age fits 1879 minors).",
+   "known_as": "\"Cisley\"",
+   "work": [],
+   "death": "",
+   "story": [
+    "About 18 when her father died. In 1877 she witnessed a Rowe wedding at Green's Harbour, and in July 1881 she married **James Cranford** at New Harbour {v}. That she was William's daughter is a strong lead {s}. She died in 1912."
+   ],
+   "sources": [
+    [
+     "v",
+     "Marriage, 30 Jul 1881",
+     "https://www.familysearch.org/ark:/61903/1:1:QK9T-5385"
+    ]
+   ],
+   "media": [],
+   "chapters": [
+    11
+   ],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "JC",
+   "name": "James Cranford",
+   "surname": "Cranford",
+   "sex": "M",
+   "living": false,
+   "direct": false,
+   "relation": "husband of Ken's 2x great-grandaunt",
+   "famc": [],
+   "fams": [
+    "F8"
+   ],
+   "born": null,
+   "died": null,
+   "events": {},
+   "summary": "",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [],
+   "sources": [],
+   "media": [],
+   "chapters": [],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "ET",
+   "name": "Ethel Minnie Hopkins",
+   "surname": "Hopkins",
+   "sex": "F",
+   "living": false,
+   "direct": false,
+   "relation": "2x great-grandaunt (half)",
+   "famc": [
+    "F5"
+   ],
+   "fams": [
+    "F9"
+   ],
+   "born": 1873,
+   "died": 1957,
+   "events": {
+    "birt": {
+     "date": "17 Dec 1873",
+     "place": "Green's Harbour, Trinity Bay, Newfoundland",
+     "note": "Bap. 12 Jul 1874",
+     "url": "https://www.familysearch.org/ark:/61903/1:1:QK9T-5W24",
+     "status": "v"
+    },
+    "deat": {
+     "date": "2 Feb 1957",
+     "place": "Massachusetts, USA",
+     "note": "Aged 83; Boston obituary index",
+     "url": "https://www.familysearch.org/ark:/61903/1:1:QPB4-CSR1",
+     "status": "v"
+    }
+   },
+   "summary": "Emigrated to Massachusetts 1887. Lived Chelsea, Boston, Somerville.",
+   "known_as": "William's daughter who went to Boston",
+   "work": [],
+   "death": "Died 2 Feb 1957 in Massachusetts, aged 83 {s}. Grave not yet found.",
+   "story": [
+    "Born 17 Dec 1873 at Green's Harbour {v}, she lost her father at 5 and her home at nearly 7. She emigrated to Massachusetts in 1887, aged 13 {s}.",
+    "As \"Minnie E. Hopkins\" she married **Frank Jones** at Chelsea on 27 Dec 1893; the record names her parents as William and Mary H. Butler {v}.",
+    "She named her children Leah May, Ethel Velina and William, after her half-sisters and her father {v}. The family lived in Chelsea, Boston and Somerville {s}."
+   ],
+   "sources": [
+    [
+     "v",
+     "Baptism, 12 Jul 1874",
+     "https://www.familysearch.org/ark:/61903/1:1:QK9T-5W24"
+    ],
+    [
+     "v",
+     "Marriage, Chelsea, 1893",
+     "https://www.familysearch.org/ark:/61903/1:1:FHCF-F36"
+    ],
+    [
+     "s",
+     "Boston obituary index, 1957",
+     "https://www.familysearch.org/ark:/61903/1:1:QPB4-CSR1"
+    ]
+   ],
+   "media": [],
+   "chapters": [
+    10
+   ],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "FJ",
+   "name": "Frank Jones",
+   "surname": "Jones",
+   "sex": "M",
+   "living": false,
+   "direct": false,
+   "relation": "husband of Ken's 2x great-grandaunt (half)",
+   "famc": [],
+   "fams": [
+    "F9"
+   ],
+   "born": 1873,
+   "died": null,
+   "events": {
+    "birt": {
+     "date": "about 1873",
+     "place": "",
+     "note": "",
+     "url": "",
+     "status": ""
+    }
+   },
+   "summary": "Son of William Jones & Leah Hines.",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [],
+   "sources": [],
+   "media": [],
+   "chapters": [],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "JB",
+   "name": "James Benjamin Butler Hopkins",
+   "surname": "Hopkins",
+   "sex": "M",
+   "living": false,
+   "direct": false,
+   "relation": "2x great-granduncle (half)",
+   "famc": [
+    "F5"
+   ],
+   "fams": [],
+   "born": 1877,
+   "died": null,
+   "events": {
+    "birt": {
+     "date": "1877",
+     "place": "Green's Harbour, Trinity Bay, Newfoundland",
+     "note": "Bap. 13 May 1877",
+     "url": "https://www.familysearch.org/ark:/61903/1:1:QK9T-PLZL",
+     "status": "v"
+    }
+   },
+   "summary": "Not found after baptism.",
+   "known_as": "William's youngest son",
+   "work": [],
+   "death": "",
+   "story": [
+    "Baptised 13 May 1877 at Green's Harbour, with his mother's maiden name as a middle name {v}. He was not yet 2 when his father died. Not found after his baptism {l}."
+   ],
+   "sources": [
+    [
+     "v",
+     "Baptism, 13 May 1877",
+     "https://www.familysearch.org/ark:/61903/1:1:QK9T-PLZL"
+    ]
+   ],
+   "media": [],
+   "chapters": [
+    10
+   ],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "MM",
+   "name": "Maria McKenny",
+   "surname": "McKenny",
+   "sex": "F",
+   "living": false,
+   "direct": true,
+   "relation": "2x great-grandmother",
+   "famc": [],
+   "fams": [
+    "F10"
+   ],
+   "born": 1861,
+   "died": 1939,
+   "events": {
+    "birt": {
+     "date": "22 Feb 1861",
+     "place": "Henley Harbour, Labrador, Newfoundland",
+     "note": "Battle Harbour CE baptisms, dau. of Edward & Mary McKenny",
+     "url": "https://ngb.chebucto.org/Vstats/pre-1891-battle-hr-ce-bap-1856-1861-v113-p-21-30-lab.shtml",
+     "status": "v"
+    },
+    "deat": {
+     "date": "about 1939",
+     "place": "Green's Harbour, Trinity Bay, Newfoundland",
+     "note": "Headstone 1857-1939; no death registration found",
+     "url": "",
+     "status": ""
+    }
+   },
+   "summary": "Strong lead for surname McKENNY (matches 1921 census birth Feb 1861 \"Hedley Hr., Lab.\"). Marriage not found. Parents not added.",
+   "known_as": "From Henley Harbour, Labrador",
+   "work": [],
+   "death": "Died about 1939 at Green's Harbour; headstone reads 1857-1939. No death registration found {l}.",
+   "story": [
+    "Born in February 1861 at Henley Harbour, on the Strait of Belle Isle, daughter of Edward and Mary McKenny {s}. She and John Thomas lost two daughters young: Mary Lavinia at 8 months and Cecilia at 15. She was named as next of kin when her son Albert served in the First World War {v}."
+   ],
+   "sources": [
+    [
+     "s",
+     "Battle Harbour baptism, 1861",
+     "https://ngb.chebucto.org/Vstats/pre-1891-battle-hr-ce-bap-1856-1861-v113-p-21-30-lab.shtml"
+    ]
+   ],
+   "media": [],
+   "chapters": [
+    12
+   ],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "ML",
+   "name": "Mary Lavinia Hopkins",
+   "surname": "Hopkins",
+   "sex": "F",
+   "living": false,
+   "direct": false,
+   "relation": "great-grandaunt",
+   "famc": [
+    "F10"
+   ],
+   "fams": [],
+   "born": 1888,
+   "died": 1889,
+   "events": {
+    "birt": {
+     "date": "12 Jul 1888",
+     "place": "Green's Harbour, Trinity Bay, Newfoundland",
+     "note": "",
+     "url": "https://www.familysearch.org/ark:/61903/1:1:QK9T-P81W",
+     "status": "v"
+    },
+    "deat": {
+     "date": "about Mar 1889",
+     "place": "Green's Harbour, Trinity Bay, Newfoundland",
+     "note": "Buried aged 8 months",
+     "url": "",
+     "status": ""
+    }
+   },
+   "summary": "",
+   "known_as": "",
+   "work": [],
+   "death": "Died at 8 months, about March 1889, at Green's Harbour. Cause not recorded {v}.",
+   "story": [],
+   "sources": [
+    [
+     "v",
+     "Baptism",
+     "https://www.familysearch.org/ark:/61903/1:1:QK9T-P81W"
+    ]
+   ],
+   "media": [],
+   "chapters": [],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "CE2",
+   "name": "Cecilia Hopkins",
+   "surname": "Hopkins",
+   "sex": "F",
+   "living": false,
+   "direct": false,
+   "relation": "great-grandaunt",
+   "famc": [
+    "F10"
+   ],
+   "fams": [],
+   "born": 1891,
+   "died": 1906,
+   "events": {
+    "birt": {
+     "date": "10 Aug 1891",
+     "place": "Green's Harbour, Trinity Bay, Newfoundland",
+     "note": "",
+     "url": "",
+     "status": ""
+    },
+    "deat": {
+     "date": "17 Sep 1906",
+     "place": "Green's Harbour, Trinity Bay, Newfoundland",
+     "note": "Aged 15",
+     "url": "https://www.familysearch.org/ark:/61903/1:1:QKQF-7LQN",
+     "status": "v"
+    }
+   },
+   "summary": "",
+   "known_as": "",
+   "work": [],
+   "death": "Died 17 Sep 1906 at Green's Harbour, aged 15. No cause recorded {v}.",
+   "story": [],
+   "sources": [
+    [
+     "v",
+     "Death register",
+     "https://www.familysearch.org/ark:/61903/1:1:QKQF-7LQN"
+    ]
+   ],
+   "media": [],
+   "chapters": [],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "LV",
+   "name": "Lavinia Hopkins",
+   "surname": "Hopkins",
+   "sex": "F",
+   "living": false,
+   "direct": false,
+   "relation": "great-grandaunt",
+   "famc": [
+    "F10"
+   ],
+   "fams": [
+    "F11"
+   ],
+   "born": 1895,
+   "died": 1987,
+   "events": {
+    "birt": {
+     "date": "5 Jul 1895",
+     "place": "Green's Harbour, Trinity Bay, Newfoundland",
+     "note": "",
+     "url": "",
+     "status": ""
+    },
+    "deat": {
+     "date": "3 Dec 1987",
+     "place": "",
+     "note": "",
+     "url": "https://www.familysearch.org/ark:/61903/1:1:QKQF-S3PJ",
+     "status": "v"
+    }
+   },
+   "summary": "Later M. Lavinia Seward.",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [
+    "Named for her grandmother Levinia. She married a Seward and lived to 1987 {v}."
+   ],
+   "sources": [
+    [
+     "v",
+     "Death record",
+     "https://www.familysearch.org/ark:/61903/1:1:QKQF-S3PJ"
+    ]
+   ],
+   "media": [],
+   "chapters": [],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "LVS",
+   "name": "Seward",
+   "surname": "Seward",
+   "sex": "M",
+   "living": false,
+   "direct": false,
+   "relation": "husband of Ken's great-grandaunt",
+   "famc": [],
+   "fams": [
+    "F11"
+   ],
+   "born": null,
+   "died": null,
+   "events": {},
+   "summary": "Husband of Lavinia Hopkins; first name not found.",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [],
+   "sources": [],
+   "media": [],
+   "chapters": [],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "AH",
+   "name": "Albert Henry Hopkins",
+   "surname": "Hopkins",
+   "sex": "M",
+   "living": false,
+   "direct": true,
+   "relation": "great-grandfather",
+   "famc": [
+    "F10"
+   ],
+   "fams": [
+    "F13"
+   ],
+   "born": 1898,
+   "died": 1964,
+   "events": {
+    "birt": {
+     "date": "3 Feb 1898",
+     "place": "Green's Harbour, Trinity Bay, Newfoundland",
+     "note": "",
+     "url": "",
+     "status": ""
+    },
+    "deat": {
+     "date": "21 Sep 1964",
+     "place": "",
+     "note": "",
+     "url": "",
+     "status": ""
+    },
+    "buri": {
+     "date": "1964",
+     "place": "Faith United Church Cemetery, Green's Harbour, Newfoundland",
+     "note": "Find a Grave 178875349",
+     "url": "",
+     "status": "v"
+    }
+   },
+   "summary": "WWI: Canadian Expeditionary Force no. 3182235; next of kin Maria Hopkins (mother).",
+   "known_as": "A soldier of 1918",
+   "work": [
+    "Canadian Expeditionary Force, no. 3182235 {v}",
+    "Labourer {v}"
+   ],
+   "death": "Died 21 Sep 1964, aged 66, after jumping from a pick-up truck whose axle broke at Green's Harbour. He struck his head and was pronounced dead on arrival at the General Hospital in St. John's {v}. Buried at Faith United Church Cemetery; Rev. Hickman took the service before a large crowd {v}.",
+   "story": [
+    "Born at Green's Harbour on 3 Feb 1898 {v}. At about 20 he served in the **Canadian Expeditionary Force**, with his mother Maria as next of kin {v}. The number suggests he was conscripted in 1918 while working in Canada {s}.",
+    "He married **Agnes Langer** at Whitbourne on 9 December, about 1921 {v}. They raised seven children at Green's Harbour, for years in the same house as his parents.",
+    "In July 1939, with about a hundred men out of work, he signed the Green's Harbour resolution asking for road work on the Glover Road {v}.",
+    "{img:dn1939_roadwork.jpg|Green's Harbour Asks Road Work, 1939}",
+    "## The truck accident, September 1964",
+    "At 5:30 p.m. on Monday 21 Sep 1964, Albert and his eldest son **Jack** (William John) were among six passengers in the back of Gordon Marsh's pick-up truck at Green's Harbour when \"an axle broke and the back wheel came off\" {v}. Albert jumped and struck his head. He was pronounced dead on arrival at the General Hospital in St. John's at 8 p.m. {v}. Jack jumped too, and was treated at Carbonear Hospital for head injuries and released {v}.",
+    "{img:et1964_accident.jpg|Jumps from truck, man, 66, killed}",
+    "His obituary called him plainly \"a veteran of the First World War.\" He left his widow Aggie, three sons, two daughters and grandchildren, and \"a large crowd attended\" his funeral {v}.",
+    "{img:et1964_obit.jpg|Obituary of Albert Hopkins}"
+   ],
+   "sources": [
+    [
+     "v",
+     "Find a Grave 178875349",
+     "https://www.findagrave.com/memorial/178875349"
+    ],
+    [
+     "v",
+     "Newfoundlanders in the Canadian Army, WWI",
+     "https://ngb.chebucto.org/NFREG/WWI/ww1-cdn-army-davis-hynes.shtml"
+    ],
+    [
+     "v",
+     "Marriage, Trinity Bay vol. 9",
+     "https://ngb.chebucto.org/Vstats/post-1891-vol-9-mar-1920-1922-tb.shtml"
+    ],
+    [
+     "v",
+     "Evening Telegram, 22 Sep and 9 Oct 1964",
+     ""
+    ],
+    [
+     "l",
+     "His service file at Library and Archives Canada (still to open)",
+     "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Search?DataSource=Genealogy"
+    ]
+   ],
+   "media": [
+    "dn1939_roadwork.jpg",
+    "et1964_accident.jpg",
+    "et1964_obit.jpg"
+   ],
+   "chapters": [
+    13
+   ],
+   "lead": false,
+   "line": true
+  },
+  {
+   "id": "AR",
+   "name": "Archibald Hopkins",
+   "surname": "Hopkins",
+   "sex": "M",
+   "living": false,
+   "direct": false,
+   "relation": "great-granduncle",
+   "famc": [
+    "F10"
+   ],
+   "fams": [
+    "F12"
+   ],
+   "born": 1900,
+   "died": 1972,
+   "events": {
+    "birt": {
+     "date": "1900",
+     "place": "Green's Harbour, Trinity Bay, Newfoundland",
+     "note": "",
+     "url": "",
+     "status": ""
+    },
+    "deat": {
+     "date": "28 Nov 1972",
+     "place": "",
+     "note": "",
+     "url": "",
+     "status": ""
+    }
+   },
+   "summary": "",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [],
+   "sources": [],
+   "media": [],
+   "chapters": [],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "HI",
+   "name": "Hilda",
+   "surname": "",
+   "sex": "F",
+   "living": false,
+   "direct": false,
+   "relation": "wife of Ken's great-granduncle",
+   "famc": [],
+   "fams": [
+    "F12"
+   ],
+   "born": null,
+   "died": null,
+   "events": {},
+   "summary": "Wife of Archibald Hopkins (b. 1900); surname not found.",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [],
+   "sources": [],
+   "media": [],
+   "chapters": [],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "AL",
+   "name": "Agnes Langer",
+   "surname": "Langer",
+   "sex": "F",
+   "living": false,
+   "direct": true,
+   "relation": "great-grandmother",
+   "famc": [],
+   "fams": [
+    "F13"
+   ],
+   "born": 1899,
+   "died": 1993,
+   "events": {
+    "birt": {
+     "date": "about 1899",
+     "place": "",
+     "note": "Aged 22 at marriage",
+     "url": "",
+     "status": ""
+    },
+    "deat": {
+     "date": "1993",
+     "place": "",
+     "note": "",
+     "url": "",
+     "status": ""
+    },
+    "buri": {
+     "date": "1993",
+     "place": "Faith United Church Cemetery, Green's Harbour, Newfoundland",
+     "note": "Find a Grave 178875346",
+     "url": "",
+     "status": "v"
+    }
+   },
+   "summary": "Headstone gives 1904-1993; marriage record gives age 22 (c.1920-22).",
+   "known_as": "\"Aggie\"",
+   "work": [],
+   "death": "Died 1993. Buried at Faith United Church Cemetery, Green's Harbour {v}.",
+   "story": [
+    "Agnes spent time at the Sanatorium in St. John's, the tuberculosis hospital, and came home on 5 April 1958 \"fully recovered\" {v}. She outlived Albert by nearly thirty years."
+   ],
+   "sources": [
+    [
+     "v",
+     "Find a Grave 178875346",
+     "https://www.findagrave.com/memorial/178875346"
+    ],
+    [
+     "v",
+     "Evening Telegram, 12 Apr 1958",
+     ""
+    ]
+   ],
+   "media": [
+    "et1958_agnes.jpg"
+   ],
+   "chapters": [
+    13
+   ],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "JK",
+   "name": "William John \"Jack\" Hopkins",
+   "surname": "Hopkins",
+   "sex": "M",
+   "living": false,
+   "direct": true,
+   "relation": "grandfather",
+   "famc": [
+    "F13"
+   ],
+   "fams": [
+    "F18"
+   ],
+   "born": 1923,
+   "died": 2005,
+   "events": {
+    "birt": {
+     "date": "29 Jun 1923",
+     "place": "Green's Harbour, Trinity Bay, Newfoundland",
+     "note": "Bap. 1 Aug 1923",
+     "url": "https://ngb.chebucto.org/Parish/tb/grn-hbr-meth-bap-1916-1923-tb.shtml",
+     "status": "v"
+    },
+    "deat": {
+     "date": "24 Jul 2005",
+     "place": "Green's Harbour, Trinity Bay, Newfoundland",
+     "note": "At home, aged 82",
+     "url": "",
+     "status": ""
+    },
+    "buri": {
+     "date": "2005",
+     "place": "Faith United Church Cemetery, Green's Harbour, Newfoundland",
+     "note": "Find a Grave 290904116",
+     "url": "",
+     "status": "v"
+    }
+   },
+   "summary": "",
+   "known_as": "Jack of Green's Harbour",
+   "work": [],
+   "death": "Died at home in Green's Harbour on 24 Jul 2005, aged 82 {v}. Buried at Faith United Church Cemetery.",
+   "story": [
+    "## Growing up at Green's Harbour",
+    "William John \"Jack\" Hopkins was born at Green's Harbour on 29 Jun 1923 and baptised in the Methodist church there, the eldest of seven children of **Albert Henry Hopkins** and **Agnes Langer** {v}. He grew up for years in the same house as his grandparents, John Thomas and Maria.",
+    "His father was a First World War veteran of the Canadian Expeditionary Force {v}. In 1939, when Jack was 16, about a hundred Green's Harbour men were out of work, and Albert signed the public resolution asking the government for road work so the men could \"procure food and clothing for our families\" {v}.",
+    "{img:dn1939_roadwork.jpg|Green's Harbour Asks Road Work, 1939}",
+    "At 22, in 1945, Jack was still single and living at home {v}. He married **Patricia Jane \"Jane\" Hutchings**, who came from New York {f}. He lost his little sister Winnie Levinia at four in 1947 {v}, and in 1958 his mother came home from the Sanatorium in St. John's, recovered from tuberculosis {v}. In 1961 Albert, William J. (Jack), A. J. and Joseph Hopkins all gave to a Green's Harbour subscription list {v}.",
+    "## The truck accident, September 1964",
+    "At 5:30 p.m. on Monday 21 Sep 1964, Jack and his father were among six passengers riding in the back of a pick-up truck at Green's Harbour. The back was enclosed by a wooden box with rear doors. The truck, driven by its owner Gordon Marsh, was moving when \"an axle broke and the back wheel came off\" {v}.",
+    "Albert, 66, jumped from the truck and struck his head. He was pronounced dead on arrival at the General Hospital in St. John's at 8 p.m. {v}. **Jack also jumped.** The *Evening Telegram* reported that he \"was treated at the Carbonear Hospital for head injuries and later released\" {v}. A Canadian Press item in the *Daily News* two days later said he \"was seriously injured\" {v}. The fuller local report says he was released, so his injuries were probably less serious than the wire story made them sound {l}.",
+    "{img:et1964_accident.jpg|Jumps from truck, man, 66, killed}",
+    "His father's obituary called Albert \"a veteran of the First World War\". He left his widow Aggie, three sons, two daughters and grandchildren. Rev. Hickman of the United Church took the funeral, and \"a large crowd attended\" {v}. Jack had also lost his brother Albert Ernest, at 33, the year before {v}.",
+    "{img:et1964_obit.jpg|Obituary of Albert Hopkins}",
+    "## Later years",
+    "Jane died in 1994 {v}. Jack lived on at Green's Harbour and died at home on 24 Jul 2005, aged 82 {v}. His work, any wartime service, and how he and Jane met are still to be found. His full 2005 obituary, from Warren's Funeral Home in Dildo or *The Telegram*, would likely tell more."
+   ],
+   "sources": [
+    [
+     "v",
+     "Baptism, Green's Harbour Methodist",
+     "https://ngb.chebucto.org/Parish/tb/grn-hbr-meth-bap-1916-1923-tb.shtml"
+    ],
+    [
+     "v",
+     "Find a Grave 290904116",
+     "https://www.findagrave.com/memorial/290904116"
+    ],
+    [
+     "v",
+     "Accident report: Evening Telegram, 22 Sep 1964, p. 4 (also 25 Sep 1964); Daily News, 24 Sep 1964",
+     ""
+    ],
+    [
+     "v",
+     "Albert Hopkins obituary, Evening Telegram, 9 Oct 1964",
+     ""
+    ],
+    [
+     "v",
+     "Green's Harbour road work resolution, Daily News, 3 Aug 1939",
+     "https://collections.mun.ca/digital/collection/dailynews/id/128409"
+    ],
+    [
+     "v",
+     "Green's Harbour subscription list, Evening Telegram, 14 Nov 1961",
+     ""
+    ]
+   ],
+   "media": [
+    "et1964_accident.jpg",
+    "et1964_obit.jpg",
+    "dn1939_roadwork.jpg"
+   ],
+   "chapters": [
+    13,
+    14
+   ],
+   "lead": false,
+   "line": true
+  },
+  {
+   "id": "PJ",
+   "name": "Patricia Jane Hutchings",
+   "surname": "Hutchings",
+   "sex": "F",
+   "living": false,
+   "direct": true,
+   "relation": "grandmother",
+   "famc": [],
+   "fams": [
+    "F18"
+   ],
+   "born": 1928,
+   "died": 1994,
+   "events": {
+    "birt": {
+     "date": "1928",
+     "place": "New York, USA",
+     "note": "Family-supplied",
+     "url": "",
+     "status": "f"
+    },
+    "deat": {
+     "date": "1994",
+     "place": "",
+     "note": "",
+     "url": "",
+     "status": ""
+    },
+    "buri": {
+     "date": "1994",
+     "place": "Faith United Church Cemetery, Green's Harbour, Newfoundland",
+     "note": "Find a Grave 178657144",
+     "url": "",
+     "status": "v"
+    }
+   },
+   "summary": "\"Jane\". Maiden name and New York origin family-supplied.",
+   "known_as": "\"Jane\", from New York",
+   "work": [],
+   "death": "",
+   "story": [],
+   "sources": [
+    [
+     "v",
+     "Find a Grave 178657144",
+     "https://www.findagrave.com/memorial/178657144"
+    ]
+   ],
+   "media": [],
+   "chapters": [
+    14
+   ],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "ARC",
+   "name": "Archibald Hopkins",
+   "surname": "Hopkins",
+   "sex": "M",
+   "living": false,
+   "direct": false,
+   "relation": "granduncle",
+   "famc": [
+    "F13"
+   ],
+   "fams": [
+    "F14"
+   ],
+   "born": 1925,
+   "died": 2005,
+   "events": {
+    "birt": {
+     "date": "1925",
+     "place": "Green's Harbour, Trinity Bay, Newfoundland",
+     "note": "",
+     "url": "",
+     "status": ""
+    },
+    "deat": {
+     "date": "2005",
+     "place": "",
+     "note": "",
+     "url": "",
+     "status": ""
+    }
+   },
+   "summary": "Find a Grave 286318533",
+   "known_as": "\"Arch\"",
+   "work": [],
+   "death": "",
+   "story": [],
+   "sources": [
+    [
+     "v",
+     "Find a Grave 286318533",
+     "https://www.findagrave.com/memorial/286318533"
+    ]
+   ],
+   "media": [],
+   "chapters": [],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "MR",
+   "name": "Mary Rowe",
+   "surname": "Rowe",
+   "sex": "F",
+   "living": false,
+   "direct": false,
+   "relation": "wife of Ken's granduncle",
+   "famc": [],
+   "fams": [
+    "F14"
+   ],
+   "born": 1921,
+   "died": 2000,
+   "events": {
+    "birt": {
+     "date": "1921",
+     "place": "",
+     "note": "",
+     "url": "",
+     "status": ""
+    },
+    "deat": {
+     "date": "2000",
+     "place": "",
+     "note": "",
+     "url": "",
+     "status": ""
+    }
+   },
+   "summary": "Dau. of Orestes Rowe & Louisa. Find a Grave 178078996",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [],
+   "sources": [
+    [
+     "v",
+     "Find a Grave 178078996",
+     "https://www.findagrave.com/memorial/178078996"
+    ]
+   ],
+   "media": [],
+   "chapters": [],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "JO",
+   "name": "Joseph Richard Hopkins",
+   "surname": "Hopkins",
+   "sex": "M",
+   "living": false,
+   "direct": false,
+   "relation": "granduncle",
+   "famc": [
+    "F13"
+   ],
+   "fams": [
+    "F15"
+   ],
+   "born": 1927,
+   "died": 2023,
+   "events": {
+    "birt": {
+     "date": "9 Oct 1927",
+     "place": "Green's Harbour, Trinity Bay, Newfoundland",
+     "note": "",
+     "url": "",
+     "status": ""
+    },
+    "deat": {
+     "date": "27 Jan 2023",
+     "place": "Shag Rock Manor, Newfoundland",
+     "note": "",
+     "url": "",
+     "status": ""
+    }
+   },
+   "summary": "\"Joe\"; Richard Joseph in censuses. Find a Grave 285324338",
+   "known_as": "\"Joe\"",
+   "work": [],
+   "death": "",
+   "story": [
+    "Married to Florence Fost for 69 years. His obituary remembers that he \"could be very sarcastic at times, in a fun way.\" {v}"
+   ],
+   "sources": [
+    [
+     "v",
+     "Find a Grave 285324338",
+     "https://www.findagrave.com/memorial/285324338"
+    ]
+   ],
+   "media": [],
+   "chapters": [],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "FF",
+   "name": "Florence Fost",
+   "surname": "Fost",
+   "sex": "F",
+   "living": true,
+   "direct": false,
+   "relation": "wife of Ken's granduncle",
+   "famc": [],
+   "fams": [
+    "F15"
+   ],
+   "note": "Living. Details are kept private.",
+   "lead": false,
+   "line": false,
+   "summary": null
+  },
+  {
+   "id": "AE",
+   "name": "Albert Ernest Hopkins",
+   "surname": "Hopkins",
+   "sex": "M",
+   "living": false,
+   "direct": false,
+   "relation": "granduncle",
+   "famc": [
+    "F13"
+   ],
+   "fams": [],
+   "born": 1930,
+   "died": 1963,
+   "events": {
+    "birt": {
+     "date": "22 Mar 1930",
+     "place": "Green's Harbour, Trinity Bay, Newfoundland",
+     "note": "",
+     "url": "",
+     "status": ""
+    },
+    "deat": {
+     "date": "26 Sep 1963",
+     "place": "",
+     "note": "Aged 33",
+     "url": "",
+     "status": ""
+    }
+   },
+   "summary": "Find a Grave 178875296",
+   "known_as": "",
+   "work": [],
+   "death": "Died 26 Sep 1963, aged only 33, a year before his father. Cause not yet found.",
+   "story": [],
+   "sources": [
+    [
+     "v",
+     "Find a Grave 178875296",
+     "https://www.findagrave.com/memorial/178875296"
+    ]
+   ],
+   "media": [],
+   "chapters": [],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "EL",
+   "name": "Helen Maria \"Nellie\" Hopkins",
+   "surname": "Hopkins",
+   "sex": "F",
+   "living": true,
+   "direct": false,
+   "relation": "grandaunt",
+   "famc": [
+    "F13"
+   ],
+   "fams": [
+    "F16"
+   ],
+   "note": "Living. Details are kept private.",
+   "lead": false,
+   "line": false,
+   "summary": null
+  },
+  {
+   "id": "WR",
+   "name": "Walter Rowe",
+   "surname": "Rowe",
+   "sex": "M",
+   "living": true,
+   "direct": false,
+   "relation": "husband of Ken's grandaunt",
+   "famc": [],
+   "fams": [
+    "F16"
+   ],
+   "note": "Living. Details are kept private.",
+   "lead": false,
+   "line": false,
+   "summary": null
+  },
+  {
+   "id": "CM",
+   "name": "Cecily Maude Hopkins",
+   "surname": "Hopkins",
+   "sex": "F",
+   "living": false,
+   "direct": false,
+   "relation": "grandaunt",
+   "famc": [
+    "F13"
+   ],
+   "fams": [
+    "F17"
+   ],
+   "born": 1937,
+   "died": 2020,
+   "events": {
+    "birt": {
+     "date": "about 1937",
+     "place": "Green's Harbour, Trinity Bay, Newfoundland",
+     "note": "",
+     "url": "",
+     "status": ""
+    },
+    "deat": {
+     "date": "21 May 2020",
+     "place": "Dildo, Trinity Bay, Newfoundland",
+     "note": "Aged 82",
+     "url": "",
+     "status": ""
+    }
+   },
+   "summary": "Find a Grave 204999518",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [
+    "Worked at Higdon's Seafoods until the cod moratorium, volunteered at the Salvation Army thrift store and a school breakfast program, loved to go trouting, and was known for a comical personality that covered her shyness {v}."
+   ],
+   "sources": [
+    [
+     "v",
+     "Find a Grave 204999518",
+     "https://www.findagrave.com/memorial/204999518"
+    ]
+   ],
+   "media": [],
+   "chapters": [],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "RP",
+   "name": "Raymond Pretty",
+   "surname": "Pretty",
+   "sex": "M",
+   "living": false,
+   "direct": false,
+   "relation": "husband of Ken's grandaunt",
+   "famc": [],
+   "fams": [
+    "F17"
+   ],
+   "born": null,
+   "died": 2005,
+   "events": {
+    "deat": {
+     "date": "May 2005",
+     "place": "",
+     "note": "",
+     "url": "",
+     "status": ""
+    }
+   },
+   "summary": "",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [],
+   "sources": [],
+   "media": [],
+   "chapters": [],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "WL",
+   "name": "Winnie Levinia Hopkins",
+   "surname": "Hopkins",
+   "sex": "F",
+   "living": false,
+   "direct": false,
+   "relation": "grandaunt",
+   "famc": [
+    "F13"
+   ],
+   "fams": [],
+   "born": 1942,
+   "died": 1947,
+   "events": {
+    "birt": {
+     "date": "Sep 1942",
+     "place": "Green's Harbour, Trinity Bay, Newfoundland",
+     "note": "",
+     "url": "",
+     "status": ""
+    },
+    "deat": {
+     "date": "11 May 1947",
+     "place": "Green's Harbour, Trinity Bay, Newfoundland",
+     "note": "Aged 4 y 8 m",
+     "url": "",
+     "status": ""
+    }
+   },
+   "summary": "Find a Grave 178875245",
+   "known_as": "",
+   "work": [],
+   "death": "Died 11 May 1947, aged 4 years 8 months. Cause not yet found.",
+   "story": [
+    "Her middle name repeats Levinia, William's first wife, three generations on."
+   ],
+   "sources": [
+    [
+     "v",
+     "Find a Grave 178875245",
+     "https://www.findagrave.com/memorial/178875245"
+    ]
+   ],
+   "media": [],
+   "chapters": [],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "NI",
+   "name": "Nial Hopkins",
+   "surname": "Hopkins",
+   "sex": "M",
+   "living": true,
+   "direct": true,
+   "relation": "father",
+   "famc": [
+    "F18"
+   ],
+   "fams": [
+    "F19"
+   ],
+   "note": "Living. Details are kept private.",
+   "lead": false,
+   "line": true,
+   "summary": null
+  },
+  {
+   "id": "SH",
+   "name": "Shirley Hussey",
+   "surname": "Hussey",
+   "sex": "F",
+   "living": true,
+   "direct": true,
+   "relation": "mother",
+   "famc": [],
+   "fams": [
+    "F19"
+   ],
+   "note": "Living. Details are kept private.",
+   "lead": false,
+   "line": false,
+   "summary": null
+  },
+  {
+   "id": "PD",
+   "name": "Peter Daniel Hopkins",
+   "surname": "Hopkins",
+   "sex": "M",
+   "living": false,
+   "direct": false,
+   "relation": "uncle",
+   "famc": [
+    "F18"
+   ],
+   "fams": [],
+   "born": 1966,
+   "died": 2025,
+   "events": {
+    "birt": {
+     "date": "9 Apr 1966",
+     "place": "",
+     "note": "",
+     "url": "",
+     "status": ""
+    },
+    "deat": {
+     "date": "27 Jan 2025",
+     "place": "",
+     "note": "",
+     "url": "",
+     "status": ""
+    },
+    "buri": {
+     "date": "2025",
+     "place": "Faith United Church Cemetery, Green's Harbour, Newfoundland",
+     "note": "",
+     "url": "https://www.familysearch.org/ark:/61903/1:1:XQ3P-NGXR",
+     "status": "v"
+    }
+   },
+   "summary": "Family-supplied.",
+   "known_as": "",
+   "work": [],
+   "death": "Died 27 Jan 2025. Buried at Faith United Church Cemetery, Green's Harbour {v}.",
+   "story": [],
+   "sources": [
+    [
+     "v",
+     "Burial index",
+     "https://www.familysearch.org/ark:/61903/1:1:XQ3P-NGXR"
+    ]
+   ],
+   "media": [],
+   "chapters": [],
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "JH",
+   "name": "John Hopkins",
+   "surname": "Hopkins",
+   "sex": "M",
+   "living": true,
+   "direct": false,
+   "relation": "uncle",
+   "famc": [
+    "F18"
+   ],
+   "fams": [],
+   "note": "Living. Details are kept private.",
+   "lead": false,
+   "line": false,
+   "summary": null
+  },
+  {
+   "id": "RH",
+   "name": "Robert Hopkins",
+   "surname": "Hopkins",
+   "sex": "M",
+   "living": true,
+   "direct": false,
+   "relation": "uncle",
+   "famc": [
+    "F18"
+   ],
+   "fams": [],
+   "note": "Living. Details are kept private.",
+   "lead": false,
+   "line": false,
+   "summary": null
+  },
+  {
+   "id": "VH",
+   "name": "Victor Hopkins",
+   "surname": "Hopkins",
+   "sex": "M",
+   "living": true,
+   "direct": false,
+   "relation": "uncle",
+   "famc": [
+    "F18"
+   ],
+   "fams": [],
+   "note": "Living. Details are kept private.",
+   "lead": false,
+   "line": false,
+   "summary": null
+  },
+  {
+   "id": "WH",
+   "name": "Winnie Hopkins",
+   "surname": "Hopkins",
+   "sex": "F",
+   "living": true,
+   "direct": false,
+   "relation": "aunt",
+   "famc": [
+    "F18"
+   ],
+   "fams": [],
+   "note": "Living. Details are kept private.",
+   "lead": false,
+   "line": false,
+   "summary": null
+  },
+  {
+   "id": "AN",
+   "name": "Ann Hopkins",
+   "surname": "Hopkins",
+   "sex": "F",
+   "living": true,
+   "direct": false,
+   "relation": "aunt",
+   "famc": [
+    "F18"
+   ],
+   "fams": [],
+   "note": "Living. Details are kept private.",
+   "lead": false,
+   "line": false,
+   "summary": null
+  },
+  {
+   "id": "KE",
+   "name": "Kenneth Hopkins",
+   "surname": "Hopkins",
+   "sex": "M",
+   "living": true,
+   "direct": true,
+   "relation": "Ken",
+   "famc": [
+    "F19"
+   ],
+   "fams": [
+    "F20"
+   ],
+   "note": "Living. Details are kept private.",
+   "lead": false,
+   "line": true,
+   "summary": null
+  },
+  {
+   "id": "TI",
+   "name": "Tina Hopkins",
+   "surname": "Hopkins",
+   "sex": "F",
+   "living": true,
+   "direct": false,
+   "relation": "sister",
+   "famc": [
+    "F19"
+   ],
+   "fams": [],
+   "note": "Living. Details are kept private.",
+   "lead": false,
+   "line": false,
+   "summary": null
+  },
+  {
+   "id": "WS",
+   "name": "William Hopkins",
+   "surname": "Hopkins",
+   "sex": "M",
+   "living": true,
+   "direct": true,
+   "relation": "son",
+   "famc": [
+    "F20"
+   ],
+   "fams": [],
+   "note": "Living. Details are kept private.",
+   "lead": false,
+   "line": true,
+   "summary": null
+  },
+  {
+   "id": "RIC",
+   "name": "Richard Hopkins",
+   "surname": "Hopkins",
+   "sex": "M",
+   "living": false,
+   "direct": false,
+   "relation": "8x great-grandfather",
+   "famc": [],
+   "fams": [
+    "FE1"
+   ],
+   "born": null,
+   "died": null,
+   "events": {},
+   "summary": "",
+   "known_as": "Planter at Scilly Cove (Winterton), the first Hopkins in Trinity Bay",
+   "work": [
+    "Planter with 2 boats, 9 men and a fishing stage, 1675 {v}"
+   ],
+   "death": "",
+   "story": [
+    "In 1675 Sir John Berry's census of the English Shore found at Scilly Cove: \"Richard Hopkins & wife. 2 Boats, 9 Men, 1 Stage.\" {v} Two years later he had a wife, two sons, six servants, a dwelling house, a storehouse, two gardens, a boat and a fishing stage, and landed 290 quintals of fish {v}. He was still listed as \"Planter\" in 1681 and 1682.",
+    "The historian Gordon Handcock lists Hopkins among Trinity Bay families with **Christchurch, Hampshire** roots {l}. A Richard Hopkins was baptised there on 5 Jan 1638/9, son of Richard Hopkins and Jane Warne {l}. A Henry \"Harry\" Hopkins of Christchurch, \"Newfoundland Planter\", made his will in 1719 naming brothers Richard, William and John {s}.",
+    "There is **no record connecting Richard to the later Hopkins family** {l}. He is here because he is the first Hopkins in Trinity Bay and the names and places fit."
+   ],
+   "sources": [
+    [
+     "v",
+     "Colonial Office lists 1675-1682, Scilly Cove (NL GenWeb)",
+     "https://nlgenweb.dreamhosters.com/as_earlyda_trinitys.htm"
+    ],
+    [
+     "v",
+     "1677 table, Scilly Cove",
+     "https://nlgenweb.dreamhosters.com/tbs_1675_scillycove.htm"
+    ],
+    [
+     "s",
+     "Will of Harry Hopkins, 1719 (NL GenWeb extract)",
+     "https://nlgenweb.dreamhosters.com/pw_probatedetails.htm"
+    ],
+    [
+     "l",
+     "Handcock, Soe longe as there comes noe women (1989), p. 202",
+     ""
+    ]
+   ],
+   "media": [],
+   "chapters": [
+    1,
+    2
+   ],
+   "dates": "recorded 1675-1682",
+   "lead": true,
+   "line": true
+  },
+  {
+   "id": "J1730",
+   "name": "John Hopkins",
+   "surname": "Hopkins",
+   "sex": "M",
+   "living": false,
+   "direct": false,
+   "relation": "7x great-grandfather",
+   "famc": [
+    "FE1"
+   ],
+   "fams": [
+    "FE2"
+   ],
+   "born": null,
+   "died": null,
+   "events": {},
+   "summary": "",
+   "known_as": "Signed the 1730 Trinity Bay petition in his own hand",
+   "work": [],
+   "death": "",
+   "story": [
+    "In November 1730 seventy-seven people of Trinity Bay and Bay de Verde petitioned the King for leave to clear land and build churches. Most signed with a mark; **John Hopkins signed his own name** {v}. He was born by about 1709. He could be a son or grandson of Richard, the brother of Harry named in the 1719 will, or the father of Edward {l}."
+   ],
+   "sources": [
+    [
+     "v",
+     "Petition of 26 Nov 1730, The National Archives CO 194/23 f. 147 (NL GenWeb)",
+     "https://nlgenweb.dreamhosters.com/pw_cpap1574-1660.htm"
+    ]
+   ],
+   "media": [],
+   "chapters": [
+    3
+   ],
+   "dates": "recorded 1730",
+   "lead": true,
+   "line": true
+  },
+  {
+   "id": "ED",
+   "name": "Edward Hopkins",
+   "surname": "Hopkins",
+   "sex": "M",
+   "living": false,
+   "direct": false,
+   "relation": "6x great-grandfather",
+   "famc": [
+    "FE2"
+   ],
+   "fams": [
+    "FE3"
+   ],
+   "born": null,
+   "died": null,
+   "events": {},
+   "summary": "",
+   "known_as": "Earliest probable direct ancestor, Heart's Content",
+   "work": [],
+   "death": "Probably died young, before October 1770, when his widow (probably) remarried {s}. How he died is unknown.",
+   "story": [
+    "Edward and Catharine had their son **Thomas** baptised at St Paul's, Trinity, in 1768 {v}. Heart's Content was then one of the two great shipbuilding harbours of Newfoundland, its trade run from Poole. Online trees that make him a man from Kinver, Staffordshire are wrong; that Edward was buried at home in 1814 {x}."
+   ],
+   "sources": [
+    [
+     "v",
+     "Thomas's baptism, 1768",
+     "https://ngb.chebucto.org/Vstats/pre-1891-trinity-north-ang-bap-1753-1770-p-1-25-tb.shtml"
+    ]
+   ],
+   "media": [],
+   "chapters": [
+    4
+   ],
+   "dates": "recorded 1768",
+   "lead": true,
+   "line": true
+  },
+  {
+   "id": "CA",
+   "name": "Catharine",
+   "surname": "",
+   "sex": "F",
+   "living": false,
+   "direct": false,
+   "relation": "6x great-grandmother",
+   "famc": [],
+   "fams": [
+    "FE3"
+   ],
+   "born": null,
+   "died": null,
+   "events": {},
+   "summary": "",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [
+    "On 10 Oct 1770 \"Catharine Hopkines of Hearts Content\" married John Harvey at Trinity {v}. That she was Edward's widow is a strong lead {s}."
+   ],
+   "sources": [
+    [
+     "v",
+     "Marriage to John Harvey, 1770",
+     "https://ngb.chebucto.org/Vstats/pre-1891-trinity-ce-mar-1757-1797-p-1-30-tb-n.shtml"
+    ]
+   ],
+   "media": [],
+   "chapters": [
+    4
+   ],
+   "dates": "recorded 1768-1770",
+   "lead": true,
+   "line": false
+  },
+  {
+   "id": "TH",
+   "name": "Thomas Hopkins",
+   "surname": "Hopkins",
+   "sex": "M",
+   "living": false,
+   "direct": false,
+   "relation": "5x great-grandfather",
+   "famc": [
+    "FE3"
+   ],
+   "fams": [
+    "FE4"
+   ],
+   "born": 1768,
+   "died": null,
+   "events": {
+    "birt": {
+     "date": "16 Sep 1768",
+     "place": "Trinity Bay, Newfoundland",
+     "note": "Baptised at St Paul's, Trinity",
+     "url": "https://www.familysearch.org/ark:/61903/1:1:QK9T-5J1B",
+     "status": "v"
+    }
+   },
+   "summary": "",
+   "known_as": "Fishing planter who held his own room",
+   "work": [
+    "Owner and occupier of his own fishing room, Heart's Content, 1800-01 {v}"
+   ],
+   "death": "",
+   "story": [
+    "In the winter of 1800-01 a survey of Heart's Content found \"Thos Hopkins\" owning and occupying his own fishing room, married, with three boys and two girls {v}. Holding your own room put him among the established planters.",
+    "In 1828 the merchant Richard Underhay left \"Thomas Hopkins Snr of Hearts Content\" the interest on £100 to raise his young son {s}. Thomas and Mary had their son Jonathan baptised in 1823 {v}. Which of his sons, if any, was William's grandfather is not known {l}."
+   ],
+   "sources": [
+    [
+     "v",
+     "Heart's Content fishing-room census, 1800-01",
+     "https://ngb.chebucto.org/Census/Fish-Rooms/hartscon.shtml"
+    ],
+    [
+     "v",
+     "Jonathan's baptism, 1823",
+     "https://ngb.chebucto.org/Vstats/pre-1891-trinity-north-ce-bap-1823-1827-p-210-211-1-29-fb.shtml"
+    ],
+    [
+     "s",
+     "Underhay's will, 1828",
+     "https://nlgenweb.dreamhosters.com/tb_wills36.htm"
+    ]
+   ],
+   "media": [],
+   "chapters": [
+    5
+   ],
+   "dates": "1768 to after 1828",
+   "lead": true,
+   "line": true
+  },
+  {
+   "id": "MA",
+   "name": "Mary",
+   "surname": "",
+   "sex": "F",
+   "living": false,
+   "direct": false,
+   "relation": "5x great-grandmother",
+   "famc": [],
+   "fams": [
+    "FE4"
+   ],
+   "born": null,
+   "died": null,
+   "events": {},
+   "summary": "",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [
+    "Wife of Thomas. Mother of Jonathan, baptised 1823 aged 6 {v}."
+   ],
+   "sources": [],
+   "media": [],
+   "chapters": [
+    5
+   ],
+   "dates": "recorded 1800-1823",
+   "lead": true,
+   "line": false
+  },
+  {
+   "id": "JE",
+   "name": "John Hopkins",
+   "surname": "Hopkins",
+   "sex": "M",
+   "living": false,
+   "direct": false,
+   "relation": "4x great-grandfather",
+   "famc": [
+    "FE4"
+   ],
+   "fams": [
+    "FE5"
+   ],
+   "born": null,
+   "died": null,
+   "events": {},
+   "summary": "",
+   "known_as": "Planter of Heart's Content; best lead for William's father",
+   "work": [],
+   "death": "",
+   "story": [
+    "John and Elizabeth had children baptised in 1823-24: Martin, Emma, Edward, Mary Ann, and the twins George and Eliza, born 19 Aug 1824 {v}.",
+    "They are the **best lead for William's parents** {l}: William was born about 1830, after these baptisms; he named his first daughter Emma; and in 1879 it was their son **George** who swore that William had left seven children {v}.",
+    "He is a different man from the John Hopkins who died in 1852, whose estate file names seven children and no William {v}."
+   ],
+   "sources": [
+    [
+     "v",
+     "Baptisms of their children, 1823-24",
+     "https://ngb.chebucto.org/Vstats/pre-1891-trinity-north-ce-bap-1823-1827-p-210-211-1-29-fb.shtml"
+    ],
+    [
+     "v",
+     "John Hopkins (d. 1852) estate file no. 202, FamilySearch IGN 008301615",
+     ""
+    ]
+   ],
+   "media": [],
+   "chapters": [
+    6
+   ],
+   "dates": "recorded 1823-1824",
+   "lead": true,
+   "line": true
+  },
+  {
+   "id": "EZ",
+   "name": "Elizabeth",
+   "surname": "",
+   "sex": "F",
+   "living": false,
+   "direct": false,
+   "relation": "4x great-grandmother",
+   "famc": [],
+   "fams": [
+    "FE5"
+   ],
+   "born": null,
+   "died": null,
+   "events": {},
+   "summary": "",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [
+    "Wife of John. Her maiden name is not known."
+   ],
+   "sources": [],
+   "media": [],
+   "chapters": [
+    6
+   ],
+   "dates": "recorded 1823-1824",
+   "lead": true,
+   "line": false
+  },
+  {
+   "id": "GH",
+   "name": "George Hopkins",
+   "surname": "Hopkins",
+   "sex": "M",
+   "living": false,
+   "direct": false,
+   "relation": "3x great-granduncle",
+   "famc": [
+    "FE5"
+   ],
+   "fams": [],
+   "born": 1824,
+   "died": null,
+   "events": {
+    "birt": {
+     "date": "19 Aug 1824",
+     "place": "Heart's Content, Trinity Bay, Newfoundland",
+     "note": "Twin of Eliza; baptised 1824",
+     "url": "https://ngb.chebucto.org/Vstats/pre-1891-trinity-north-ce-bap-1823-1827-p-210-211-1-29-fb.shtml",
+     "status": "v"
+    }
+   },
+   "summary": "",
+   "known_as": "Spoke up for William's children in 1879",
+   "work": [
+    "Planter, Heart's Content {v}"
+   ],
+   "death": "",
+   "story": [
+    "On 25 April 1879, about 55, George swore an affidavit at Heart's Content that he was \"well acquainted with the said family\" and that William had left a widow and **seven children**. The merchant had told the court there were none; on the paper, \"but no children\" is struck through {v}. He signed with his mark. That he was William's brother is a strong lead {s}."
+   ],
+   "sources": [
+    [
+     "v",
+     "Affidavit, estate file 1880 no. 252 (FamilySearch film 008301630, image 595)",
+     ""
+    ]
+   ],
+   "media": [
+    "fs1879_affidavit.jpg"
+   ],
+   "chapters": [
+    6,
+    9
+   ],
+   "dates": "1824 to ?",
+   "lead": true,
+   "line": false
+  },
+  {
+   "id": "ARW",
+   "name": "Archibald Hopkins",
+   "surname": "Hopkins",
+   "sex": "M",
+   "living": false,
+   "direct": false,
+   "relation": "2x great-granduncle",
+   "famc": [
+    "F4"
+   ],
+   "fams": [
+    "FX1"
+   ],
+   "born": 1866,
+   "died": null,
+   "events": {},
+   "summary": "",
+   "known_as": "Fisherman at Bay Bull's Arm (Sunnyside); probably William's son",
+   "work": [
+    "Fisherman, \"the Bottom\", Bay Bull's Arm, 1898 {v}",
+    "Appointed to the Bay Bulls Arm Road Board, February 1905; resigned by June {v}"
+   ],
+   "death": "Died 30 May 1921 and was buried at Sunnyside {s}. In November 1914 he was a patient at the General Hospital, St. John's {v}.",
+   "story": [
+    "Archibald was about 13 when his father died in 1879 {s}. He is probably the Archibald Hopkins, 26, who married **Caroline Hutching** at Bay Bulls Arm (Sunnyside) on 28 Nov 1892 {s}.",
+    "In 1898 McAlpine's Directory lists \"Hopkins Archibald, Bottom, fisherman\" at Bay Bull's Arm, with the Hutchings families beside him {v}. He subscribed to the *Evening Telegram* in 1900 and was named to the local Road Board in 1905 {v}.",
+    "That this Archibald is William's son is a strong lead, not proven {s}. John Thomas named a son Archibald in 1900, and the name carries on in the family."
+   ],
+   "sources": [
+    [
+     "v",
+     "McAlpine's Directory 1898, Bay Bull's Arm",
+     "https://nlgenweb.dreamhosters.com/tbun_mc98_baybullsarm.htm"
+    ],
+    [
+     "v",
+     "Evening Telegram, 15 Feb and 21 Jun 1905; Daily News, 12 Nov 1914 (Memorial University DAI)",
+     "https://collections.mun.ca"
+    ],
+    [
+     "s",
+     "Marriage to Caroline Hutching, 28 Nov 1892",
+     ""
+    ]
+   ],
+   "media": [],
+   "chapters": [
+    11
+   ],
+   "dates": "about 1866–1921",
+   "lead": true,
+   "line": false
+  },
+  {
+   "id": "CAH",
+   "name": "Caroline Hutching",
+   "surname": "Hutching",
+   "sex": "F",
+   "living": false,
+   "direct": false,
+   "relation": "wife of Ken's 2x great-granduncle",
+   "famc": [],
+   "fams": [
+    "FX1"
+   ],
+   "born": 1869,
+   "died": null,
+   "events": {},
+   "summary": "",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [
+    "Born May 1869 at Chance Cove {v}. In the 1921 Sunnyside census, a widowed Caroline was living in Azariah Hutchings's household, listed as his \"Mother\" {v}. She was more likely his older sister, aunt or stepmother, born a Hutchings, and probably Archibald's widow {l}."
+   ],
+   "sources": [
+    [
+     "v",
+     "1921 census, Sunnyside, p. 366 (FamilySearch)",
+     "https://www.familysearch.org/ark:/61903/1:2:Q2CY-28TH"
+    ]
+   ],
+   "media": [],
+   "chapters": [
+    11
+   ],
+   "dates": "1869–?",
+   "lead": true,
+   "line": false
+  },
+  {
+   "id": "MYH",
+   "name": "Mary Hopkins",
+   "surname": "Hopkins",
+   "sex": "F",
+   "living": false,
+   "direct": false,
+   "relation": "1st cousin 3x removed",
+   "famc": [
+    "FX1"
+   ],
+   "fams": [],
+   "born": 1892,
+   "died": null,
+   "events": {},
+   "summary": "",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [
+    "Born April 1892 at Sunnyside {v}. In 1921 she was a servant in the Hutchings household where Caroline lived {v}. She may be Archibald and Caroline's daughter {l}; no baptism naming her father has been found."
+   ],
+   "sources": [
+    [
+     "v",
+     "1921 census, Sunnyside, p. 366 (FamilySearch)",
+     "https://www.familysearch.org/ark:/61903/1:2:Q2CY-28TH"
+    ]
+   ],
+   "media": [],
+   "chapters": [
+    11
+   ],
+   "dates": "1892–?",
+   "lead": true,
+   "line": false
+  },
+  {
+   "id": "MRT",
+   "name": "Martin Hopkins",
+   "surname": "Hopkins",
+   "sex": "M",
+   "living": false,
+   "direct": false,
+   "relation": "3x great-granduncle",
+   "famc": [
+    "FE5"
+   ],
+   "fams": [],
+   "born": null,
+   "died": null,
+   "events": {},
+   "summary": "",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [
+    "Child of John and Elizabeth Hopkins, baptised 1823-24 {v}. If William was their son, this was his brother {l}."
+   ],
+   "sources": [
+    [
+     "v",
+     "Baptisms 1823-24",
+     "https://ngb.chebucto.org/Vstats/pre-1891-trinity-north-ce-bap-1823-1827-p-210-211-1-29-fb.shtml"
+    ]
+   ],
+   "media": [],
+   "chapters": [],
+   "dates": "baptised 1823-24",
+   "lead": true,
+   "line": false
+  },
+  {
+   "id": "EMJ",
+   "name": "Emma Hopkins",
+   "surname": "Hopkins",
+   "sex": "F",
+   "living": false,
+   "direct": false,
+   "relation": "3x great-grandaunt",
+   "famc": [
+    "FE5"
+   ],
+   "fams": [],
+   "born": null,
+   "died": null,
+   "events": {},
+   "summary": "",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [
+    "Child of John and Elizabeth Hopkins, baptised 1823-24 {v}. William later named his first daughter Emma, one reason John and Elizabeth are the best lead for his parents {l}."
+   ],
+   "sources": [
+    [
+     "v",
+     "Baptisms 1823-24",
+     "https://ngb.chebucto.org/Vstats/pre-1891-trinity-north-ce-bap-1823-1827-p-210-211-1-29-fb.shtml"
+    ]
+   ],
+   "media": [],
+   "chapters": [],
+   "dates": "baptised 1823-24",
+   "lead": true,
+   "line": false
+  },
+  {
+   "id": "EDJ",
+   "name": "Edward Hopkins",
+   "surname": "Hopkins",
+   "sex": "M",
+   "living": false,
+   "direct": false,
+   "relation": "3x great-granduncle",
+   "famc": [
+    "FE5"
+   ],
+   "fams": [],
+   "born": null,
+   "died": null,
+   "events": {},
+   "summary": "",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [
+    "Child of John and Elizabeth Hopkins, baptised 1823-24 {v}."
+   ],
+   "sources": [
+    [
+     "v",
+     "Baptisms 1823-24",
+     "https://ngb.chebucto.org/Vstats/pre-1891-trinity-north-ce-bap-1823-1827-p-210-211-1-29-fb.shtml"
+    ]
+   ],
+   "media": [],
+   "chapters": [],
+   "dates": "baptised 1823-24",
+   "lead": true,
+   "line": false
+  },
+  {
+   "id": "MAJ",
+   "name": "Mary Ann Hopkins",
+   "surname": "Hopkins",
+   "sex": "F",
+   "living": false,
+   "direct": false,
+   "relation": "3x great-grandaunt",
+   "famc": [
+    "FE5"
+   ],
+   "fams": [],
+   "born": null,
+   "died": null,
+   "events": {},
+   "summary": "",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [
+    "Child of John and Elizabeth Hopkins, baptised 1823-24 {v}."
+   ],
+   "sources": [
+    [
+     "v",
+     "Baptisms 1823-24",
+     "https://ngb.chebucto.org/Vstats/pre-1891-trinity-north-ce-bap-1823-1827-p-210-211-1-29-fb.shtml"
+    ]
+   ],
+   "media": [],
+   "chapters": [],
+   "dates": "baptised 1823-24",
+   "lead": true,
+   "line": false
+  },
+  {
+   "id": "ELJ",
+   "name": "Eliza Hopkins",
+   "surname": "Hopkins",
+   "sex": "F",
+   "living": false,
+   "direct": false,
+   "relation": "3x great-grandaunt",
+   "famc": [
+    "FE5"
+   ],
+   "fams": [],
+   "born": 1824,
+   "died": null,
+   "events": {},
+   "summary": "",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [
+    "Twin of George, born 19 Aug 1824 {v}."
+   ],
+   "sources": [
+    [
+     "v",
+     "Baptisms 1823-24",
+     "https://ngb.chebucto.org/Vstats/pre-1891-trinity-north-ce-bap-1823-1827-p-210-211-1-29-fb.shtml"
+    ]
+   ],
+   "media": [],
+   "chapters": [],
+   "dates": "1824–?",
+   "lead": true,
+   "line": false
+  },
+  {
+   "id": "JON",
+   "name": "Jonathan Hopkins",
+   "surname": "Hopkins",
+   "sex": "M",
+   "living": false,
+   "direct": false,
+   "relation": "4x great-granduncle",
+   "famc": [
+    "FE4"
+   ],
+   "fams": [],
+   "born": 1817,
+   "died": null,
+   "events": {},
+   "summary": "",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [
+    "Son of Thomas and Mary Hopkins, baptised in July 1823 aged 6 {v}."
+   ],
+   "sources": [
+    [
+     "v",
+     "Baptism, 1823",
+     "https://ngb.chebucto.org/Vstats/pre-1891-trinity-north-ce-bap-1823-1827-p-210-211-1-29-fb.shtml"
+    ]
+   ],
+   "media": [],
+   "chapters": [
+    5
+   ],
+   "dates": "about 1817–?",
+   "lead": true,
+   "line": false
+  },
+  {
+   "id": "AGR",
+   "name": "Archibald George Reid",
+   "surname": "Reid",
+   "sex": "M",
+   "living": false,
+   "direct": false,
+   "relation": "1st cousin 3x removed",
+   "famc": [
+    "F6"
+   ],
+   "fams": [],
+   "born": 1888,
+   "died": null,
+   "events": {},
+   "summary": "",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [
+    "Son of Emma (Hopkins) and James Reid, born 1888 {v}."
+   ],
+   "sources": [],
+   "media": [],
+   "chapters": [],
+   "dates": "1888–?",
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "WJR",
+   "name": "William James Reid",
+   "surname": "Reid",
+   "sex": "M",
+   "living": false,
+   "direct": false,
+   "relation": "1st cousin 3x removed",
+   "famc": [
+    "F7"
+   ],
+   "fams": [],
+   "born": 1881,
+   "died": null,
+   "events": {},
+   "summary": "",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [
+    "Son of Leah (Hopkins) and John Reed, born 20 Sep 1881, ten months after the auction of his grandfather's home. Very likely named for William {s}."
+   ],
+   "sources": [
+    [
+     "v",
+     "Green's Harbour baptisms",
+     ""
+    ]
+   ],
+   "media": [],
+   "chapters": [],
+   "dates": "1881–?",
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "LMJ",
+   "name": "Leah May Jones",
+   "surname": "Jones",
+   "sex": "F",
+   "living": false,
+   "direct": false,
+   "relation": "1st cousin 3x removed",
+   "famc": [
+    "F9"
+   ],
+   "fams": [],
+   "born": 1897,
+   "died": null,
+   "events": {},
+   "summary": "",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [
+    "Ethel's eldest, born 1897 in Massachusetts. Named for Ethel's half-sister Leah, and perhaps for Frank's mother, Leah Hines {s}."
+   ],
+   "sources": [],
+   "media": [],
+   "chapters": [],
+   "dates": "1897–?",
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "EVJ",
+   "name": "Ethel Velina Jones",
+   "surname": "Jones",
+   "sex": "F",
+   "living": false,
+   "direct": false,
+   "relation": "1st cousin 3x removed",
+   "famc": [
+    "F9"
+   ],
+   "fams": [],
+   "born": 1900,
+   "died": null,
+   "events": {},
+   "summary": "",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [
+    "Born 1900 in Massachusetts. Her middle name honours Ethel's half-sister Velina {v}."
+   ],
+   "sources": [],
+   "media": [],
+   "chapters": [],
+   "dates": "1900–?",
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "WHJ",
+   "name": "William H. Jones",
+   "surname": "Jones",
+   "sex": "M",
+   "living": false,
+   "direct": false,
+   "relation": "1st cousin 3x removed",
+   "famc": [
+    "F9"
+   ],
+   "fams": [],
+   "born": 1903,
+   "died": null,
+   "events": {},
+   "summary": "",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [
+    "Born 1903 in Massachusetts. Named William, after Ethel's father {s}."
+   ],
+   "sources": [],
+   "media": [],
+   "chapters": [],
+   "dates": "1903–?",
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "WJM",
+   "name": "William James Moore",
+   "surname": "Moore",
+   "sex": "M",
+   "living": false,
+   "direct": false,
+   "relation": "son of Velina (step-family)",
+   "famc": [
+    "F2"
+   ],
+   "fams": [],
+   "born": 1884,
+   "died": null,
+   "events": {},
+   "summary": "",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [
+    "Velina's son, born in Newfoundland (St. John's) about 1884-85 {v}."
+   ],
+   "sources": [],
+   "media": [],
+   "chapters": [],
+   "dates": "about 1884–?",
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "GVM",
+   "name": "Gertrude V. Moore",
+   "surname": "Moore",
+   "sex": "F",
+   "living": false,
+   "direct": false,
+   "relation": "daughter of Velina (step-family)",
+   "famc": [
+    "F2"
+   ],
+   "fams": [],
+   "born": 1890,
+   "died": null,
+   "events": {},
+   "summary": "",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [
+    "Velina's daughter, born 1890 in Massachusetts {v}."
+   ],
+   "sources": [],
+   "media": [],
+   "chapters": [],
+   "dates": "1890–?",
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "EMM",
+   "name": "Ethel May Moore",
+   "surname": "Moore",
+   "sex": "F",
+   "living": false,
+   "direct": false,
+   "relation": "daughter of Velina (step-family)",
+   "famc": [
+    "F2"
+   ],
+   "fams": [],
+   "born": 1893,
+   "died": null,
+   "events": {},
+   "summary": "",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [
+    "Velina's daughter, born 16 Feb 1893 at Chelsea, the year her father died {v}."
+   ],
+   "sources": [
+    [
+     "v",
+     "Birth record",
+     "https://www.familysearch.org/ark:/61903/1:1:FC19-9V4"
+    ]
+   ],
+   "media": [],
+   "chapters": [],
+   "dates": "1893–?",
+   "lead": false,
+   "line": false
+  }
+ ],
+ "families": [
+  {
+   "id": "F1",
+   "husb": "WM",
+   "wife": "MH",
+   "chil": [
+    "VM"
+   ],
+   "cs": {},
+   "marr": {
+    "date": "11 Dec 1856",
+    "place": "Port de Grave, Conception Bay, Newfoundland",
+    "note": "",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:QK9T-FF2N"
+   }
+  },
+  {
+   "id": "F2",
+   "husb": "JCM",
+   "wife": "VM",
+   "chil": [
+    "WJM",
+    "GVM",
+    "EMM"
+   ],
+   "cs": {
+    "WJM": "v",
+    "GVM": "v",
+    "EMM": "v"
+   },
+   "marr": {
+    "date": "",
+    "place": "",
+    "note": "",
+    "url": ""
+   }
+  },
+  {
+   "id": "F3",
+   "husb": "FW",
+   "wife": "VM",
+   "chil": [],
+   "cs": {},
+   "marr": {
+    "date": "24 Feb 1907",
+    "place": "Massachusetts, USA",
+    "note": "",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:N4XV-9T7"
+   }
+  },
+  {
+   "id": "F4",
+   "husb": "W4",
+   "wife": "LR",
+   "chil": [
+    "EM",
+    "LE",
+    "JT",
+    "CE",
+    "ARW"
+   ],
+   "cs": {
+    "ARW": "l"
+   },
+   "marr": {
+    "date": "about 1850",
+    "place": "",
+    "note": "No record found; Levinia's maiden name is a strong lead only",
+    "url": ""
+   }
+  },
+  {
+   "id": "F5",
+   "husb": "W4",
+   "wife": "MH",
+   "chil": [
+    "ET",
+    "JB"
+   ],
+   "cs": {},
+   "marr": {
+    "date": "24 Jan 1873",
+    "place": "New Harbour, Trinity Bay, Newfoundland",
+    "note": "",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:QK9T-PVLH"
+   }
+  },
+  {
+   "id": "F6",
+   "husb": "JR",
+   "wife": "EM",
+   "chil": [
+    "AGR"
+   ],
+   "cs": {
+    "AGR": "v"
+   },
+   "marr": {
+    "date": "28 Nov 1872",
+    "place": "New Harbour, Trinity Bay, Newfoundland",
+    "note": "",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:QK9T-PVL3"
+   }
+  },
+  {
+   "id": "F7",
+   "husb": "JRE",
+   "wife": "LE",
+   "chil": [
+    "WJR"
+   ],
+   "cs": {
+    "WJR": "v"
+   },
+   "marr": {
+    "date": "20 Nov 1880",
+    "place": "Green's Harbour, Trinity Bay, Newfoundland",
+    "note": "",
+    "url": "https://ngb.chebucto.org/Vstats/pre-1891-greens-hbr-ang-mar-1874-1890-p-22-33-tb.shtml"
+   }
+  },
+  {
+   "id": "F8",
+   "husb": "JC",
+   "wife": "CE",
+   "chil": [],
+   "cs": {},
+   "marr": {
+    "date": "30 Jul 1881",
+    "place": "New Harbour, Trinity Bay, Newfoundland",
+    "note": "",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:QK9T-5385"
+   }
+  },
+  {
+   "id": "F9",
+   "husb": "FJ",
+   "wife": "ET",
+   "chil": [
+    "LMJ",
+    "EVJ",
+    "WHJ"
+   ],
+   "cs": {
+    "LMJ": "v",
+    "EVJ": "v",
+    "WHJ": "v"
+   },
+   "marr": {
+    "date": "27 Dec 1893",
+    "place": "Chelsea, Suffolk, Massachusetts, USA",
+    "note": "Names her parents William & Mary H. Butler",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:FHCF-F36"
+   }
+  },
+  {
+   "id": "F10",
+   "husb": "JT",
+   "wife": "MM",
+   "chil": [
+    "ML",
+    "CE2",
+    "LV",
+    "AH",
+    "AR"
+   ],
+   "cs": {},
+   "marr": {
+    "date": "between 1882 and 1887",
+    "place": "",
+    "note": "Not found",
+    "url": ""
+   }
+  },
+  {
+   "id": "F11",
+   "husb": "LVS",
+   "wife": "LV",
+   "chil": [],
+   "cs": {},
+   "marr": {
+    "date": "",
+    "place": "",
+    "note": "",
+    "url": ""
+   }
+  },
+  {
+   "id": "F12",
+   "husb": "AR",
+   "wife": "HI",
+   "chil": [],
+   "cs": {},
+   "marr": {
+    "date": "",
+    "place": "",
+    "note": "",
+    "url": ""
+   }
+  },
+  {
+   "id": "F13",
+   "husb": "AH",
+   "wife": "AL",
+   "chil": [
+    "JK",
+    "ARC",
+    "JO",
+    "AE",
+    "EL",
+    "CM",
+    "WL"
+   ],
+   "cs": {},
+   "marr": {
+    "date": "9 Dec 1921",
+    "place": "Whitbourne, Trinity Bay, Newfoundland",
+    "note": "Trinity Bay marriages 1920-22 vol. 9; year 1921 inferred from his age 23",
+    "url": "https://ngb.chebucto.org/Vstats/post-1891-vol-9-mar-1920-1922-tb.shtml"
+   }
+  },
+  {
+   "id": "F14",
+   "husb": "ARC",
+   "wife": "MR",
+   "chil": [],
+   "cs": {},
+   "marr": {
+    "date": "",
+    "place": "",
+    "note": "",
+    "url": ""
+   }
+  },
+  {
+   "id": "F15",
+   "husb": "JO",
+   "wife": "FF",
+   "chil": [],
+   "cs": {}
+  },
+  {
+   "id": "F16",
+   "husb": "WR",
+   "wife": "EL",
+   "chil": [],
+   "cs": {}
+  },
+  {
+   "id": "F17",
+   "husb": "RP",
+   "wife": "CM",
+   "chil": [],
+   "cs": {},
+   "marr": {
+    "date": "",
+    "place": "",
+    "note": "",
+    "url": ""
+   }
+  },
+  {
+   "id": "F18",
+   "husb": "JK",
+   "wife": "PJ",
+   "chil": [
+    "NI",
+    "PD",
+    "JH",
+    "RH",
+    "VH",
+    "WH",
+    "AN"
+   ],
+   "cs": {},
+   "marr": {
+    "date": "",
+    "place": "",
+    "note": "",
+    "url": ""
+   }
+  },
+  {
+   "id": "F19",
+   "husb": "NI",
+   "wife": "SH",
+   "chil": [
+    "KE",
+    "TI"
+   ],
+   "cs": {}
+  },
+  {
+   "id": "F20",
+   "husb": "KE",
+   "wife": null,
+   "chil": [
+    "WS"
+   ],
+   "cs": {}
+  },
+  {
+   "id": "FE1",
+   "husb": "RIC",
+   "wife": null,
+   "chil": [
+    "J1730"
+   ],
+   "cs": {
+    "J1730": "l"
+   },
+   "marr": {
+    "date": "",
+    "place": "",
+    "note": "",
+    "url": ""
+   }
+  },
+  {
+   "id": "FE2",
+   "husb": "J1730",
+   "wife": null,
+   "chil": [
+    "ED"
+   ],
+   "cs": {
+    "ED": "l"
+   },
+   "marr": {
+    "date": "",
+    "place": "",
+    "note": "",
+    "url": ""
+   }
+  },
+  {
+   "id": "FE3",
+   "husb": "ED",
+   "wife": "CA",
+   "chil": [
+    "TH"
+   ],
+   "cs": {
+    "TH": "v"
+   },
+   "marr": {
+    "date": "",
+    "place": "",
+    "note": "",
+    "url": ""
+   }
+  },
+  {
+   "id": "FE4",
+   "husb": "TH",
+   "wife": "MA",
+   "chil": [
+    "JE",
+    "JON"
+   ],
+   "cs": {
+    "JE": "l",
+    "JON": "v"
+   },
+   "marr": {
+    "date": "",
+    "place": "",
+    "note": "",
+    "url": ""
+   }
+  },
+  {
+   "id": "FE5",
+   "husb": "JE",
+   "wife": "EZ",
+   "chil": [
+    "W4",
+    "GH",
+    "MRT",
+    "EMJ",
+    "EDJ",
+    "MAJ",
+    "ELJ"
+   ],
+   "cs": {
+    "W4": "l",
+    "GH": "v",
+    "MRT": "v",
+    "EMJ": "v",
+    "EDJ": "v",
+    "MAJ": "v",
+    "ELJ": "v"
+   },
+   "marr": {
+    "date": "",
+    "place": "",
+    "note": "",
+    "url": ""
+   }
+  },
+  {
+   "id": "FX1",
+   "husb": "ARW",
+   "wife": "CAH",
+   "chil": [
+    "MYH"
+   ],
+   "cs": {
+    "MYH": "l"
+   },
+   "marr": {
+    "date": "",
+    "place": "",
+    "note": "",
+    "url": ""
+   }
+  }
+ ],
+ "early": [
+  {
+   "name": "John Hopkins & Elizabeth",
+   "when": "Heart's Content, children baptised 1823-24",
+   "status": "l",
+   "note": "Best lead for William's parents. Their son George swore for William's children in 1879.",
+   "chapter": 6
+  },
+  {
+   "name": "Thomas Hopkins & Mary",
+   "when": "Born 1768; held his own fishing room in 1800-01",
+   "status": "l",
+   "note": "Record exists; link to William not proven.",
+   "chapter": 5
+  },
+  {
+   "name": "Edward Hopkins & Catharine",
+   "when": "Heart's Content, 1768",
+   "status": "l",
+   "note": "Earliest probable direct ancestors.",
+   "chapter": 4
+  },
+  {
+   "name": "John Hopkins",
+   "when": "Signed the 1730 Trinity Bay petition",
+   "status": "l",
+   "note": "Place in the family unknown.",
+   "chapter": 3
+  },
+  {
+   "name": "Richard Hopkins",
+   "when": "Planter at Scilly Cove, 1675",
+   "status": "l",
+   "note": "First Hopkins in Trinity Bay. No record connects him to the family.",
+   "chapter": 1
+  }
+ ],
+ "chapters": [
+  {
+   "n": 0,
+   "title": "How to read this story",
+   "md": "This is a story about people: what they did for a living, where they lived, what happened to them, and how they died. Around them we have set the world they lived in, the fishery and the seal hunt, the merchants and the weather, the epidemics, wars and hard times, so that their lives make sense in their own day. Those background passages describe documented events, and their sources are given too. The family story itself is built from records, and the records don't always reach as far as we'd like. So each chapter ends with a short **Sources and proof** note, using the same marks as the fact sheet:\n\n- {v} **Proven**: a record says it directly.\n- {s} **Strong lead**: several records point to it, or it is a fair inference.\n- {l} **Lead**: a single clue, a family tradition, or an unsourced online tree.\n\nThe chain of parent to child is **proven by records from William Hopkins (died 1879) down to Jack Hopkins (died 2005)** and his children. Everything before William is the story of the Heart's Content Hopkins family that William almost certainly belonged to, but the exact link to his parents is not yet proven. The earliest chapters, in England and the 1600s, are leads.\n\nFull details and links are in the [fact sheet](#), the [research findings](#) and the [England origins notes](#).\n\n**About the pictures.** The newspaper clippings are cut from the page scans in Memorial University's Digital Archives Initiative (collections.mun.ca). The two court papers are from the Supreme Court probate file on FamilySearch. The 1882 postcard is kept in the family. The church registers and the 1889 voters list are only online as typed transcriptions, and the Find a Grave photos belong to the people who posted them, so those are quoted and linked instead.\n\n{img:tree_poster_story.jpg|The Hopkins family tree}\n\n*The family tree at a glance. Solid blue lines are proven by a record; dashed red lines are leads.*"
+  },
+  {
+   "n": 1,
+   "title": "Christchurch and Scilly Cove: Richard Hopkins, planter, 1675",
+   "md": "In the summer of 1675 an English naval captain, Sir John Berry, went from harbour to harbour along the English Shore of Newfoundland counting the people who lived there year-round. At Scilly Cove, the harbour we now call Winterton, on the north side of Trinity Bay, he wrote down: **\"Richard Hopkins & wife. 2 Boats, 9 Men, 1 Stage.\"**\n\nRichard was a planter: a man who stayed through the winter rather than sailing home with the fishing fleet each fall. Two years later another census-taker found him with a wife, **two sons**, six servants, a dwelling house, a storehouse, two gardens, a boat and a fishing stage. His boat landed 290 quintals of fish that season, more than most of his neighbours. He was still there in 1681 and 1682, listed simply as \"Planter\". After that he disappears from the lists.\n\nThe ships that fished beside him at Scilly Cove came from Weymouth, Southampton and Poole. That was Richard's world: the Wessex ports of the south coast of England, and the small harbours of Trinity Bay that they supplied.\n\nWhere did he come from? One historian, Gordon Handcock, lists Hopkins among the Trinity Bay families with **Christchurch, Hampshire** roots. Christchurch, a small town at the mouth of the Avon and Stour near Poole, sent many young men out to the Trinity Bay fishery. A Richard Hopkins was baptised there on 5 January 1638/9, son of Richard Hopkins and Jane Warne, which would have made him about 36 in 1675, the right age for a married planter with young sons. Nothing yet ties that baby to the Scilly Cove planter.\n\nA different family tradition, recorded by the name scholar E. R. Seary, says the Hopkins of **Green's Harbour** came \"from ? Bideford (Devon)\". Seary put the question mark there himself.\n\n**Richard's world.** Newfoundland in the 1670s was not a colony in any usual sense. It had no governor, no courts and no churches. The fishing ships from the West Country arrived each spring, and by custom the captain of the first ship into a harbour became its \"fishing admiral\" for the season, settling quarrels and handing out the best shore space. The few hundred families who stayed the winter, like Richard's, lived uneasily beside them: the West Country merchants wanted the fishery kept as a seasonal trade, and in the very years Berry was counting, the government in London was debating whether the settlers should be moved off the island altogether. In the end they were allowed to stay. Life on the English Shore was also dangerous in war: in the winter of 1696–97 a French force under Pierre Le Moyne d'Iberville marched overland and burned almost every English settlement on the Avalon Peninsula.\n\n**Sources and proof**\n- {v} Richard Hopkins at Scilly Cove in the 1675, 1676, 1677, 1681 and 1682 Colonial Office lists (CO 1/35, 38, 41, 47, 49), as transcribed on [NL GenWeb](https://nlgenweb.dreamhosters.com/as_earlyda_trinitys.htm) and in the [1677 table](https://nlgenweb.dreamhosters.com/tbs_1675_scillycove.htm).\n- {l} Christchurch origin: Handcock, *Soe longe as there comes noe women* (1989), p. 202. The Christchurch baptism of 1638/9 is a FamilySearch index entry only.\n- {l} Bideford: Seary, *Family Names of the Island of Newfoundland* (1977), entry HOPKINS.\n- {l} **There is no record connecting Richard to the later Hopkins family.** He is here because he is the first Hopkins in Trinity Bay, and the family names and places fit.\n- Background: fishing admirals, the debate over removing the settlers, and d'Iberville's 1696–97 campaign are described in Heritage Newfoundland and Labrador's history of the period ([heritage.nf.ca](https://www.heritage.nf.ca)) and in Handcock (1989)."
+  },
+  {
+   "n": 2,
+   "title": "Harry Hopkins, \"Newfoundland Planter\", 1719",
+   "md": "On 11 April 1719, a man at South Bockhampton, a hamlet in the parish of Christchurch, made his will. He was **Henry, or \"Harry\", Hopkins**, and he described himself as a **\"Newfoundland Planter\"**. That one phrase tells us a great deal: he had spent his working life fishing from his own premises on the other side of the Atlantic, and came home to Hampshire.\n\nHis will names his wife **Lydia**, his sisters **Susan Burton**, **Mary Spelt** and **Jane Mitchell**, and his brothers **Richard, William and John**. A daughter, Mary, had been baptised at Christchurch in 1707, but she isn't in the will, so she may have died young. Harry's will was proved in 1728, so he died around then. He is probably the Henry Hopkins who was a planter at Keels, in Bonavista Bay, in 1681.\n\nThis is the first document that puts the Christchurch Hopkins and the Newfoundland Hopkins in the same family. And the brothers' names, Richard and John, are exactly the names of the Hopkins found in Trinity Bay in 1675 and 1730.\n\n**Sources and proof**\n- {s} Will of Henry/Harry Hopkins, made 11 Apr 1719, proved 3 Jul 1728, Hampshire Record Office; extract on [NL GenWeb](https://nlgenweb.dreamhosters.com/pw_probatedetails.htm).\n- {v} (index only) Mary, daughter of \"Harey\" Hopkins, baptised Christchurch 17 Oct 1707; Susan Hopkins married Stephen Burton, Christchurch, 1 May 1687.\n- {s} That the early Trinity Bay Hopkins were this Christchurch family. {l} That the later Heart's Content and Green's Harbour family descends from them.\n- **Next:** the original will and probate inventory from the Hampshire Record Office could name Harry's Newfoundland harbour. A request is drafted in [archive_request_drafts.md](#)."
+  },
+  {
+   "n": 3,
+   "title": "John Hopkins and the 1730 petition",
+   "md": "In the late autumn of 1730, the people of Trinity Bay and Bay de Verde put their names to a petition to the King. Settlers in Newfoundland were then forbidden to farm or hold land beyond what the fishery needed, and the petitioners asked for leave to clear and cultivate land to feed their families, and to build churches. Seventy-seven people signed, most of them with a mark. **John Hopkins** signed his own name.\n\nThat small detail matters. It means John could write, at a time when most fishermen could not. He was an adult in 1730, so born by about 1709. By age he could be a son or grandson of Richard of Scilly Cove, the brother of Harry named in the 1719 will, or the father of Edward Hopkins, who appears at Heart's Content in 1768. Two John Hopkins were baptised at Christchurch in 1701 and 1702, either of whom would fit.\n\nA Richard, then John, then Edward line fits the dates, but no record yet links them.\n\n**The 1730 petition in its time.** Under the rules of the day, settlers had no secure title to land, and the fishing admirals still ran the harbours in summer. From 1729 the Crown began naming a naval officer as governor, who came out with the convoy each summer and went home in the fall; the first was Captain Henry Osborn. Winter was left largely to the settlers themselves, which is why the people of Trinity Bay wrote directly to the King about land and churches.\n\n**Sources and proof**\n- {v} John Hopkins among the Trinity Bay signers, petition of 26 Nov 1730, The National Archives CO 194/23 f. 147, as read by David Anstey ([NL GenWeb](https://nlgenweb.dreamhosters.com/pw_cpap1574-1660.htm)).\n- {l} His place in the family. The petition does not say which harbour he lived in.\n- **Next:** an image of CO 194/23 f. 147 from The National Archives (draft ready)."
+  },
+  {
+   "n": 4,
+   "title": "Edward and Catharine at Heart's Content, 1768",
+   "md": "On 16 September 1768, a boy named **Thomas** was born somewhere in Trinity Bay to **Edward and Catharine Hopkins**, and baptised at St Paul's, Trinity, by the Reverend James Balfour. This is the earliest record of the family's probable direct ancestors.\n\nHeart's Content in the 1760s was a small harbour of planters, one of the two great shipbuilding harbours of eighteenth-century Newfoundland, and the Hopkins were one of its six principal families. Its trade was run from Poole, first by Joseph White and then by Jeffery & Street. Edward, like everyone around him, would have taken his salt, gear, food and clothing on credit each spring and paid in salted cod each fall. This was the \"truck\" or credit system, and it shaped Newfoundland outport life for the next two centuries: the merchant set the price of the supplies and the price of the fish, little or no cash changed hands, and a bad season left a family in debt to the merchant until the next one.\n\nThe 1760s were years of change. The Seven Years' War had just ended with the Treaty of Paris in 1763, after a French force briefly captured St. John's in 1762, and with the French gone from most of the coast the English fishery and its settlements grew quickly.\n\nEdward himself vanishes almost at once. Two years after Thomas's baptism, on 10 October 1770, **\"Catharine Hopkines of Hearts Content\"** married John Harvey at Trinity. If she is Edward's Catharine, he was dead by then, a young man, and his widow had remarried, as widows in an outport almost always had to. How Edward died is unknown.\n\nSome online trees make Edward a man baptised at Kinver in Staffordshire. That is wrong: the Kinver Edward was buried at home in 1814.\n\n**Sources and proof**\n- {v} Thomas, son of Edward and Catharine, born 16 Sep 1768, baptised at Trinity ([NGB](https://ngb.chebucto.org/Vstats/pre-1891-trinity-north-ang-bap-1753-1770-p-1-25-tb.shtml); [FS](https://www.familysearch.org/ark:/61903/1:1:QK9T-5J1B)).\n- {v} Catharine Hopkines of Heart's Content married John Harvey, 10 Oct 1770 ([NGB](https://ngb.chebucto.org/Vstats/pre-1891-trinity-ce-mar-1757-1797-p-1-30-tb-n.shtml)). {s} That she was Edward's widow.\n- {x} The Kinver, Staffordshire origin.\n- {l} Edward's English birthplace (Christchurch or Bideford are the leads).\n- Background: the credit (\"truck\") system, the 1762 capture of St. John's and the 1763 treaty, Heritage Newfoundland and Labrador ([heritage.nf.ca](https://www.heritage.nf.ca))."
+  },
+  {
+   "n": 5,
+   "title": "Thomas Hopkins, the man who held his own room",
+   "md": "Thomas, the baby of 1768, grew up to be a fishing planter at Heart's Content. In the winter of 1800–01 a survey of the harbour's fishing rooms (the shore premises where fish was landed, split, salted and dried) found **\"Thos Hopkins\"** as the owner and occupier of his own room, married, with a household of **three boys and two girls**. Two other Hopkins householders lived there too: Edward, who rented his room from the Poole merchant Thomas Street, and Richard, who owned his. Richard's daughter Eleanor married Joseph Pinhorn in 1805.\n\nHolding your own room, rather than renting from a merchant, put Thomas among the established planters of the harbour. And in 1828 the harbour's merchant, Richard Underhay, trusted **\"Thomas Hopkins Snr of Hearts Content\"** enough to leave him the interest on £100 to raise Underhay's young natural son until the boy turned fifteen. Thomas would have been about sixty. He and his wife **Mary** were still having children baptised in 1823, when their son Jonathan, aged 6, was christened.\n\nThomas's lifetime spanned the great change in the Newfoundland fishery. During the wars with France from 1793 to 1815 the migratory West Country fishing fleet fell away, fish prices were high, and the fishery passed into the hands of families who lived in Newfoundland year-round, like the Hopkins. By the time Thomas was an old man, Newfoundland had its first elected assembly (1832), and people were beginning to think of themselves as Newfoundlanders.\n\nHis three sons of 1800 are the most likely fathers of the Hopkins men who ran Heart's Content in the next generation, but the register for Heart's Content has a gap from the mid-1790s to 1823, so their baptisms are lost.\n\n**Sources and proof**\n- {v} 1800–01 Heart's Content fishing-room census ([NGB](https://ngb.chebucto.org/Census/Fish-Rooms/hartscon.shtml)).\n- {v} Jonathan, son of Thomas and Mary, baptised July 1823 ([NGB](https://ngb.chebucto.org/Vstats/pre-1891-trinity-north-ce-bap-1823-1827-p-210-211-1-29-fb.shtml)).\n- {s} That \"Thomas Hopkins Snr\" in Underhay's 1828 will ([NL GenWeb](https://nlgenweb.dreamhosters.com/tb_wills36.htm)) is this Thomas.\n- {l} Which of his sons, if any, was William's grandfather.\n- {v} The 1800–01 survey shows Richard and Thomas Hopkins in adjacent rooms they owned, and Edward renting from Thomas Street (see the [land holdings notes](#)).\n- Background: the decline of the migratory fishery during the Napoleonic Wars and representative government in 1832, Heritage Newfoundland and Labrador ([heritage.nf.ca](https://www.heritage.nf.ca))."
+  },
+  {
+   "n": 6,
+   "title": "Shipwrights and sealers: the Hopkins of Heart's Content",
+   "md": "A family memory passed down to the present day says that \"Edward and Thomas Hopkins were both boat builders in Heart's Content\". The records show a harbour full of Hopkins builders, merchants and sealing captains in the first half of the 1800s, all of them almost certainly William's close kin.\n\n**Thomas Hopkins, builder and merchant.** In 1827 a Thomas Hopkins built the sloop *Clara* for Richard Underhay and the 64-ton schooner *Martha* for himself, and took her to the seal hunt that spring, bringing home about 800 pelts. He then gave up building for trade. With **Joseph Hopkins** he ran **T. & J. Hopkins**, the firm behind \"Hopkins' dock\", where other master builders turned out a long run of brigantines: the *Water Lily*, the *Native*, the *Apollo*, the *Charles*, the *Kingaloch*, the *Mary & Ann*, the *Leader* and the *Ann Thomas*. The firm acted for the St. John's merchant William Henry Thomas, and the business carried the Hopkins name for nearly a century. This Thomas was probably the one buried in 1890 aged 89, a son of the Thomas born in 1768, and Hopkins' dock closed the year he died. Joseph went on to own a fleet of banking schooners, one of them named the *Joseph Hopkins*.\n\n**John Hopkins, \"Commodore of the Heart's Content sealing fleet\".** A John Hopkins built the brig *Water Lily* (1837) and the schooner *Content* (1845), and every spring from 1844 he took the brig *Native* to the ice. On 11 April 1852 the *Native* was nipped in the ice near Flowers Island. John walked his crew three miles across the ice to safety at Greenspond, and then lost the vessel itself to a salvaging captain.\n\n**The spring hunt.** Sealing was the other half of a Heart's Content man's year. Each March, before the cod fishery began, schooners and brigs sailed north to the great herds of harp seals on the ice off the northeast coast. The men walked out over the ice floes, killed the young seals, and dragged the pelts back to the ship. It was cold, brutal and dangerous work, but it brought in money at the hungriest time of year, and the oil from the fat was sold for lamps and machinery. In the 1850s, the age of the sailing sealers was at its height; from the 1860s steamers began to replace them, and the hunt moved to the big St. John's firms.\n\n**Two Johns, not one.** There were two John Hopkins, both planters, at Heart's Content at the same time:\n- **John and Ann.** This John died in November 1852 without a will. His estate was worth £600: a house, fishing room and gear at Heart's Content, a second fishing room at Domino Run on the Labrador coast, and a share in the brigantine *Two Brothers*. He was probably the sealing commodore. His widow Ann, who signed with her mark, may have been Ann Sheppard Rowe, born 1809. His seven children were Alfred, Thomas, John, Charles, Eliel, Jonathan and Elizabeth. **William is not among them, so this John was not William's father.**\n- **John and Elizabeth.** A planter whose children were baptised in 1823–24: Martin, Emma, Edward, Mary Ann, and the twins George and Eliza, born 19 August 1824. **This is the best lead for William's parents.** William was born about 1830, after these baptisms; he named his first daughter Emma; and in 1879, when William's children needed someone to stand up for them, it was **George**, son of John and Elizabeth, who did (Chapter 9).\n\nAnd what of \"Edward and Thomas, boat builders\"? No Edward Hopkins shipwright has turned up yet. But **Edward and Thomas Rowe** were among the great shipbuilders of Heart's Content, and William's first wife, Levinia, was very probably a Rowe. The family memory may have come down through her side.\n\n**The spring fleet of 1856.** Two St. John's papers printed the list of \"Sealers from the South-Side of Trinity Bay\" for the spring of 1856. Out of Heart's Content, for W. & H. Thomas & Co., went four Hopkins skippers: **Alfred Hopkins** in the *Brothers*, **Joseph Hopkins** in the *Ann Thomas*, **Richard Hopkins** in the *Native*, and **William Hopkins** in the *Apollo*, 133 tons, with 49 men (Chapter 7). The firm that the Hopkins had built ships for was now sending out a whole fleet commanded by Hopkins men.\n\n{img:courier1856_sealers.jpg|Sealers from the South-Side of Trinity Bay, Spring 1856}\n\n*\"Sealers from the South-Side of Trinity Bay, Spring 1856\", with the Apollo under William Hopkins and three more Hopkins masters. The Courier (St. John's), 22 March 1856, page 3. Memorial University Digital Archives Initiative.*\n\n**The cable comes to Heart's Content.** Ten years later the harbour was changed for good. On 27 July 1866 the steamship *Great Eastern*, then the largest ship in the world, brought the first lasting transatlantic telegraph cable ashore at Heart's Content. The Anglo-American Telegraph Company built its cable station there, and for nearly a century messages between Europe and North America passed through the town; the station closed in 1965. Cable operators and their families arrived, and the village gained houses, wages and an outside world it had never had. The Hopkins were part of it: a later Edward Hopkins, planter, sold land to the Anglo-American Telegraph Company. An earlier attempt had landed nearby. On 5 August 1858 a first cable came ashore at the head of Bay Bulls Arm, near today's Sunnyside, but it worked fitfully for only a few weeks before it failed.\n\n**The Hopkins waterside.** The wills of the next generation show how much of the Heart's Content shore was still Hopkins property at the end of the century. Thomas Hopkins (son of the John who died in 1852) left waterside stores, a stage, flakes and a shop, and an estate worth $4,200 in 1920. His brother Eliel, a mailman, shared a stage with him, and their brother Charles left \"Water Side premises\" thirty feet wide.\n\n**A hand lost, and an arm from London.** One Monday in March 1881 a John Hopkins of Heart's Content was out in a boat off the harbour, hunting seals with his gun, when the gun burst in his hands and shattered one of them. The village's resident doctor was away, so Dr W. M. Allan was sent for from Harbour Grace. He came over roads so bad that the trip itself made the news, and he amputated the arm at the wrist. \"The patient is doing well,\" the papers reported. Fourteen months later, on 23 May 1882, the London forwarding firm of Davies, Turner & Co. posted a penny card to \"Mr John Hopkins, Hearts Content, Newfoundland\": they had shipped him \"one parcel Arm Socket\" from Mr A. J. Stump of London, by the Allan Line steamer *Phoenician* to St. John's, care of the Water Street merchant W. D. Morison. Freight came to 7s 6d. An arm socket is the fitted cup of an artificial arm. The *Phoenician*, an old ship the St. John's papers grumbled about, steamed through the Narrows on 1 June 1882, and the card was stamped at Heart's Content that same month. It has stayed in the family ever since. Which John Hopkins it was is still not certain: there were four of the name in or near Heart's Content in 1881, from a man in his fifties to William's son John Thomas, then about twenty and living at Green's Harbour. No one in the family today remembers a one-handed ancestor, so it may well have been one of the other three Johns of Heart's Content, and the card a keepsake that passed between related households.\n\n{img:et1881_gun_accident.jpg|An accident off Heart's Content, March 1881}\n\n*\"An accident occurred off Heart's Content on Monday last. A man named John Hopkins was out seal-hunting; his gun burst shattering his hand severely.\" Reprinted from the Harbor Grace Standard in The Evening Telegram (St. John's), 29 March 1881, page 1. Memorial University Digital Archives Initiative.*\n\n> **The article, word for word:** \"An accident occurred off Heart's Content on Monday last. A man named John Hopkins was out seal-hunting; his gun burst shattering his hand severely. Dr. Anderson (the resident physician) being away, Dr. W. M. Allan of this town was sent for. After great difficulty, owing to the badness of the roads, he reached Heart's Content, and successfully performed the task of amputating the man's arm at the wrist. The patient is doing well.—*Standard*.\"\n\n{img:pc1882_front.jpg|Postcard to Mr John Hopkins, Heart's Content, 1882 (front)}\n\n*Postal card from London to Mr John Hopkins, Heart's Content, postmarked 23 May 1882 and received at Heart's Content in June 1882. Family collection.*\n\n{img:pc1882_back.jpg|Postcard to Mr John Hopkins, 1882 (back)}\n\n*Davies, Turner & Co. advise that \"one parcel Arm Socket\" from A. J. Stump of London is on its way by the steamer Phoenician, 23 May 1882. Family collection.*\n\n> **The postcard, word for word.** Printed words are in plain type; the words written in by hand are in *italics*. Square brackets mark anything worn or hard to read.\n>\n> **Front**\n>\n> UNION POSTALE UNIVERSELLE · GREAT BRITAIN & IRELAND · GRANDE BRETAGNE ET IRLANDE · THE ADDRESS ONLY TO BE WRITTEN ON THIS SIDE.\n>\n> Printed stamp, top right: POSTAGE · ONE PENNY, with Queen Victoria's head, cancelled with a London numeral mark.\n>\n> Postmark: LONDON · F · X · MY 23 · 82 (London, 23 May 1882).\n>\n> Address: *Mr John Hopkins, Hearts Content, Newfoundland*\n>\n> Receiving mark, lower left: HEARTS CONTENT · JU 2[?] · 1882 (Heart's Content, June 1882).\n>\n> **Back**\n>\n> AMERICAN, FOREIGN, AND EUROPEAN EXPRESS. Goods forwarded and insured to and from all parts of the world by mail or other steamers, clipper ships, railways, &c. From DAVIES, TURNER & CO. Chief offices: London, 52 Lime St., and 304 Regent St.; Liverpool, 20 Water Street; Birmingham, 3 Albert Street; Paris, 5 Rue d'Hauteville; Cologne, 1 Friedrich Wilhelmstr.; Hamburg, 3, 4 Admiralitatstr.; Rome, 28 Piazza di Spagna; New York, 15 Broadway, Davies & Co.\n>\n> Refer to *A 410/469* in your reply.\n>\n> 52, Lime Street, London, E.C. *23/5/1882*\n>\n> To *Mr John Hopkins, Hearts Content*\n>\n> We have the pleasure to inform you that we have forwarded per *\"Phoenician\"* through *Mr W. D. Morison, St Johns* (to whom in case of delay please apply) *one parcel Arm Socket* received from *Mr A. J. Stump of this City*. Should you be receiving further goods from England we hope you will give instructions for them to be forwarded to us at the above addresses for transmission to you. Soliciting your future favors, We are, Yours faithfully, Davies, Turner & Co.\n>\n> Disbursements paid out by Davies, Turner & Co., London: Amount of Invoice; Freight to *St Johns* *7-6*; Insurance; Postage. A second *7-6* [?] and a *1-* [?] are written below, but the figures are worn. Total £ *-10-0* [last figure unclear].\n\n**What the old terms mean**\n- **Union Postale Universelle:** the Universal Postal Union, the international agreement that let a one-penny card travel from London to Newfoundland.\n- **E.C.:** the East Central postal district of the City of London.\n- **Refer to A 410/469:** the firm's own file number for the shipment, to quote in any letter back.\n- **Per \"Phoenician\":** carried by the steamship *Phoenician*, the Allan Line mail steamer that reached St. John's on 1 June 1882.\n- **Through Mr W. D. Morison, St Johns:** Morison, a Water Street merchant, was the firm's agent in St. John's. The parcel went to him, and he passed it on to Heart's Content.\n- **Arm Socket:** the fitted cup of an artificial arm, made to hold the stump.\n- **Mr A. J. Stump of this City:** the London maker who supplied it, not yet identified.\n- **Disbursements:** costs the firm paid out on the customer's behalf, to be repaid.\n- **7-6:** seven shillings and sixpence, also written 7/6 or 7s 6d. Twelve pence made a shilling, and twenty shillings made a pound (£).\n- **Soliciting your future favors:** a polite way of saying \"we hope you will use us again\".\n\n**Sources and proof**\n- {v} John Hopkins's 1853 estate file no. 202 (FamilySearch, IGN 008301615, images 909–918), naming his widow Ann and seven children.\n- {v} Baptisms of the children of John and Elizabeth, 1823–24 ([NGB](https://ngb.chebucto.org/Vstats/pre-1891-trinity-north-ce-bap-1823-1827-p-210-211-1-29-fb.shtml)).\n- {s} The shipbuilding and sealing stories come from Melvin Rowe, *Heart's Content Shipwrights*, 2nd ed. ([online text](http://www.willofjehovah.com/Family%20History/_Rowe,%20Melvin%20Books/Hearts%20Content%20Shipwrights/Edition%202/HCS%20Complete%20ed2%20v2%20tes.htm)), a compiled local history, partly from the author's grandmother Olivia (Hopkins) Rowe.\n- {s}/{l} William as the son of John and Elizabeth: the best lead, not proven.\n- {s} The wills of Thomas, Eliel and Charles Hopkins, and Edward Hopkins's sale to the Anglo-American Telegraph Company (see the [land holdings notes](#)).\n- Background: the 1866 cable landing at Heart's Content and the station's closing in 1965 ([Heart's Content Cable Station](https://en.wikipedia.org/wiki/Heart%27s_Content_Cable_Station); [IEEE Milestone](https://ethw.org/Milestones:Landing_of_the_Transatlantic_Cable%2C_1866)); the 1858 landing at Bay Bulls Arm ([atlantic-cable.com](https://www.atlantic-cable.com/Article/1858NFStation/index.htm)).\n- {v} *The Courier*, 22 Mar 1856, and *The Morning Post*, 20 Mar 1856, via Memorial University's Digital Archives Initiative ([collections.mun.ca](https://collections.mun.ca)).\n- {v} The 1881 gun accident: *Evening Telegram*, 29 Mar 1881 ([DAI](https://collections.mun.ca/digital/collection/telegram18/id/24319)), and *Terra Nova Advocate*, 30 Mar 1881, quoting the *Harbor Grace Standard*. {v} The family postcard, Davies, Turner & Co., 23 May 1882; *Evening Telegram*, 1 Jun 1882 (arrival of the *Phoenician*). {s} That the accident and the postcard are the same man. {l} Which John; no family memory of a one-handed relative, which weakens (but does not rule out) John Thomas."
+  },
+  {
+   "n": 7,
+   "title": "William Hopkins: from Heart's Content to Green's Harbour",
+   "md": "**William Hopkins** was born at Heart's Content about 1830. He grew up in a harbour of shipwrights, sealers and merchants, many of them his cousins and uncles. In 1850, aged about 20, he gave to the Church Society in his own name, listed separately from \"John & Sons\".\n\nIn 1852 a **William Hopkins rebuilt the brig *Native*** in Hopkins' dock, enlarging her from 80 to 100 tons. This was the same *Native* that had been lost in the ice that April and recovered. Our William was about 22, and it is tempting to think it was him, but there was also an older \"William senior\" at Heart's Content, so we can't be sure.\n\nFour years later, in March 1856, a **William Hopkins was master of the sealing brig *Apollo***, 133 tons and 49 men, sailing from Heart's Content for W. & H. Thomas & Co. Our William was about 26. Taking a brig and fifty men to the ice was a serious command for a young man, and if this was him it says a great deal about the standing he had in the harbour. The year before, a William Hopkins of Heart's Content gave to the Patriotic Fund for the families of soldiers in the Crimean War. That same year, 1855, Newfoundland won responsible government, with its own cabinet answerable to the elected assembly.\n\nAround 1850 William married **Levinia Rowe** (Chapter 8), and over the next sixteen years they had at least five children: Emma (about 1850), Leah (about 1854), **John Thomas** (May 1861), Cecilia (about 1861) and probably Archibald (about 1866). Sometime between about 1864 and 1871 William moved his family across the isthmus to **Green's Harbour**, a newer settlement on the south shore of Trinity Bay. By 1871 he was listed there in Lovell's directory. Green's Harbour had more room for gardens and woods than crowded Heart's Content, and families from the older harbours were moving into such places to fish and farm.\n\nAt Green's Harbour he built up a good premises: a **dwelling house and stable, a store with a fishing stage, boats and fishing gear, and about six acres of fenced land**, half of it cultivated. When it was sold, it was advertised as fit \"either for carrying on a general fishing trade, or for Agricultural purposes\", so his stage and store were large enough for a small trading business, not just one family's catch. He was a **planter and fisherman**, and the court papers call him both.\n\nAround 1870 Levinia died, leaving him with children aged from about 4 to 20. On 24 January 1873, at New Harbour, he married again: **Mary Hannah Martin**, a widow from Port de Grave, born Mary Hannah Butler. She brought her own daughter, Velina, then 12. Together William and Mary Hannah had **Ethel Minnie**, born 17 December 1873, and **James Benjamin Butler**, baptised 13 May 1877.\n\n**Sources and proof**\n- {v} Burial, 23 Feb 1879, aged 49, so born about 1829–30 ([Green's Harbour Methodist burials](https://ngb.chebucto.org/Parish/tb/grn-hbr-meth-bur-1874-1913-tb.shtml)).\n- {v} Church Society list, Heart's Content, 1850 ([NGB](https://ngb.chebucto.org/Church_Rpt/hearts-content-1850-tb.shtml)).\n- {v} \"William, of Green's Harbour\", Lovell's 1871 directory, cited by Seary.\n- {v} Marriage to Mary Hannah Martin, New Harbour, 24 Jan 1873 ([FS](https://www.familysearch.org/ark:/61903/1:1:QK9T-PVLH)).\n- {v} Property: estate file 1880 no. 252 and the *Evening Telegram* auction notice, 12 Nov 1880.\n- {s} That he was the William who rebuilt the *Native* in 1852.\n- {s} William Hopkins, master of the *Apollo*, spring 1856 (*The Courier*, 22 Mar 1856; *The Morning Post*, 20 Mar 1856). Probably our William, not proven. A William Hopkins on the Heart's Content Patriotic Fund list (*Morning Post*, 10 Mar 1855).\n- {l} His parents (best lead: John and Elizabeth)."
+  },
+  {
+   "n": 8,
+   "title": "Levinia: the ancestor the family remembered",
+   "md": "Of all the people in this story, **Levinia (Rowe) Hopkins** has left the fewest records and the deepest mark. No baptism, marriage or burial for her has survived; the Heart's Content registers for her lifetime are lost. Her name comes to us from an unsourced online tree. And yet the family kept saying it for more than seventy years.\n\nIn February 1872, about two years after she died, a Rowe couple at Green's Harbour named their new daughter **\"Levina Hopkins Rowe\"**. Her son John Thomas named his first daughter **Mary Lavinia** (1888) and another **Lavinia** (1895). And her great-granddaughter, Albert and Agnes's youngest, was **Winnie Levinia** (1942–1947).\n\nShe was born about 1830, very likely into one of the Heart's Content Rowe shipbuilding families, and she died about 1870, aged around 40. How she died is not known. Through her son John Thomas, every Hopkins of Green's Harbour in this story descends from her.\n\nA woman's life in an outport of her time was hard work from dawn to dark. While the men fished, the women and children did the \"shore work\": spreading the split and salted cod on the flakes to dry, turning it, and gathering it in before rain. They kept the gardens and the animals, carded and knitted wool, made and mended clothes, and bore and raised large families, often with no doctor nearer than a day's journey.\n\n**Sources and proof**\n- {s} Her name and Rowe surname: online FamilySearch tree, unsourced, supported by the \"Levina Hopkins Rowe\" baptism of 7 Feb 1872 ([NGB](https://ngb.chebucto.org/Vstats/pre-1891-bay-roberts-meth-bap-1867-1886-p-53-83-pdg.shtml)) and by the names her descendants gave their daughters.\n- {v} That William's eldest children were born long before his 1873 marriage, so they had a different mother.\n- {l} Her parents, her marriage, her death. Searched widely with nothing found (fact sheet, Section 8)."
+  },
+  {
+   "n": 9,
+   "title": "The winter of 1879 and the sale of 1880",
+   "md": "**William died in February 1879**, aged 49. He was buried at Green's Harbour on 23 February by the Methodist minister George Paine. The register records no cause and no date of death, which was usual for those years. No notice appeared in any St. John's or Harbour Grace paper. He was one of only two people buried at Green's Harbour that whole year, so there was no epidemic in the village. A death in mid-winter, before the sealing and fishing seasons, points to illness or an accident ashore rather than a loss at sea, but that is an inference. **How William died is not known**, and with no civil death registration in Newfoundland until 1891, it may only ever be found in a minister's journal, a letter, or a family story.\n\nHe died at the worst possible time. Like every outport fisherman, William had almost certainly taken his spring \"supply\" (salt, food, gear and clothing) on credit from his merchant, **H. M. Gibb & Co.** of St. John's, to be paid for with the summer's catch. Now there would be no catch. The family owed \"$300 and upwards\".\n\nLess than two months after the burial, on 19 April 1879, **Hugh M. Gibb** petitioned the Supreme Court to take control of the estate. From St. John's, he told the court that William had left \"a widow but... no children\", and that the estate \"and a considerable quantity of goods supplied by the said firm is now in the possession of the said widow\".\n\nSix days later, across the isthmus at Heart's Content, **George Hopkins**, planter, about 55, swore an affidavit. He could not write and signed with his mark, but he said he was \"well acquainted with the said family\" and that William had left a widow and **seven children**, two of them grown and five under 21. On the paper the clerk had first copied Gibb's words, \"but no children\". They are struck through. George, very likely William's brother, made sure the court knew the children existed.\n\n{img:fs1879_affidavit.jpg|George Hopkins's affidavit, 25 April 1879}\n\n*George Hopkins's affidavit, sworn at Heart's Content on 25 April 1879, naming William's widow \"Maryann\" and seven children. His mark is at the bottom right, beside Richard A. Penney's signature. Supreme Court of Newfoundland, estate of William Hopkins, 1880 file no. 252 (FamilySearch, film 008301630, image 595).*\n\nAt first the court gave the estate to **Mary Hannah**, on 3 May 1879, \"on giving the usual security\". But security meant finding men to stand bond for her, and a widow with small children and an estate already in debt could hardly do that. Sixteen months later, on 15 September 1880, the court granted administration to Hugh Gibb instead.\n\n{img:fs1879_docket.jpg|The court docket for William's estate}\n\n*The back of Gibb's petition. Left: \"Let Admon be granted to the widow Mary Hannah Hopkins on giving the usual security\", May 3/79. Right, written later: administration granted to Hugh M. Gibb, Sept 15th 1880. (FamilySearch, film 008301630, image 604.)*\n\nIn November 1880 the advertisements appeared. *The Evening Telegram* of 12 November carried it on its front page under \"Auction Sales\": **\"Desirable Investment in Trinity Bay\"**, the \"Insolvent Estate of William Hopkins, late of Green's Harbor, deceased\": the dwelling house and stable, the store with stage attached, and about six acres of land under fence, half cultivated. The sale was set for **Friday, 26 November 1880**.\n\nThen it was put off. From 26 November the notice ran under the heading **\"POSTPONED SALE\"**, and the new date was **Monday, 6 December 1880**, at one o'clock, \"in the Commercial Sale-Room\" in St. John's. The house was sold, if it sold at all, in an auction room on the other side of the Avalon Peninsula, a long way from Green's Harbour.\n\n{img:et1880_auction.jpg|The auction notice, Evening Telegram, 12 November 1880}\n\n*The auction notice for William's house, stable, store, stage and land. The Evening Telegram (St. John's), Friday 12 November 1880, page 1.*\n\nSix days before the first sale date, on 20 November, William's daughter **Leah** married John Reed at Green's Harbour.\n\n**Diphtheria, 1880.** That same fortnight, a few miles away across the isthmus at Heart's Content, where William had grown up and where his brother George still lived, the children were dying. On 4 December 1880, two days before the sale, the *Harbor Grace Standard* reported that diphtheria was \"raging with great violence\" at Heart's Content. Twelve children had died, most of them within a day or two of falling ill, and there were more than twenty new cases. Among the dead was **Catherine Hopkins, aged 6**. The others named included William Piles, 14, Janet Mitchell, 14, Alfrida Budden, 10, John Rowe, 7, and a Warren child of 5. Catherine's parents are not named, but in a harbour where the Hopkins were one of the main families, she was very likely kin to William's children.\n\nDiphtheria was one of the most feared diseases of the time. It struck children above all, closing the throat with a thick membrane until they could not breathe. There was no antitoxin until the 1890s and no vaccine until the 1920s, so a doctor, if one could be reached, could do almost nothing. In a small harbour it could take a family's children one after another within a week.\n\nWho bought William's house is still unknown. No newspaper named a buyer, and the Telegram notice last ran on 4 December. Nor do we know whether anything was left over for the widow and children once the merchant and the court had been paid.\n\n**Sources and proof**\n- {v} Supreme Court probate packet, William Hopkins, 1879–1880 (FamilySearch IGN 008301630, images 591–606): Gibb's petition, George's affidavit, the citation served on \"Mary Anna Hopkins\" and \"Emma Read\" on 30 Apr 1879, and the two docket orders.\n- {v} *The Evening Telegram*, 12 Nov 1880, p. 1, and the \"Postponed Sale\" notices of 26 Nov ([DAI](https://collections.mun.ca/digital/collection/telegram18/id/23833)), 30 Nov ([DAI](https://collections.mun.ca/digital/collection/telegram18/id/23848)) and 4 Dec 1880 ([DAI](https://collections.mun.ca/digital/collection/telegram18/id/23863)); *The Newfoundlander*, 16 Nov – 10 Dec 1880, creditors' notice ([DAI](https://collections.mun.ca/digital/collection/newfoundland/id/22284)).\n- {v} Diphtheria at Heart's Content and the death of Catherine Hopkins, 6: *Harbor Grace Standard*, 4 Dec 1880 ([DAI](https://collections.mun.ca/digital/collection/hgstandard/id/5645)). {l} Her parents.\n- {v} No death notice found in nine St. John's and Harbour Grace papers, Feb–Mar 1879.\n- {s} That George was William's brother; that the \"goods\" were the spring supply; that the widow lost administration because she couldn't find sureties.\n- {l} The buyer. One lead: Gibb's Green's Harbour agent was Robert Cranford, and William's daughter Cecilia married a Cranford in 1881. **Next:** Registry of Deeds, St. John's, for a conveyance by Hugh M. Gibb, 1880–82 (plan and drafts in [archive_request_drafts.md](#))."
+  },
+  {
+   "n": 10,
+   "title": "Mary Hannah and the road to Boston",
+   "md": "**Mary Hannah Butler** was born on 2 June 1837 at Port de Grave, daughter of John and Mary Butler, Methodists. At 19 she married William Martin, and their daughter **Velina** was born on 29 February 1860. William Martin died young, and in 1873 the widowed Mary Hannah married William Hopkins and moved to Green's Harbour, taking on five stepchildren. She was widowed a second time at about 41, and lost her home a year and a half later.\n\nAfter the auction of 1880, Mary Hannah vanishes from every record found so far. But her children didn't stay. Her son James Benjamin Butler, named with her maiden name, is not found again after his baptism. Her daughters went to Massachusetts.\n\nThey were part of a great movement. From the 1880s onward, thousands of Newfoundlanders, many of them young women, left for \"the Boston States\", where there was steady wage work in factories, shops and domestic service. Chelsea, Somerville and Boston itself had large Newfoundland and Maritime communities, and a girl who went up often brought her sisters after her.\n\n**Velina** married John C. Moore, and their son William was born in Newfoundland around 1884; by 1890 they were in Massachusetts. John Moore died in 1893, the year their daughter Ethel May was born at Chelsea, just across the river from Boston. Velina then made a life with **Fred M. Wilband** of Saint John, New Brunswick, and formally married him in 1907. She died in Boston on 12 May 1912, aged 52, of **cancer of the uterus**, and was buried at Garden Cemetery, Chelsea.\n\n**Ethel Minnie Hopkins**, William's daughter, lost her father at 5 and her home at nearly 7, and emigrated in 1887, aged 13. On 27 December 1893, as \"Minnie E. Hopkins\", she married **Frank Jones** at Chelsea; the record names her parents as William and Mary H. Butler. In 1900 she and Velina lived on the same census page. Ethel named her children **Leah May**, **Ethel Velina** and **William**, after her two half-sisters and her father. The family moved from Chelsea to Boston and then Somerville, and Ethel died on 2 February 1957, aged 83.\n\nMary Hannah very likely went to Massachusetts with her daughters, perhaps remarrying under a new name, but that is not yet shown.\n\n**Sources and proof**\n- {v} Mary Hannah's baptism ([NGB](https://ngb.chebucto.org/Vstats/pre-1891-bay-roberts-meth-bap-1836-1851-p-1-24-pdg.shtml)) and first marriage ([FS](https://www.familysearch.org/ark:/61903/1:1:QK9T-FF2N)).\n- {v} Velina's death record naming her parents ([FS](https://www.familysearch.org/ark:/61903/1:1:N4QC-FB1)); her 1907 marriage ([FS](https://www.familysearch.org/ark:/61903/1:1:N4XV-9T7)); her grave ([Find a Grave 199128701](https://www.findagrave.com/memorial/199128701/velina-wilband)). {s} Cause of death from the Find a Grave biography, until the certificate image is checked.\n- {v} Ethel's marriage ([FS](https://www.familysearch.org/ark:/61903/1:1:FHCF-F36)) and 1900 census. {s} Her 1957 death, from the Boston obituary index.\n- {l} Mary Hannah after 1880; James Benjamin after 1877."
+  },
+  {
+   "n": 11,
+   "title": "The ones who stayed: Emma, Leah, Cisley and Archibald",
+   "md": "Levinia's other children stayed in Trinity Bay and married into its families.\n\n**Emma**, the eldest, married **James Reid** of Old Perlican at New Harbour in November 1872, a few weeks before her father remarried. In April 1879 the constable served the court papers on her as \"Emma Read\". She and James raised a family at Green's Harbour. James died of **pulmonary tuberculosis** on 12 October 1914, aged 65; Emma died of **\"heart trouble\"** ten months later, on 16 August 1915, also 65. Dr. Tait attended them both. Tuberculosis, \"consumption\", was the great killer of Newfoundland in those years, spreading easily in small crowded houses through long winters.\n\n**Leah** married **John Reed** at Green's Harbour on 20 November 1880, the week of the auction. Their son, born the next September, was named **William James**, very likely for her father. Leah died in 1917.\n\n**Cecilia, \"Cisley\"**, was about 18 when her father died. In 1877 she had witnessed a Rowe wedding at Green's Harbour, and in July 1881 she married **James Cranford** at New Harbour. She died in 1912.\n\n**Archibald** was about 13 in 1879. He is probably the Archibald Hopkins who married **Caroline Hutching** at Bay Bulls Arm (Sunnyside) in 1892, and was a fisherman at \"the Bottom\" of Bay Bull's Arm in 1898. He died on 30 May 1921 and was buried at Sunnyside. In the census taken that summer, a widowed Caroline and a young woman named Mary Hopkins, born 1892, were living in a Hutchings household there, possibly his widow and daughter.\n\nIn 1905 Archibald was appointed to the Bay Bulls Arm Road Board, though he had resigned by June. In November 1914 he was a patient at the General Hospital in St. John's. Bay Bulls Arm was where the first transatlantic cable had been landed in 1858, a few years before Archibald was born (Chapter 6). ({v} *Daily News* and other St. John's papers, via the Digital Archives Initiative; that this Archibald is William's son is still {s}.)\n\n**Sources and proof**\n- {v} Emma's marriage ([FS](https://www.familysearch.org/ark:/61903/1:1:QK9T-PVL3)) and both Reid deaths with causes ([Green's Harbour Methodist burials 1913–34](https://ngb.chebucto.org/Parish/tb/grn-hbr-meth-bur-1913-1934-tb.shtml)).\n- {v} Leah's marriage ([NGB](https://ngb.chebucto.org/Vstats/pre-1891-greens-hbr-ang-mar-1874-1890-p-22-33-tb.shtml)).\n- {v} Cisley's marriage ([FS](https://www.familysearch.org/ark:/61903/1:1:QK9T-5385)). {s} That she was William's daughter.\n- {s} Archibald as William's son; {v} the 1898 directory entry; {l} Caroline and Mary in 1921."
+  },
+  {
+   "n": 12,
+   "title": "John Thomas and Maria from Labrador",
+   "md": "**John Thomas Hopkins** was born at Heart's Content in May 1861. He lost his mother at about 9 and his father at about 18, and at 19 watched the family home sold at auction. He stayed at Green's Harbour anyway, and built his life there as a **fisherman and carpenter**. Losing everything young may be why he learned a trade as well as the fishery.\n\nHis wife, **Maria McKenny**, was born in February 1861 at **Henley Harbour, Labrador**, on the Strait of Belle Isle, the daughter of Edward and Mary McKenny. Trinity Bay men went \"down on the Labrador\" every summer for the fishery, and that is very probably how John Thomas met her. Each June, schooners from Conception and Trinity Bays sailed north, some to fish from the vessel along the coast (the \"floaters\") and others to fish from rooms ashore at harbours like Henley Harbour (the \"stationers\"), often carrying whole families, and came home in the fall with the salted catch. Their marriage, about 1887, hasn't been found; it was likely recorded in a Labrador or Methodist register that isn't transcribed.\n\nIn 1889 John Thomas, 28, was on the Green's Harbour voters list, \"born Heart's Content, father William Hopkins\": the record that proves the whole line back to William.\n\nTheir first child, **Mary Lavinia**, born in July 1888 and named for his mother, died at eight months. **Cecilia**, born in 1891, died on 17 September 1906, aged 15; no cause is recorded. **Lavinia** (1895) grew up and married a Seward, living to 1987. Then came two sons, **Albert Henry** (1898) and **Archibald** (1900).\n\nJohn Thomas was not a man to be pushed around. In early 1882, Hugh Gibb was still trying to squeeze the last value out of William's estate. Through his agent at Green's Harbour, Robert Cranford, he sued a man named Abraham Collins for a horse, claiming it had belonged to William. The horse had been sold to Collins by \"John Hopkins, a son of the deceased\". John, about 21, told the court at Harbour Grace that he had bought the horse himself and it was his to sell. **The court found against Gibb.** It is a small case, but it is the first time we hear John Thomas speak, and he was standing up for himself against the merchant who had taken his father's house.\n\n{img:hgs1882_horse.jpg|The horse case, 1882}\n\n*\"R. M. Gibb, St. John's (per Robert Cranford, Greens Harbor, Trinity Bay) vs. Abraham Collins\": John Hopkins, \"a son of the deceased\", proves the horse was his own. Harbor Grace Standard, 4 March 1882. Memorial University Digital Archives Initiative.*\n\nHe also went to sea in his own right. From 1905 to 1909 a John Hopkins of Green's Harbour was master of the schooner ***Water Lilly***, carrying lumber, shingles and general supplies between St. John's and Green's Harbour, and in the fall of 1909 he brought the schooner ***Ocean Bride*** into port with 43,000 feet of lumber from Brown's Arm in Notre Dame Bay. As a carpenter, he knew lumber. And in November 1920 a \"John Hopkins, Green's Hr.\" put a notice in the paper about a small black horse that had strayed onto his land.\n\nIn his lifetime the outside world came steadily closer to Green's Harbour. In 1884 the new Newfoundland Railway reached Whitbourne and, that November, Harbour Grace, and by 1898 trains ran across the island to Port aux Basques. He saw the 1914 sealing disaster, when 78 men of the SS *Newfoundland* froze to death on the ice and the SS *Southern Cross* was lost with all hands in the same storm, and he saw the First World War take away a generation of young men. On 1 July 1916, at Beaumont-Hamel in France, the Newfoundland Regiment went into the attack about 800 strong, and only 68 answered the roll call the next morning. In 1925 the Methodist Church, his family's church, became part of the new United Church of Canada, which is why the family's later graves are in Faith United Church Cemetery.\n\nIn old age John Thomas and Maria lived with both sons and their families in the same house. In 1935, at 75, he was still the head of the household. He died at Green's Harbour on **14 April 1938**, aged 77. Maria died around 1939. They share a headstone at Green's Harbour, which gives slightly different years.\n\n**Sources and proof**\n- {v} 1889 voters list ([NGB](https://ngb.chebucto.org/Lists/89vl-greens-hr-tb.shtml)); 1921 and 1935 censuses.\n- {v} Death, 14 Apr 1938, government death register ([FS](https://www.familysearch.org/ark:/61903/1:1:QKQF-874G)). The headstone reads 1859–1939; the register is the better source.\n- {s} Maria's surname and parents: Battle Harbour baptism of Maria McKenny, 22 Feb 1861, Henley Harbour, matching the census ([NGB](https://ngb.chebucto.org/Vstats/pre-1891-battle-hr-ce-bap-1856-1861-v113-p-21-30-lab.shtml)).\n- {v} The horse case: *Harbor Grace Standard*, 4 Mar 1882.\n- {s} Master of the *Water Lilly* (*Daily News*, 20 Nov 1905; *Evening Telegram*, 23 Nov 1905 and 15 Oct 1906; harbour directories 1907 and 1909) and the *Ocean Bride* (*Evening Chronicle*, 30 Sep 1909; *Daily News*, 10 Nov 1909). Very likely John Thomas, the only John Hopkins head of household at Green's Harbour; and a different vessel from the New Perlican brig *Water Lily* lost in 1909. {s} The 1920 \"Astray\" notice (*Daily News*, 19 Nov 1920).\n- {l} Maria's exact death date (no death registration found) and the couple's marriage.\n- Background: the railway to Whitbourne and Harbour Grace in 1884 and the cross-island service of 1898 ([Heritage NL, Mainline Construction](https://www.heritage.nf.ca/articles/economy/mainline-construction.php)); the Labrador fishery, the 1914 sealing disaster, Beaumont-Hamel and the 1925 church union, Heritage Newfoundland and Labrador ([heritage.nf.ca](https://www.heritage.nf.ca))."
+  },
+  {
+   "n": 13,
+   "title": "Albert Henry: a soldier of 1918",
+   "md": "**Albert Henry Hopkins** was born at Green's Harbour on 3 February 1898. At about twenty he was in the army: not the Newfoundland Regiment, but the **Canadian Expeditionary Force**, regimental number **3182235**, with his mother Maria named as next of kin. Numbers in that range were given to men called up under Canada's Military Service Act of 1917, under which conscription began in January 1918. That suggests Albert was working in Canada, perhaps in the Nova Scotia mines or on mainland labour, when he was conscripted.\n\nHis obituary in 1964 called him plainly \"a veteran of the First World War.\" His full service file, which would show when and where he enlisted, whether he went overseas, and when he was discharged, is held by Library and Archives Canada. It hasn't been examined yet; it can be found on the Library and Archives Canada website by searching \"Hopkins, Albert\", number 3182235. No newspaper mention of him was found for 1916–1919.\n\nAfter the war he came home. On 9 December, about 1921, at the railway town of **Whitbourne**, he married **Agnes Langer** of Green's Harbour. He was 23 and a **labourer**; both were Methodists. They raised seven children at Green's Harbour, living for years in the same house as his parents.\n\nThe 1930s were hard. When the price of fish collapsed in the Great Depression, Newfoundland could no longer pay its debts. In 1934 its elected government was suspended and the country was run by a Commission of Government appointed from London. Between a quarter and a third of Newfoundland's people were on the \"dole\" each year of the decade, a monthly ration of flour, molasses, tea and other basics, and in the outports families grew what they could. Malnutrition spread, and with it beriberi and tuberculosis. On 26 July 1939, with about a hundred men out of work at Green's Harbour, Albert and **John Hopkins Jr.** were among those who signed a resolution asking the government for road work on the Glover Road to Harbour Grace, and it was printed in the *Daily News*. Within weeks the Second World War had begun, and over the next few years wartime work, building bases for the British, Canadian and American forces at places like Argentia, Gander and St. John's, brought wages back to Newfoundland. The number on relief fell from about 75,000 in 1939 to under 7,000 by the end of 1942.\n\n{img:dn1939_roadwork.jpg|Green's Harbour Asks Road Work, 1939}\n\n*\"Green's Harbour Asks Road Work\", signed by the Citizens of Green's Harbour, including Albert Hopkins and John Hopkins Jr. (right column, near the bottom). The Daily News (St. John's), 3 August 1939, page 5. Memorial University Digital Archives Initiative.*\n\nAgnes spent time as a patient at the Sanatorium in St. John's, the tuberculosis hospital, where patients often stayed for many months. On 5 April 1958 she came home, the paper said, \"fully recovered.\" By then Newfoundland had been a province of Canada for nine years, since Confederation on 31 March 1949, and new drugs were at last curing tuberculosis.\n\n{img:et1958_agnes.jpg|Mrs. Albert Hopkins home from the Sanatorium}\n\n*From the Green's Harbour news column. The Evening Telegram, 12 April 1958. Memorial University Digital Archives Initiative.*\n\nThey knew grief. Their youngest, **Winnie Levinia**, died on 11 May 1947, aged 4 years and 8 months. Their son **Albert Ernest** died on 26 September 1963, aged only 33.\n\n**Albert's own death came a year later, in an accident.** On 21 September 1964 he was one of six people riding in the back of a pick-up truck at Green's Harbour when the axle broke and a wheel came off. Albert jumped, and struck his head. He was taken to Carbonear, and then sent on toward the General Hospital in St. John's, but he died on the way. His son **Jack** jumped too, and was treated at Carbonear Hospital for head injuries and released. The driver and owner of the truck, Gordon Marsh of Green's Harbour, and the other passengers were believed to have escaped injury. Albert was in his 66th year. His obituary in the *Evening Telegram* named his widow \"Aggie\", three sons, two daughters, a brother and a sister, and grandchildren, and recorded that the Reverend Hickman of the United Church took the service before a large crowd. Agnes outlived him by nearly thirty years and died in 1993. They are buried at Faith United Church Cemetery, Green's Harbour.\n\n{img:et1964_accident.jpg|Jumps from truck, man, 66, killed}\n\n*\"Jumps from truck, man, 66, killed.\" The Evening Telegram, 22 September 1964, page 4. Memorial University Digital Archives Initiative.*\n\n{img:et1964_obit.jpg|Obituary of Albert Hopkins}\n\n*Albert's obituary. The Evening Telegram, 9 October 1964. Memorial University Digital Archives Initiative. His photo in uniform is on his [Find a Grave memorial](https://www.findagrave.com/memorial/178875349).*\n\n**Sources and proof**\n- {v} Baptism 1898; NGB list of Newfoundlanders in the Canadian Army ([NGB](https://ngb.chebucto.org/NFREG/WWI/ww1-cdn-army-davis-hynes.shtml)); service number on his grave ([Find a Grave 178875349](https://www.findagrave.com/memorial/178875349)).\n- {s} That he was a 1918 conscript working in Canada (from the number range).\n- {v} Marriage, Trinity Bay marriages 1920–22, vol. 9 ([NGB](https://ngb.chebucto.org/Vstats/post-1891-vol-9-mar-1920-1922-tb.shtml)). Agnes is recorded as 22, which doesn't quite fit the 1904 birth year on her grave; one of the two is off.\n- {v} Deaths of Winnie Levinia, Albert Ernest, Albert Henry and Agnes (Find a Grave). Causes of Winnie's and Albert Ernest's deaths not yet found.\n- {v} 1939 resolution (*Daily News*, 3 Aug 1939); Agnes home from the Sanatorium (*Evening Telegram*, 12 Apr 1958).\n- Background: the Commission of Government, the dole and relief numbers ([Heritage NL, Great Depression impacts](https://www.heritage.nf.ca/articles/politics/depression-impacts.php); [The Commission of Government](https://www.heritage.nf.ca/law/commission_gov.html)); Canada's Military Service Act and Confederation, Heritage Newfoundland and Labrador.\n- {v} The 1964 accident and Jack's injuries (*Evening Telegram*, 22 and 25 Sep 1964; *Daily News*, 24 Sep 1964; *Western Star*, 22 Sep 1964); obituary (*Evening Telegram*, 9 Oct 1964)."
+  },
+  {
+   "n": 14,
+   "title": "Jack and Jane",
+   "md": "**William John \"Jack\" Hopkins** was born on 29 June 1923 at Green's Harbour and baptised there that August by the Reverend Isaac French. He was the eldest of seven: Archibald (\"Arch\"), Joe, Albert Ernest, Nellie, Cecily and little Winnie. He grew up in the Depression years, in a house shared with his grandparents, and at 22, in 1945, he was still single and living at home.\n\nHe married **Patricia Jane \"Jane\" Hutchings**, who came from New York. How a Green's Harbour man and a New York woman met is one of the stories still to be gathered from family memory.\n\nJack's brothers and sisters left their own traces. **Joe** (1927–2023) was married to Florence Fost for 69 years, and his obituary remembers that he \"could be very sarcastic at times, in a fun way.\" **Cecily** (1937–2020) worked at Higdon's Seafoods until the cod moratorium, volunteered at the Salvation Army thrift store and a school breakfast program, loved to go trouting, and was known for a comical personality that covered her shyness. The moratorium, declared on 2 July 1992, closed the northern cod fishery and put some 30,000 Newfoundlanders out of work almost overnight.\n\nIn September 1964 Jack was riding in the back of the pick-up truck with his father when it broke down at Green's Harbour. Albert was killed. Jack jumped too and hurt his head; he was treated at Carbonear Hospital and released (Chapter 13). He lived another forty years. Jane died in 1994. Jack died at home in Green's Harbour on **24 July 2005**, aged 82, and is buried there.\n\n**Sources and proof**\n- {v} Baptism ([NGB](https://ngb.chebucto.org/Parish/tb/grn-hbr-meth-bap-1916-1923-tb.shtml)); 1935 and 1945 censuses; graves ([Jack](https://www.findagrave.com/memorial/290904116), [Jane](https://www.findagrave.com/memorial/178657144)); siblings' obituaries on Find a Grave.\n- Jane's maiden name and New York origin: family-supplied.\n- Background: the 1992 northern cod moratorium, Heritage Newfoundland and Labrador ([heritage.nf.ca](https://www.heritage.nf.ca)).\n- **Still to find:** Jack's work, any wartime service, and his full 2005 obituary (Warren's Funeral Home, Dildo, or *The Telegram*)."
+  },
+  {
+   "n": 15,
+   "title": "The family today",
+   "md": "*Living family members are shown by name only.*\n\nJack and Jane's children were **Nial**, **Peter Daniel**, **John**, **Robert**, **Victor**, **Winnie** and **Ann**. Peter Daniel Hopkins was born on 9 April 1966 and died on 27 January 2025; he is buried at Faith United Church Cemetery in Green's Harbour, near his parents and grandparents.\n\n**Nial Hopkins** and **Shirley Hussey** are the parents of **Kenneth Hopkins** and **Tina Hopkins**.\n\nKenneth's son is **William Hopkins**, the tenth generation of this story. He carries the name of the William who built up a premises at Green's Harbour in the 1870s and lost it at auction in 1880.\n\n**Sources and proof**\n- Family-supplied. {v} Peter Daniel's burial ([FamilySearch Find a Grave index](https://www.familysearch.org/ark:/61903/1:1:XQ3P-NGXR))."
+  },
+  {
+   "n": 99,
+   "title": "Epilogue: the names that carried on, and what's still unknown",
+   "md": "Families in Trinity Bay kept their dead close by naming children after them, and the Hopkins names tell their own story. **William** comes down from the planter of Green's Harbour to Leah's son, Ethel's son, Jack, and the family of today. **Levinia** passed from a woman with no surviving records to a Rowe baby, two granddaughters and a great-granddaughter. **Velina, Leah, Emma, Archibald and Cecilia** each turn up again a generation later.\n\n**The biggest open questions:**\n1. **William's parents.** Best lead: John and Elizabeth Hopkins of Heart's Content, through George's 1879 affidavit. Land records and DNA are the way forward.\n2. **Levinia's family**, and how she died.\n3. **How William died** in February 1879, and **who bought the house** in 1880.\n4. **Mary Hannah after 1880**, and her son James Benjamin.\n5. **Albert's war service file** at Library and Archives Canada (no. 3182235).\n6. **The link from the Christchurch Hopkins** to Edward of 1768: Harry's 1719 will and inventory, the 1730 petition image, and a Y-DNA test.\n\n---\n\n*Compiled 25 Nov 2026 from the Hopkins family research. Status marks follow the fact sheet. Revised 27 Nov 2026 with the 1880 sale and diphtheria findings and historical background.*"
+  }
+ ]
+}
