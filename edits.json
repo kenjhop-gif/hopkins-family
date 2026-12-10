@@ -27,6 +27,10 @@
   "u-JK-photo-mxhqhrba.jpg": {
    "alt": "Photo of William John \"Jack\" Hopkins",
    "caption": ""
+  },
+  "u-JK-photo-mxhqifxi.jpg": {
+   "alt": "Photo of William John \"Jack\" Hopkins",
+   "caption": ""
   }
  },
  "media": {
@@ -37,7 +41,8 @@
    "u-JT-photo-mxhq8vlc.jpg"
   ],
   "JK": [
-   "u-JK-photo-mxhqhbbd.jpg"
+   "u-JK-photo-mxhqhbbd.jpg",
+   "u-JK-photo-mxhqifxi.jpg"
   ]
  },
  "story": {
@@ -48,7 +53,8 @@
    "u-AH-photo-mxhqb02m.jpg"
   ],
   "JK": [
-   "u-JK-photo-mxhqhbbd.jpg"
+   "u-JK-photo-mxhqhbbd.jpg",
+   "u-JK-photo-mxhqifxi.jpg"
   ]
  }
 }
