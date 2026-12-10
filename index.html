@@ -725,6 +725,9 @@ const REPO='kenjhop-gif/hopkins-family';
 let ghTok=store.get('hf-gh','');
 let EDITS={};const LOCAL={};
 const imgSrc=f=>LOCAL[f]||'img/'+f;
+// The public site can take a while to publish new pictures, so read them straight from GitHub until it does
+const RAW='https://raw.githubusercontent.com/'+REPO+'/main/';
+addEventListener('error',e=>{const t=e.target;if(t?.tagName==='IMG'&&/\/img\/u-[\w.\-]+$/.test(t.src)&&!t.src.startsWith(RAW))t.src=RAW+'img/'+t.src.split('/img/')[1]},true);
 const b64=t=>btoa(unescape(encodeURIComponent(t))),unb64=t=>decodeURIComponent(escape(atob(t.replace(/\s/g,''))));
 async function gh(path,opt={}){
   const r=await fetch('https://api.github.com/repos/'+REPO+'/contents/'+path+(opt.method?'':'?t='+Date.now()),{method:opt.method||'GET',body:opt.body,cache:'no-store',headers:{Authorization:'Bearer '+ghTok,Accept:'application/vnd.github+json'}});
@@ -745,7 +748,8 @@ function applyEdits(){
 async function loadEdits(){
   try{
     if(ghTok){const j=await gh('edits.json');EDITS=j?JSON.parse(unb64(j.content)):{}}
-    else{const r=await fetch('edits.json',{cache:'no-cache'});EDITS=r.ok?await r.json():{}}
+    else{let r=await fetch(RAW+'edits.json?t='+Math.floor(Date.now()/60000),{cache:'no-cache'}).catch(()=>null);
+      if(!r?.ok)r=await fetch('edits.json',{cache:'no-cache'});EDITS=r.ok?await r.json():{}}
   }catch(e){EDITS=EDITS||{}}
   applyEdits();
 }
