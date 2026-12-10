@@ -932,7 +932,7 @@ function route(){
   if(sel&&P[sel])select(sel);
 }
 try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude/.test(location.hostname))navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
-fetch('data.json').then(r=>r.json()).then(async d=>{
+fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(async d=>{
   D=d;CAP=d.captions||{};d.people.forEach(p=>P[p.id]=p);d.families.forEach(f=>F[f.id]=f);
   await loadEdits();computeMain();
   addEventListener('hashchange',route);route();
