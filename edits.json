@@ -19,6 +19,10 @@
   "u-AH-photo-mxhqb02m.jpg": {
    "alt": "Photo of Albert Henry Hopkins",
    "caption": ""
+  },
+  "u-JK-photo-mxhqhbbd.jpg": {
+   "alt": "Photo of William John \"Jack\" Hopkins",
+   "caption": ""
   }
  },
  "media": {
@@ -27,6 +31,9 @@
   ],
   "JT": [
    "u-JT-photo-mxhq8vlc.jpg"
+  ],
+  "JK": [
+   "u-JK-photo-mxhqhbbd.jpg"
   ]
  },
  "story": {
@@ -35,6 +42,9 @@
   ],
   "AH": [
    "u-AH-photo-mxhqb02m.jpg"
+  ],
+  "JK": [
+   "u-JK-photo-mxhqhbbd.jpg"
   ]
  }
 }
