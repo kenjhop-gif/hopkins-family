@@ -361,7 +361,8 @@ function openSettings(){
   <p style="margin:0 0 10px;color:var(--mute);font-size:14.5px">The tree opens on <b style="color:var(--ink)">${esc(P[home()].name)}</b>. To change it, open someone's details and tap "Make home person".</p>
   ${homeId?`<div class="opts"><button id="rh">Reset to default</button></div>`:''}
   <h3 style="font-size:15px;margin:6px 0 10px">Adding pictures (Ken only)</h3>
-  ${ghTok?`<p style="margin:0 0 10px;color:var(--mute);font-size:14.5px">Editing is on for this device. Open anyone's profile to add or change their pictures.</p><div class="opts"><button id="edoff">Turn off editing</button></div>`:`<p style="margin:0 0 10px;color:var(--mute);font-size:14.5px">Paste your GitHub key to add profile pictures and photos from this device.</p><label class="fld">GitHub key<input type="password" id="tok" autocomplete="off"></label><div class="opts"><button id="edon">Turn on editing</button></div><p class="edmsg" id="tokmsg"></p>`}
+  ${ghTok?`<p style="margin:0 0 10px;color:var(--mute);font-size:14.5px">Editing is on for this device. Open anyone's profile to add or change their pictures.</p><div class="opts"><button id="edoff">Turn off editing</button></div>
+  <label class="fld">Google Photos client ID (optional)<input type="text" id="gpc" autocomplete="off" value="${esc(gpClient)}" placeholder="....apps.googleusercontent.com"></label><div class="opts"><button id="gpsave">${gpClient?'Update':'Save'} Google Photos ID</button></div><p class="edmsg" id="gpmsg">${gpClient?'Google Photos picking is on.':''}</p>`:`<p style="margin:0 0 10px;color:var(--mute);font-size:14.5px">Paste your GitHub key to add profile pictures and photos from this device.</p><label class="fld">GitHub key<input type="password" id="tok" autocomplete="off"></label><div class="opts"><button id="edon">Turn on editing</button></div><p class="edmsg" id="tokmsg"></p>`}
   <p class="key">Settings are saved on this device.</p>`;
   $('ovSet').classList.add('on');
   $('sx').onclick=()=>$('ovSet').classList.remove('on');
@@ -369,6 +370,7 @@ function openSettings(){
   $('setBody').querySelectorAll('[data-ap]').forEach(b=>b.onclick=()=>{appear=b.dataset.ap;store.set('hf-appear',appear);applyAppear();openSettings()});
   $('setBody').querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{avStyle=b.dataset.a;store.set('hf-avatar',avStyle);redraw();openSettings()});
   const rh=$('rh');if(rh)rh.onclick=()=>{homeId='';store.set('hf-home','');openSettings()};
+  const gs=$('gpsave');if(gs)gs.onclick=()=>{gpClient=$('gpc').value.trim();store.set('hf-gpc',gpClient);gpTok=null;$('gpmsg').className='edmsg';$('gpmsg').textContent=gpClient?'Saved. Google Photos picking is on.':'Google Photos picking is off.'};
   const eo=$('edoff');if(eo)eo.onclick=()=>{ghTok='';store.set('hf-gh','');openSettings();route()};
   const en=$('edon');if(en)en.onclick=async()=>{const t=$('tok').value.trim();if(!t)return;$('tokmsg').className='edmsg';$('tokmsg').textContent='Checking the key...';
     try{const r=await fetch('https://api.github.com/repos/'+REPO,{headers:{Authorization:'Bearer '+t,Accept:'application/vnd.github+json'}});const j=await r.json();
@@ -758,6 +760,30 @@ async function saveEdits(change,msg){
   }
   throw new Error('Someone else was saving at the same moment. Please try again.');
 }
+/* Google Photos Picker API: sign in with Google, open the Google Photos picker, then fetch the chosen picture */
+let gpClient=store.get('hf-gpc',''),gpTok=null;
+const GPS='https://www.googleapis.com/auth/photospicker.mediaitems.readonly',GPA='https://photospicker.googleapis.com/v1/';
+function gsiLoad(){return window.google?.accounts?.oauth2?Promise.resolve():new Promise((res,rej)=>{const sc=document.createElement('script');sc.src='https://accounts.google.com/gsi/client';sc.onload=res;sc.onerror=()=>rej(new Error('Could not reach Google. Check the internet connection.'));document.head.appendChild(sc)})}
+function gpToken(){return new Promise(async(res,rej)=>{try{await gsiLoad();google.accounts.oauth2.initTokenClient({client_id:gpClient,scope:GPS,
+  callback:r=>{if(r.error||!r.access_token)return rej(new Error('Google sign-in did not finish ('+(r.error||'no access')+').'));gpTok={t:r.access_token,exp:Date.now()+((r.expires_in||3600)-120)*1000};res()},
+  error_callback:e=>rej(new Error(e?.type==='popup_closed'?'Google sign-in was closed.':'Google sign-in was blocked. Allow pop-ups for this site and try again.'))}).requestAccessToken()}catch(e){rej(e)}})}
+const gpOk=()=>gpTok&&gpTok.exp>Date.now();
+async function gpApi(path,opt={}){const r=await fetch(GPA+path,{method:opt.method||'GET',headers:{Authorization:'Bearer '+gpTok.t}});if(!r.ok)throw new Error('Google Photos said '+r.status+'. Please try again.');return r.status===204||opt.method==='DELETE'?null:r.json()}
+const secs=t=>parseFloat(String(t||'').replace('s',''))||0;
+async function gpPick(win,say){
+  let sess;try{sess=await gpApi('sessions',{method:'POST'})}catch(e){win.close();throw e}
+  win.location=sess.pickerUri.replace(/\/$/,'')+'/autoclose';
+  say('Choose one picture in Google Photos, then tap Done. Waiting...');
+  const iv=Math.max(2,secs(sess.pollingConfig?.pollInterval)||3)*1000,end=Date.now()+(secs(sess.pollingConfig?.timeoutIn)||600)*1000;
+  while(Date.now()<end){await new Promise(r=>setTimeout(r,iv));const st=await gpApi('sessions/'+sess.id);if(st.mediaItemsSet)break}
+  try{const l=await gpApi('mediaItems?pageSize=10&sessionId='+encodeURIComponent(sess.id));
+    const it=(l.mediaItems||[]).find(m=>/^image\//.test(m.mediaFile?.mimeType||''));
+    if(!it)throw new Error(l.mediaItems?.length?'That was a video. Please choose a photo.':'No picture was chosen.');
+    let r;try{r=await fetch(it.mediaFile.baseUrl+'=w2048-h2048',{headers:{Authorization:'Bearer '+gpTok.t}})}catch(e){throw new Error('Google Photos would not send the picture to this page. Save it to your device from Google Photos and choose it with "Choose a picture" instead.')}
+    if(!r.ok)throw new Error('Google Photos would not send the picture ('+r.status+').');
+    return await r.blob()}
+  finally{gpApi('sessions/'+sess.id,{method:'DELETE'}).catch(()=>{})}
+}
 function shrink(file,square){return new Promise((res,rej)=>{
   const u=URL.createObjectURL(file),im=new Image();
   im.onload=()=>{let w=im.naturalWidth,h=im.naturalHeight,sx=0,sy=0,sw=w,sh=h,max=square?600:1600;
@@ -771,7 +797,8 @@ function editDialog(id,kind,inStory){
   const p=P[id],pp=kind==='pp';let data=null;
   $('edBody').innerHTML=`<button class="x" id="ex" aria-label="Close" style="position:relative;float:right">${ic('x')}</button><h2>${pp?'Profile picture':'Add a photo'}</h2>
   <p style="margin:0 0 12px;color:var(--mute);font-size:14.5px">${esc(p.name)}</p>
-  <label class="fld">Choose a picture<input type="file" id="ef" accept="image/*" style="display:block;margin-top:6px"></label><img id="epv" class="edprev ${pp?'sq':''}" alt="" hidden>
+  <label class="fld">Choose a picture<input type="file" id="ef" accept="image/*" style="display:block;margin-top:6px"></label>
+  ${gpClient?`<div class="edbar" style="margin:-4px 0 12px"><button class="btn" id="egp">${gpOk()?'Pick from Google Photos':'Connect Google Photos'}</button></div>`:''}<img id="epv" class="edprev ${pp?'sq':''}" alt="" hidden>
   ${pp?'':`<label class="fld">Short title<input type="text" id="ea" maxlength="120" placeholder="e.g. William's house at Green's Harbour"></label>
   <label class="fld">Caption: what it is and where it came from<textarea id="ec" placeholder="e.g. Photo from the family album, about 1920. Supplied by Ken Hopkins."></textarea></label>
   <label class="fld ck"><input type="checkbox" id="es" ${inStory?'checked':''}>Also show it in the life story</label>`}
@@ -780,7 +807,12 @@ function editDialog(id,kind,inStory){
   $('ovEd').classList.add('on');
   const say=(t,err)=>{$('em').className='edmsg'+(err?' err':'');$('em').textContent=t};
   $('ex').onclick=()=>$('ovEd').classList.remove('on');
-  $('ef').onchange=async()=>{const f=$('ef').files[0];if(!f)return;say('Preparing...');try{data=await shrink(f,pp);$('epv').src=data;$('epv').hidden=false;$('esv').disabled=false;say('')}catch(e){say(e.message,1)}};
+  const use=async f=>{say('Preparing...');try{data=await shrink(f,pp);$('epv').src=data;$('epv').hidden=false;$('esv').disabled=false;say('')}catch(e){say(e.message,1)}};
+  $('ef').onchange=()=>{const f=$('ef').files[0];if(f)use(f)};
+  const gb=$('egp');if(gb)gb.onclick=async()=>{
+    if(!gpOk()){say('Signing in to Google...');try{await gpToken();gb.textContent='Pick from Google Photos';say('Connected. Tap "Pick from Google Photos".')}catch(e){say(e.message,1)}return}
+    const win=window.open('about:blank','_blank');if(!win){say('Your browser blocked the Google Photos window. Allow pop-ups for this site and try again.',1);return}
+    gb.disabled=true;try{await use(await gpPick(win,say))}catch(e){say(e.message,1)}gb.disabled=false};
   const done=()=>{$('ovEd').classList.remove('on');if(focus)layout();route()};
   $('esv').onclick=async()=>{if(!data)return;$('esv').disabled=true;say('Saving...');
     try{const name=`u-${id}-${pp?'profile':slug($('ea').value)}-${Date.now().toString(36)}.jpg`;
