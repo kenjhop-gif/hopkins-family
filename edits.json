@@ -1,5 +1,16 @@
 {
  "photo": {
   "AH": "u-AH-profile-mxhq5m8e.jpg"
+ },
+ "captions": {
+  "u-AH-photo-mxhq6s05.jpg": {
+   "alt": "Photo of Albert Henry Hopkins",
+   "caption": ""
+  }
+ },
+ "media": {
+  "AH": [
+   "u-AH-photo-mxhq6s05.jpg"
+  ]
  }
 }
