@@ -194,6 +194,12 @@ button.x{position:absolute;right:14px;top:14px;width:38px;height:38px;border-rad
 .schemes{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;margin-bottom:18px}
 .sch{border:2px solid var(--line);border-radius:14px;padding:10px;background:var(--bg);text-align:left}
 .sch.on{border-color:var(--acc)}
+.edbar{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 0}.edbar .btn{min-height:38px;font-size:13.5px;padding:0 12px}
+.fld{display:block;margin:0 0 12px;font-size:14px;font-weight:700}.fld input[type=text],.fld input[type=password],.fld textarea{display:block;width:100%;margin-top:6px;font:inherit;font-size:16px;font-weight:400;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}.fld textarea{min-height:80px;resize:vertical}
+.fld.ck{display:flex;gap:10px;align-items:center;font-weight:600}.fld.ck input{width:20px;height:20px}
+.edprev{display:block;max-width:100%;max-height:300px;border-radius:12px;margin:0 0 12px;border:1px solid var(--line)}.edprev.sq{width:160px;height:160px;border-radius:50%;object-fit:cover}
+.edmsg{font-size:14px;margin:8px 0 0;color:var(--mute)}.edmsg.err{color:#c0392b}
+.grid>div{display:flex;flex-direction:column}.grid>div>button[data-lb]{width:100%;flex:1}.grid .rm{display:block;width:100%;border:0;border-top:1px solid var(--line);background:none;color:#c0392b;font-weight:700;font-size:13px;padding:6px}
 .sch .sw{display:flex;gap:4px;margin-bottom:8px}
 .sch .sw span{flex:1;height:26px;border-radius:6px}
 .sch b{display:block;font-size:14.5px}
@@ -320,6 +326,7 @@ figcaption{font-size:13.5px;color:var(--mute);margin-top:8px;font-family:'Plus J
 </main>
 <div class="ov" id="ovSearch" role="dialog" aria-label="Search"><div class="dlg"><h2>Find a person</h2><input class="search" id="sq" type="search" placeholder="Name, place or year" autocomplete="off"><ul class="plist" id="sres" style="margin-top:8px"></ul></div></div>
 <div class="ov" id="ovSet" role="dialog" aria-label="Settings"><div class="dlg" id="setBody"></div></div>
+<div class="ov" id="ovEd" role="dialog" aria-label="Add a picture"><div class="dlg" id="edBody"></div></div>
 <div class="lb" id="lb"><button class="x" id="lbx" aria-label="Close">×</button><img id="lbimg" alt=""><p id="lbcap"></p></div>
 <script>
 {
@@ -353,6 +360,8 @@ function openSettings(){
   <h3 style="font-size:15px;margin:6px 0 10px">Home person</h3>
   <p style="margin:0 0 10px;color:var(--mute);font-size:14.5px">The tree opens on <b style="color:var(--ink)">${esc(P[home()].name)}</b>. To change it, open someone's details and tap "Make home person".</p>
   ${homeId?`<div class="opts"><button id="rh">Reset to default</button></div>`:''}
+  <h3 style="font-size:15px;margin:6px 0 10px">Adding pictures (Ken only)</h3>
+  ${ghTok?`<p style="margin:0 0 10px;color:var(--mute);font-size:14.5px">Editing is on for this device. Open anyone's profile to add or change their pictures.</p><div class="opts"><button id="edoff">Turn off editing</button></div>`:`<p style="margin:0 0 10px;color:var(--mute);font-size:14.5px">Paste your GitHub key to add profile pictures and photos from this device.</p><label class="fld">GitHub key<input type="password" id="tok" autocomplete="off"></label><div class="opts"><button id="edon">Turn on editing</button></div><p class="edmsg" id="tokmsg"></p>`}
   <p class="key">Settings are saved on this device.</p>`;
   $('ovSet').classList.add('on');
   $('sx').onclick=()=>$('ovSet').classList.remove('on');
@@ -360,6 +369,11 @@ function openSettings(){
   $('setBody').querySelectorAll('[data-ap]').forEach(b=>b.onclick=()=>{appear=b.dataset.ap;store.set('hf-appear',appear);applyAppear();openSettings()});
   $('setBody').querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{avStyle=b.dataset.a;store.set('hf-avatar',avStyle);redraw();openSettings()});
   const rh=$('rh');if(rh)rh.onclick=()=>{homeId='';store.set('hf-home','');openSettings()};
+  const eo=$('edoff');if(eo)eo.onclick=()=>{ghTok='';store.set('hf-gh','');openSettings();route()};
+  const en=$('edon');if(en)en.onclick=async()=>{const t=$('tok').value.trim();if(!t)return;$('tokmsg').className='edmsg';$('tokmsg').textContent='Checking the key...';
+    try{const r=await fetch('https://api.github.com/repos/'+REPO,{headers:{Authorization:'Bearer '+t,Accept:'application/vnd.github+json'}});const j=await r.json();
+      if(!r.ok||!j.permissions?.push)throw new Error(r.ok?'This key can read the app but cannot save to it. Give it Contents: Read and write.':'GitHub did not accept this key.');
+      ghTok=t;store.set('hf-gh',t);await loadEdits();openSettings();route()}catch(e){$('tokmsg').className='edmsg err';$('tokmsg').textContent=e.message}};
 }
 $('b-set').onclick=openSettings;
 document.querySelectorAll('.ov').forEach(o=>o.addEventListener('click',e=>{if(e.target===o)o.classList.remove('on')}));
@@ -369,7 +383,7 @@ const home=()=>homeId&&P[homeId]?homeId:D.ken;
 /* ---------- helpers ---------- */
 function md(t){
   let s=esc(t);
-  s=s.replace(/\{img:([\w.\-]+)\|([^}]*)\}/g,(m,f,a)=>`<figure><img src="img/${f}" alt="${a}" loading="lazy" data-lb="${f}"><figcaption>${esc(CAP[f]?.caption||'')}</figcaption></figure>`);
+  s=s.replace(/\{img:([\w.\-]+)\|([^}]*)\}/g,(m,f,a)=>`<figure><img src="${imgSrc(f)}" alt="${a}" loading="lazy" data-lb="${f}"><figcaption>${esc(CAP[f]?.caption||'')}</figcaption></figure>`);
   s=s.replace(/\{([vslxf])\}/g,(m,k)=>bd(k));
   s=s.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+|#[\w-]*)\)/g,(m,a,u)=>u==='#'?a:`<a href="${u}" target="_blank" rel="noopener">${a}</a>`);
   s=s.replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/(^|[^*\w])\*([^*\n]+)\*/g,'$1<i>$2</i>');
@@ -396,7 +410,7 @@ function block(t){
 const yrs=p=>p.living?'Living':p.dates?p.dates.replace(/ to /g,'–'):(p.born||p.died)?`${p.born??'?'}–${p.died??'?'}`:'';
 const initials=p=>{const w=p.name.replace(/"[^"]*"/g,'').split(/\s+/).filter(Boolean);return((w[0]?.[0]||'')+(w.length>1?w[w.length-1][0]:'')).toUpperCase()};
 const photoOf=p=>!p.living&&p.photo?p.photo:null;
-const ph=(p,cls='')=>{const f=photoOf(p);if(f)return`<span class="ph ${cls}"><img src="img/${esc(f)}" alt="" loading="lazy"></span>`;return avStyle==='ini'?`<span class="ph ini ${cls}">${esc(initials(p))}</span>`:`<span class="ph ${cls}"><svg><use href="#sil"/></svg></span>`};
+const ph=(p,cls='')=>{const f=photoOf(p);if(f)return`<span class="ph ${cls}"><img src="${esc(imgSrc(f))}" alt="" loading="lazy"></span>`;return avStyle==='ini'?`<span class="ph ini ${cls}">${esc(initials(p))}</span>`:`<span class="ph ${cls}"><svg><use href="#sil"/></svg></span>`};
 const shortName=p=>p.name.replace(/"[^"]*" /,'');
 const relRaw=p=>p.relation||'';
 const ordn=n=>n+(n%100>10&&n%100<14?'th':['th','st','nd','rd'][n%10]||'th');
@@ -680,7 +694,7 @@ function openPanel(id){
     if(p.lead)h+=`<p class="key" style="margin:0 0 12px">${bd('l')} This person's place in the family line is a lead, not yet proven.</p>`;
     const st=(p.story||[]).filter(x=>!/^## |^\{img:/.test(x));
     if(st.length){const pr=p.sex==='F'?'her':p.sex==='M'?'his':'their';h+=`<div class="teaser"><p>${md(st[0])}</p>${st.length>1||p.media?.length?`<a class="btn p wide" href="#person-${esc(id)}">Read ${pr} full story ${ic('right')}</a>`:''}</div>`}
-    const m=p.media?.[0];if(m)h+=`<img class="thumb" src="img/${esc(m)}" alt="${esc(CAP[m]?.alt||'')}" data-lb="${esc(m)}">`;
+    const m=p.media?.[0];if(m)h+=`<img class="thumb" src="${esc(imgSrc(m))}" alt="${esc(CAP[m]?.alt||'')}" data-lb="${esc(m)}">`;
   }
   h+=`<div class="btns">${p.living?'':`<a class="btn p" href="#person-${esc(id)}">Open profile ${ic('right')}</a>`}${focus!==id?`<button class="btn" id="pf">Centre tree here</button>`:''}${home()!==id?`<button class="btn" id="ph">Make home person</button>`:''}</div></div>`;
   panel.innerHTML=h;panel.classList.add('open');panel.scrollTop=0;
@@ -691,7 +705,7 @@ function openPanel(id){
 function closePanel(){panel.classList.remove('open');sel=null;stage.querySelectorAll('.half.sel').forEach(c=>c.classList.remove('sel'))}
 
 /* ---------- lightbox ---------- */
-document.addEventListener('click',e=>{const im=e.target.closest('[data-lb]');if(!im)return;const f=im.dataset.lb;$('lbimg').src='img/'+f;$('lbimg').alt=CAP[f]?.alt||'';$('lbcap').textContent=CAP[f]?.caption||'';$('lb').classList.add('on');$('lb').scrollTop=0});
+document.addEventListener('click',e=>{const im=e.target.closest('[data-lb]');if(!im)return;const f=im.dataset.lb;$('lbimg').src=imgSrc(f);$('lbimg').alt=CAP[f]?.alt||'';$('lbcap').textContent=CAP[f]?.caption||'';$('lb').classList.add('on');$('lb').scrollTop=0});
 $('lbx').onclick=()=>$('lb').classList.remove('on');
 
 /* ---------- search ---------- */
@@ -704,13 +718,91 @@ function renderSearch(){const q=$('sq').value.toLowerCase().trim();const l=searc
 $('sq').oninput=renderSearch;
 $('sres').addEventListener('click',e=>{const a=e.target.closest('a');if(a){$('ovSearch').classList.remove('on');sel=a.getAttribute('href').slice(6)}});
 
+/* ---------- owner editing: profile pictures and photos ----------
+   Saved straight to the GitHub repo: pictures go in img/, and edits.json records who they belong to.
+   edits.json is laid over data.json when the app loads, so rebuilding data.json never loses them. */
+const REPO='kenjhop-gif/hopkins-family';
+let ghTok=store.get('hf-gh','');
+let EDITS={};const LOCAL={};
+const imgSrc=f=>LOCAL[f]||'img/'+f;
+const b64=t=>btoa(unescape(encodeURIComponent(t))),unb64=t=>decodeURIComponent(escape(atob(t.replace(/\s/g,''))));
+async function gh(path,opt={}){
+  const r=await fetch('https://api.github.com/repos/'+REPO+'/contents/'+path+(opt.method?'':'?t='+Date.now()),{method:opt.method||'GET',body:opt.body,cache:'no-store',headers:{Authorization:'Bearer '+ghTok,Accept:'application/vnd.github+json'}});
+  if(r.status===404&&!opt.method)return null;
+  if(!r.ok){const e=new Error(r.status===401?'GitHub did not accept the key. Turn editing off and on again in Settings.':'GitHub said '+r.status+'. Please try again.');e.status=r.status;throw e}
+  return r.json();
+}
+function applyEdits(){
+  CAP={...(D.captions||{}),...(EDITS.captions||{})};
+  for(const p of D.people){
+    if(!p._b)p._b={photo:p.photo,media:[...(p.media||[])],story:[...(p.story||[])]};
+    const ph_=EDITS.photo?.[p.id],add=EDITS.media?.[p.id]||[],st=EDITS.story?.[p.id]||[];
+    p.photo=ph_!==undefined?ph_:p._b.photo;
+    p.media=[...p._b.media,...add.filter(m=>!p._b.media.includes(m))];
+    p.story=[...p._b.story,...st.map(f=>`{img:${f}|${(CAP[f]?.alt||'').replace(/[|}]/g,'')}}`)];
+  }
+}
+async function loadEdits(){
+  try{
+    if(ghTok){const j=await gh('edits.json');EDITS=j?JSON.parse(unb64(j.content)):{}}
+    else{const r=await fetch('edits.json',{cache:'no-cache'});EDITS=r.ok?await r.json():{}}
+  }catch(e){EDITS=EDITS||{}}
+  applyEdits();
+}
+async function saveEdits(change,msg){
+  for(let i=0;i<3;i++){
+    const j=await gh('edits.json');const cur=j?JSON.parse(unb64(j.content)):{};
+    change(cur);
+    try{await gh('edits.json',{method:'PUT',body:JSON.stringify({message:msg,content:b64(JSON.stringify(cur,null,1)+'\n'),...(j?{sha:j.sha}:{})})});EDITS=cur;applyEdits();return}
+    catch(e){if(e.status!==409&&e.status!==422)throw e}
+  }
+  throw new Error('Someone else was saving at the same moment. Please try again.');
+}
+function shrink(file,square){return new Promise((res,rej)=>{
+  const u=URL.createObjectURL(file),im=new Image();
+  im.onload=()=>{let w=im.naturalWidth,h=im.naturalHeight,sx=0,sy=0,sw=w,sh=h,max=square?600:1600;
+    if(square){const s=Math.min(w,h);sx=(w-s)/2;sy=h>w?(h-s)*.2:0;sw=sh=s}
+    const k=Math.min(1,max/Math.max(sw,sh)),c=document.createElement('canvas');c.width=Math.round(sw*k);c.height=Math.round(sh*k);
+    const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(im,sx,sy,sw,sh,0,0,c.width,c.height);URL.revokeObjectURL(u);res(c.toDataURL('image/jpeg',.85))};
+  im.onerror=()=>rej(new Error('That file could not be opened as a picture. Try a JPEG or PNG.'));im.src=u})}
+const slug=t=>t.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,30)||'photo';
+async function upload(dataUrl,name,msg){await gh('img/'+name,{method:'PUT',body:JSON.stringify({message:msg,content:dataUrl.split(',')[1]})});LOCAL[name]=dataUrl}
+function editDialog(id,kind,inStory){
+  const p=P[id],pp=kind==='pp';let data=null;
+  $('edBody').innerHTML=`<button class="x" id="ex" aria-label="Close" style="position:relative;float:right">${ic('x')}</button><h2>${pp?'Profile picture':'Add a photo'}</h2>
+  <p style="margin:0 0 12px;color:var(--mute);font-size:14.5px">${esc(p.name)}</p>
+  <label class="fld">Choose a picture<input type="file" id="ef" accept="image/*" style="display:block;margin-top:6px"></label><img id="epv" class="edprev ${pp?'sq':''}" alt="" hidden>
+  ${pp?'':`<label class="fld">Short title<input type="text" id="ea" maxlength="120" placeholder="e.g. William's house at Green's Harbour"></label>
+  <label class="fld">Caption: what it is and where it came from<textarea id="ec" placeholder="e.g. Photo from the family album, about 1920. Supplied by Ken Hopkins."></textarea></label>
+  <label class="fld ck"><input type="checkbox" id="es" ${inStory?'checked':''}>Also show it in the life story</label>`}
+  <div class="btns"><button class="btn p" id="esv" disabled>Save</button>${pp&&p.photo?`<button class="btn" id="erm">Remove picture</button>`:''}</div><p class="edmsg" id="em"></p>
+  <p class="key">Pictures are saved to the family app for everyone. The public site updates about a minute after saving.</p>`;
+  $('ovEd').classList.add('on');
+  const say=(t,err)=>{$('em').className='edmsg'+(err?' err':'');$('em').textContent=t};
+  $('ex').onclick=()=>$('ovEd').classList.remove('on');
+  $('ef').onchange=async()=>{const f=$('ef').files[0];if(!f)return;say('Preparing...');try{data=await shrink(f,pp);$('epv').src=data;$('epv').hidden=false;$('esv').disabled=false;say('')}catch(e){say(e.message,1)}};
+  const done=()=>{$('ovEd').classList.remove('on');if(focus)layout();route()};
+  $('esv').onclick=async()=>{if(!data)return;$('esv').disabled=true;say('Saving...');
+    try{const name=`u-${id}-${pp?'profile':slug($('ea').value)}-${Date.now().toString(36)}.jpg`;
+      await upload(data,name,`Add ${pp?'profile picture':'photo'} for ${p.name}`);
+      if(pp)await saveEdits(e=>{(e.photo??={})[id]=name},`Set profile picture for ${p.name}`);
+      else{const alt=$('ea').value.trim()||'Photo of '+p.name,cap=$('ec').value.trim(),st=$('es').checked;
+        await saveEdits(e=>{(e.captions??={})[name]={alt,caption:cap};((e.media??={})[id]??=[]).push(name);if(st)((e.story??={})[id]??=[]).push(name)},`Add photo for ${p.name}`)}
+      done()}catch(e){$('esv').disabled=false;say(e.message,1)}};
+  const rm=$('erm');if(rm)rm.onclick=async()=>{rm.disabled=true;say('Saving...');try{await saveEdits(e=>{(e.photo??={})[id]=null},`Remove profile picture for ${p.name}`);done()}catch(e){rm.disabled=false;say(e.message,1)}};
+}
+async function removePhoto(id,f){
+  if(!confirm('Remove this photo from '+P[id].name+"'s profile?"))return;
+  try{await saveEdits(e=>{for(const k of['media','story'])if(e[k]?.[id])e[k][id]=e[k][id].filter(x=>x!==f)},`Remove photo from ${P[id].name}`);personPage(id)}catch(e){alert(e.message)}
+}
+
 /* ---------- profile ---------- */
 let ptab='about';
 function personPage(id){
   const p=P[id];if(!p||p.living){go('tree-'+id);return}
   const nsrc=p.sources.length+Object.values(p.events).filter(e=>e.url).length;
   let h=`<div class="hero ${p.sex}"><div class="wrap"><a class="back" href="#tree-${esc(id)}">${ic('left')} Back to tree</a>
-  <div class="who">${ph(p)}<div><h1 class="ptitle">${esc(p.name)}</h1><span class="chip ${p.lead?'lead':''}">${esc(relText(p))}</span></div></div>
+  <div class="who">${ph(p)}<div><h1 class="ptitle">${esc(p.name)}</h1><span class="chip ${p.lead?'lead':''}">${esc(relText(p))}</span>${ghTok?`<div class="edbar"><button class="btn" data-ed="pp">${p.photo?'Change':'Add'} profile picture</button></div>`:''}</div></div>
   <div class="stats"><div class="stat"><small>Lived</small><b>${esc(yrs(p)||'Unknown')}</b></div><div class="stat"><small>Sources</small><b>${nsrc}</b></div><div class="stat"><small>Photos</small><b>${p.media.length}</b></div></div>`;
   const tabs=[['about','About'],['family','Family'],['sources','Sources'],['photos','Photos']];
   h+=`<div class="tabs" role="tablist">${tabs.map(([k,l])=>`<button data-tab="${k}" class="${ptab===k?'on':''}" role="tab">${l}</button>`).join('')}</div></div></div><div class="wrap">`;
@@ -724,6 +816,7 @@ function personPage(id){
     if(p.work.length)h+=`<div class="card"><h3>Work and service</h3><ul>${p.work.map(w=>`<li>${md(w)}</li>`).join('')}</ul></div>`;
     h+=`<div class="card"><h3>Life story</h3>`+(p.story.length?p.story.map(s=>s.startsWith('## ')?`<h4 class="sh">${esc(s.slice(3))}</h4>`:s.startsWith('{img:')?md(s):`<p>${md(s)}</p>`).join(''):(p.summary?`<p>${esc(p.summary)}</p>`:`<p class="empty">No story recorded yet.</p>`));
     if(p.story.length&&p.summary)h+=`<p class="key">Research note: ${esc(p.summary)}</p>`;
+    if(ghTok)h+=`<div class="edbar"><button class="btn" data-ed="story">${ic('plus')} Add a photo to the story</button></div>`;
     h+=`</div><div class="card"><h3>Death and burial</h3>`+(p.death?`<p>${md(p.death)}</p>`:`<p class="empty">Cause and circumstances not yet found.</p>`)+`</div>`;
     if(p.chapters.length)h+=`<div class="card"><h3>In the family story</h3><div class="chlist" style="margin-bottom:4px">${p.chapters.map(n=>{const c=D.chapters.find(c=>c.n===n);return c?`<a href="#ch-${n}"><span class="n">${n}</span><span><b>${esc(c.title)}</b></span></a>`:''}).join('')}</div></div>`;
   }else if(ptab==='family'){
@@ -744,10 +837,13 @@ function personPage(id){
     h+=`<div class="card">`+(all.length?`<ul class="src">${all.map(([s,t,u])=>`<li>${bd(s)}<span>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t)}</span></li>`).join('')}</ul>`:`<p class="empty" style="margin-top:14px">No sources listed yet.</p>`);
     h+=`<p class="key">${bd('v')} a record says it directly. ${bd('s')} several records point to it. ${bd('l')} a single clue or family tradition.</p></div>`;
   }else{
-    h+=`<div class="card">`+(p.media.length?`<div class="grid">${p.media.map(m=>`<button data-lb="${esc(m)}"><img src="img/${esc(m)}" alt="${esc(CAP[m]?.alt||'')}" loading="lazy"><span>${esc(CAP[m]?.alt||'')}</span></button>`).join('')}</div>`:`<p class="empty" style="margin-top:14px">No photos or documents yet.</p>`)+`</div>`;
+    const mine=EDITS.media?.[id]||[];
+    h+=`<div class="card">`+(ghTok?`<div class="edbar" style="margin:0 0 12px"><button class="btn" data-ed="photo">${ic('plus')} Add a photo</button></div>`:'')+(p.media.length?`<div class="grid">${p.media.map(m=>`<div><button data-lb="${esc(m)}"><img src="${esc(imgSrc(m))}" alt="${esc(CAP[m]?.alt||'')}" loading="lazy"><span>${esc(CAP[m]?.alt||'')}</span></button>${ghTok&&mine.includes(m)?`<button class="rm" data-rm="${esc(m)}">Remove</button>`:''}</div>`).join('')}</div>`:`<p class="empty" style="margin-top:14px">No photos or documents yet.</p>`)+`</div>`;
   }
   $('personV').innerHTML=h+'</div>';
   $('personV').querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{ptab=b.dataset.tab;personPage(id)});
+  $('personV').querySelectorAll('[data-ed]').forEach(b=>b.onclick=()=>editDialog(id,b.dataset.ed==='pp'?'pp':'photo',b.dataset.ed==='story'));
+  $('personV').querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>removePhoto(id,b.dataset.rm));
 }
 
 /* ---------- people ---------- */
@@ -795,8 +891,9 @@ function route(){
   if(sel&&P[sel])select(sel);
 }
 try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude/.test(location.hostname))navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
-fetch('data.json').then(r=>r.json()).then(d=>{
+fetch('data.json').then(r=>r.json()).then(async d=>{
   D=d;CAP=d.captions||{};d.people.forEach(p=>P[p.id]=p);d.families.forEach(f=>F[f.id]=f);
+  await loadEdits();
   addEventListener('hashchange',route);route();
   let lw=tree.clientWidth;new ResizeObserver(()=>{if($('tree').classList.contains('on')&&tree.clientWidth!==lw){lw=tree.clientWidth;fit()}}).observe(tree);
 }).catch(()=>{stage.innerHTML='<p style="padding:90px 20px">The family data could not be loaded. Please refresh the page.</p>'});
