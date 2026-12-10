@@ -6,11 +6,16 @@
   "u-AH-photo-mxhq6s05.jpg": {
    "alt": "Photo of Albert Henry Hopkins",
    "caption": ""
+  },
+  "u-AH-photo-mxhq7a6h.jpg": {
+   "alt": "Photo of Albert Henry Hopkins",
+   "caption": ""
   }
  },
  "media": {
   "AH": [
-   "u-AH-photo-mxhq6s05.jpg"
+   "u-AH-photo-mxhq6s05.jpg",
+   "u-AH-photo-mxhq7a6h.jpg"
   ]
  }
 }
