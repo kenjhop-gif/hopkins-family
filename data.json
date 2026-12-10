@@ -2310,7 +2310,8 @@
     "F18"
    ],
    "fams": [
-    "F19"
+    "F19",
+    "FX3"
    ],
    "note": "Living. Details are kept private.",
    "lead": false,
@@ -3605,6 +3606,27 @@
    "dates": "about 1906–?",
    "lead": true,
    "line": false
+  },
+  {
+   "id": "MYO",
+   "name": "Michelle Young",
+   "surname": "Young",
+   "sex": "F",
+   "living": true,
+   "direct": false,
+   "relation": "second wife of Ken's father",
+   "famc": [],
+   "fams": [
+    "FX3"
+   ],
+   "note": "Living. Details are kept private.",
+   "dates": "",
+   "born": null,
+   "died": null,
+   "events": {},
+   "lead": false,
+   "line": false,
+   "summary": null
   }
  ],
  "families": [
@@ -4046,6 +4068,13 @@
     "note": "Strong lead: FamilySearch marriage index",
     "url": "https://www.familysearch.org/tree/person/details/PNTH-YD9"
    }
+  },
+  {
+   "id": "FX3",
+   "husb": "NI",
+   "wife": "MYO",
+   "chil": [],
+   "cs": {}
   }
  ],
  "early": [
