@@ -287,6 +287,7 @@ figcaption{font-size:13.5px;color:var(--mute);margin-top:8px;font-family:'Plus J
  <symbol id="i-expand" viewBox="0 0 24 24"><path d="M12 3v7M9 6l3-3 3 3M12 21v-7M9 18l3 3 3-3M4 12h16"/></symbol>
  <symbol id="i-collapse" viewBox="0 0 24 24"><path d="M12 3v6M9 6l3 3 3-3M12 21v-6M9 18l3-3 3 3M4 12h16"/></symbol>
  <symbol id="i-whole" viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="2"/><circle cx="6" cy="12" r="2"/><circle cx="18" cy="12" r="2"/><circle cx="3.5" cy="19.5" r="1.6"/><circle cx="9" cy="19.5" r="1.6"/><circle cx="15" cy="19.5" r="1.6"/><circle cx="20.5" cy="19.5" r="1.6"/><path d="M12 6.5V9M6 10V9h12v1M6 14v2M3.5 17.9V17H9v.9M18 14v2M15 17.9V17h5.5v.9"/></symbol>
+ <symbol id="i-wholeall" viewBox="0 0 24 24"><g fill="currentColor"><circle cx="12" cy="4.5" r="2"/><circle cx="6" cy="12" r="2"/><circle cx="18" cy="12" r="2"/><circle cx="3.5" cy="19.5" r="1.6"/><circle cx="9" cy="19.5" r="1.6"/><circle cx="15" cy="19.5" r="1.6"/><circle cx="20.5" cy="19.5" r="1.6"/></g><path d="M12 6.5V9M6 10V9h12v1M6 14v2M3.5 17.9V17H9v.9M18 14v2M15 17.9V17h5.5v.9"/></symbol>
  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
  <symbol id="i-up" viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></symbol>
  <symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
@@ -315,7 +316,8 @@ figcaption{font-size:13.5px;color:var(--mute);margin-top:8px;font-family:'Plus J
       <button id="zin" aria-label="Zoom in"><svg class="i"><use href="#i-plus"/></svg></button>
       <button id="zout" aria-label="Zoom out"><svg class="i"><use href="#i-minus"/></svg></button>
       <button id="zall" aria-label="Expand all"><svg class="i"><use href="#i-expand"/></svg></button>
-      <button id="zwhole" aria-label="Whole family from the oldest Hopkins"><svg class="i"><use href="#i-whole"/></svg></button>
+      <button id="zwhole" aria-label="Main line from the oldest Hopkins" title="Main line from the oldest Hopkins"><svg class="i"><use href="#i-whole"/></svg></button>
+      <button id="zevery" aria-label="Whole family, every branch open" title="Whole family, every branch open"><svg class="i"><use href="#i-wholeall"/></svg></button>
       <button id="zfit" aria-label="Fit to screen"><svg class="i"><use href="#i-fit"/></svg></button>
     </div>
     <div id="stage"></div>
@@ -650,7 +652,7 @@ function setOrient(o){orient=o;store.set('hf-orient',o);$('o-v').classList.toggl
 $('o-s').onclick=()=>{showSibs=!showSibs;store.set('hf-sibs',showSibs?'1':'0');$('o-s').classList.toggle('on',showSibs);$('o-s').setAttribute('aria-pressed',showSibs);if(focus){layout();apply()}};$('o-s').classList.toggle('on',showSibs);
 $('o-v').onclick=()=>setOrient('v');$('o-h').onclick=()=>setOrient('h');setOrient(orient);
 $('zall').onclick=()=>{if(!focus)return;if(isAllOpen()){wholeMode=false;defaultExpand(focus);sideOpen.clear()}else{expanded=allUp(focus);downExp=allDown(focus);sideOpen=new Set([...MAIN,'s:'+focus]);wholeMode=true}layout();fit();setExpandBtn()};
-$('zwhole').onclick=()=>{wholeMode=true;go('whole')};
+$('zwhole').onclick=()=>{wholeMode=true;go('whole')};$('zevery').onclick=()=>{wholeMode=true;go('whole-all')};
 $('b-home').onclick=()=>{sel=null;closePanel();go('tree-'+home())};
 
 const pts=new Map();let moved=0;
@@ -920,10 +922,11 @@ function route(){
   if(h==='story'){show('storyV','story');storyIndex();$('storyV').scrollTop=0;return}
   if((m=h.match(/^ch-(\d+)$/))){show('storyV','story');chapter(+m[1]);$('storyV').scrollTop=0;return}
   show('tree','tree');
+  if(h==='whole-all'){const root=D.root;focus=root;expanded=allUp(root);downExp=allDown(root);sideOpen=new Set(MAIN);wholeMode=true;layout();fit();setExpandBtn();return}
   if(h==='whole'){const root=D.root;focus=root;expanded=allUp(root);downExp=new Set([...allDown(root)].filter(isMain));sideOpen.clear();wholeMode=true;layout();fit();setExpandBtn();return}
   m=h.match(/^tree-(\w+)$/);
   const want=m&&P[m[1]]?m[1]:(focus||home());
-  if(focus!==want||prevRoute==='whole'){wholeMode=false;focus=want;sideOpen.clear();defaultExpand(want);layout();fit()}
+  if(focus!==want||/^whole/.test(prevRoute||'')){wholeMode=false;focus=want;sideOpen.clear();defaultExpand(want);layout();fit()}
   else if(!stage.childElementCount){defaultExpand(want);layout();fit()}
   setExpandBtn();
   if(sel&&P[sel])select(sel);
