@@ -472,12 +472,20 @@ function defaultExpand(id){
   const walk=(pid,dd)=>{if(dd>=3||!pid)return;expanded.add(pid);parentsOf(pid).forEach(q=>q&&walk(q.id,dd+1))};
   walk(id,0);
 }
+// The parents' card row: father first, then all his wives in marriage order (like William's row), so the
+// mother is at index m. Falls back to the plain couple when the father has one wife.
+function parentUnit(id){
+  const ps=visParents(id);if(ps.length<2)return{u:ps,m:ps.length-1,notes:null};
+  const [fa,mo]=ps,wives=famsOf(fa.id).map(f=>spouseIn(f,fa.id)).filter(Boolean);
+  if(wives.length<2||!wives.includes(mo))return{u:ps,m:1,notes:null};
+  return{u:[fa,...wives],m:1+wives.indexOf(mo),notes:[null,...wives.map((w,i)=>spNote(fa.id,i,wives.length))]};
+}
 const visParents=id=>expanded.has(id)?parentsOf(id).filter(Boolean):[];
 const memo=new Map();
 function span(id){
   if(memo.has(id))return memo.get(id);
   const ps=visParents(id);let w=S.hb;
-  if(ps.length){const ws=ps.map(q=>span(q.id));const above=ws.reduce((a,b)=>a+b,0)+S.gap*(ws.length-1);w=Math.max(S.hb,ps.length*S.hb,above)}
+  if(ps.length){const ws=ps.map(q=>span(q.id));const above=ws.reduce((a,b)=>a+b,0)+S.gap*(ws.length-1);const pu=parentUnit(id),k=pu.u.length-ps.length;w=Math.max(S.hb,pu.u.length*S.hb,above+k*S.hb)}
   memo.set(id,w);return w;
 }
 const cardYrs=p=>{let y=yrs(p);if(wholeMode)y=y.replace(/^recorded /,'').replace(/^baptised /,'bap. ').replace(/^about /,'c. ').replace(/ to after /,'–').replace(/after /,'');else y=y.replace(/^recorded /,'rec. ').replace(/^baptised /,'bap. ').replace(/^about /,'c. ');return y};
@@ -502,14 +510,17 @@ function placeParents(id,cb,cd,left){
   if(!ps.length){if(hasParents(id))chev(cb,cd+18,id,'up',`Show ${P[id].name}'s parents`);return}
   const total=span(id),ws=ps.map(q=>span(q.id));
   const above=ws.reduce((a,b)=>a+b,0)+S.gap*(ws.length-1);
-  let rl=left+(total-above)/2;const centers=ws.map(w=>{const c=rl+w/2;rl+=w+S.gap;return c});
-  const ub=(centers[0]+centers[centers.length-1])/2-ps.length*S.hb/2,ud=cd+S.vg;
-  unitAt(ps,ub,ud);
-  const ucb=ub+ps.length*S.hb/2,mid=cd+S.vg/2;
+  const pu=parentUnit(id),k=pu.u.length-ps.length,r0=left+Math.max(0,(total-above-k*S.hb)/2);
+  let rl=r0;const centers=ws.map(w=>{const c=rl+w/2;rl+=w+S.gap;return c});
+  // the couple (father and this child's mother) sits centred over their parents; other wives follow to the right
+  const cc=(centers[0]+centers[centers.length-1])/2,ub=ps.length<2?cc-ps.length*S.hb/2:cc-pu.m*S.hb,ud=cd+S.vg;
+  if(pu.notes)showAll.add(ps[0].id);
+  unitAt(pu.u,ub,ud,false,pu.notes);
+  const ucb=ps.length<2?ub+ps.length*S.hb/2:ub+pu.m*S.hb,mid=cd+S.vg/2;
   wire([[ucb,ud],[ucb,mid],[cb,mid],[cb,cd]],linkStat(id)==='l',P[id].line&&ps.some(q=>q.line));
   chev(ucb,mid,id,'down',`Hide ${P[id].name}'s parents`);
-  rl=left+(total-above)/2;
-  ps.forEach((q,i)=>{placeParents(q.id,ub+i*S.hb+S.hb/2,ud+S.hd,rl);rl+=ws[i]+S.gap});
+  rl=r0;
+  ps.forEach((q,i)=>{const at=pu.u.indexOf(q);placeParents(q.id,ub+at*S.hb+S.hb/2,ud+S.hd,rl);rl+=ws[i]+S.gap});
 }
 const spNote=(id,i,n)=>{if(n<2)return null;const sp=spouseIn(famsOf(id).filter(f=>spouseIn(f,id))[i],id);const w=sp?.sex==='F'?'wife':sp?.sex==='M'?'husband':'spouse';const f=famsOf(id).filter(f=>spouseIn(f,id))[i];const y=f?.marr?.date?(f.marr.date.match(/\d{4}/)||[''])[0]:'';return{s:`${ORD[i]||(i+1)+'th'} ${w}`,t:`${ORD[i]||(i+1)+'th'} ${w} of ${P[id].name}${y?', married '+(/about/.test(f.marr.date)?'about ':'')+y:''}`}};
 // ---- side branches: the main line stays open, everyone else folds behind + and − ----
