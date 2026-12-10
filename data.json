@@ -53,7 +53,7 @@
    "caption": "Albert's obituary. The Evening Telegram, 9 October 1964. Memorial University Digital Archives Initiative. His photo in uniform is on his Find a Grave memorial."
   }
  },
- "updated": "26 Nov 2026",
+ "updated": "10 Dec 2026",
  "root": "RIC",
  "ken": "KE",
  "people": [
@@ -1184,12 +1184,17 @@
    "work": [],
    "death": "",
    "story": [
-    "Named for her grandmother Levinia. She married a Seward and lived to 1987 {v}."
+    "Named for her grandmother Levinia, and perhaps also for her sister Mary Lavinia, who died as a baby. On 17 Jun 1914 \"Mary L. Hopkins\" of Green's Harbour married **Richard Seward**, fisherman, at New Harbour {s}. A Cranford was a witness, a family tied to the Hopkins since her aunt Cisley married James Cranford in 1881 {s}. She lived to 1987 {v}, and was the \"one sister\" in her brother Albert's 1964 obituary."
    ],
    "sources": [
     [
+     "s",
+     "Marriage, Trinity Bay vol. 7, p. 202, 1914 (NGB)",
+     "https://ngb.chebucto.org/Vstats/post-1891-vol-7-mar-1913-1916-tb.shtml"
+    ],
+    [
      "v",
-     "Death record",
+     "Birth record, 5 Jul 1895 (FamilySearch)",
      "https://www.familysearch.org/ark:/61903/1:1:QKQF-S3PJ"
     ]
    ],
@@ -1200,7 +1205,7 @@
   },
   {
    "id": "LVS",
-   "name": "Seward",
+   "name": "Richard Seward",
    "surname": "Seward",
    "sex": "M",
    "living": false,
@@ -1210,15 +1215,31 @@
    "fams": [
     "F11"
    ],
-   "born": null,
+   "born": 1893,
    "died": null,
-   "events": {},
-   "summary": "Husband of Lavinia Hopkins; first name not found.",
+   "events": {
+    "birt": {
+     "date": "about 1893",
+     "place": "Green's Harbour, Trinity Bay, Newfoundland",
+     "note": "Aged 21 at marriage, 1914",
+     "url": "https://ngb.chebucto.org/Vstats/post-1891-vol-7-mar-1913-1916-tb.shtml",
+     "status": "s"
+    }
+   },
+   "summary": "First name from the 1914 marriage register (strong lead).",
    "known_as": "",
    "work": [],
    "death": "",
-   "story": [],
-   "sources": [],
+   "story": [
+    "Richard Seward, fisherman, Church of England, of Green's Harbour, married Lavinia Hopkins in 1914 {s}."
+   ],
+   "sources": [
+    [
+     "s",
+     "Marriage, Trinity Bay vol. 7, p. 202, 1914 (NGB)",
+     "https://ngb.chebucto.org/Vstats/post-1891-vol-7-mar-1913-1916-tb.shtml"
+    ]
+   ],
    "media": [],
    "chapters": [],
    "lead": false,
@@ -1266,15 +1287,22 @@
    "summary": "WWI: Canadian Expeditionary Force no. 3182235; next of kin Maria Hopkins (mother).",
    "known_as": "A soldier of 1918",
    "work": [
-    "Canadian Expeditionary Force, no. 3182235 {v}",
+    "Fisherman {v}",
+    "Private, Canadian Expeditionary Force, no. 3182235, 1918-19 {v}",
     "Labourer {v}"
    ],
    "death": "Died 21 Sep 1964, aged 66, after jumping from a pick-up truck whose axle broke at Green's Harbour. He struck his head and was pronounced dead on arrival at the General Hospital in St. John's {v}. Buried at Faith United Church Cemetery; Rev. Hickman took the service before a large crowd {v}.",
    "story": [
-    "Born at Green's Harbour on 3 Feb 1898 {v}. At about 20 he served in the **Canadian Expeditionary Force**, with his mother Maria as next of kin {v}. The number suggests he was conscripted in 1918 while working in Canada {s}.",
+    "Born at Green's Harbour on 3 Feb 1898 {v}.",
+    "## A soldier of 1918",
+    "In the spring of 1918 Albert, 20, was a fisherman working away in Nova Scotia. He was **drafted at Halifax under Canada's Military Service Act**, passed fit on 25 April and taken on strength of the 1st Depot Battalion, Nova Scotia Regiment, on 30 April {v}. A clerk noted on his papers that, as a Newfoundlander who had been at home when Canada registered its men, he did not strictly come under the Act. He was taken anyway {v}.",
+    "His file describes him: 5 ft 7 in, fair complexion, blue eyes, dark brown hair, Methodist, single. He signed his own name {v}. From August 1918 he sent **$20 a month of his pay home to his mother**, \"Mrs. John Hopkins\" of Green's Harbour {v}.",
+    "He sailed from Halifax on 2 Aug 1918, landed at Liverpool in mid-August and trained with the 17th Reserve Battalion at **Bramshott** camp in Hampshire {v}. The war ended while he was still in England. In May 1919, at **Ripon** in Yorkshire, he got five days' field punishment for being **one hour late back to camp and \"improperly dressed\"** {v}. He came home on the ***Mauretania*** from Southampton on 28 Jun 1919 and was discharged at Halifax on 13 Jul 1919, in good health {v}. His medal card gives his theatre of war as England {v}.",
+    "## Married life at Green's Harbour",
     "He married **Agnes Langer** at Whitbourne on 9 December, about 1921 {v}. They raised seven children at Green's Harbour, for years in the same house as his parents.",
     "In July 1939, with about a hundred men out of work, he signed the Green's Harbour resolution asking for road work on the Glover Road {v}.",
     "{img:dn1939_roadwork.jpg|Green's Harbour Asks Road Work, 1939}",
+    "Two of his children died before him: Winnie at four, in 1947, and Albert Ernest at 33, in 1963 {v}.",
     "## The truck accident, September 1964",
     "At 5:30 p.m. on Monday 21 Sep 1964, Albert and his eldest son **Jack** (William John) were among six passengers in the back of Gordon Marsh's pick-up truck at Green's Harbour when \"an axle broke and the back wheel came off\" {v}. Albert jumped and struck his head. He was pronounced dead on arrival at the General Hospital in St. John's at 8 p.m. {v}. Jack jumped too, and was treated at Carbonear Hospital for head injuries and released {v}.",
     "{img:et1964_accident.jpg|Jumps from truck, man, 66, killed}",
@@ -1282,6 +1310,11 @@
     "{img:et1964_obit.jpg|Obituary of Albert Hopkins}"
    ],
    "sources": [
+    [
+     "v",
+     "First World War service file, Library and Archives Canada, no. 3182235 (item 458904)",
+     "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=pffww&IdNumber=458904"
+    ],
     [
      "v",
      "Find a Grave 178875349",
@@ -1301,11 +1334,6 @@
      "v",
      "Evening Telegram, 22 Sep and 9 Oct 1964",
      ""
-    ],
-    [
-     "l",
-     "His service file at Library and Archives Canada (still to open)",
-     "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Search?DataSource=Genealogy"
     ]
    ],
    "media": [
@@ -1345,18 +1373,36 @@
     },
     "deat": {
      "date": "28 Nov 1972",
-     "place": "",
-     "note": "",
-     "url": "",
-     "status": ""
+     "place": "Green's Harbour, Trinity Bay, Newfoundland",
+     "note": "At home, aged 72. Evening Telegram, 28 Nov 1972, p. 2",
+     "url": "https://collections.mun.ca/digital/collection/telegram21/id/264724",
+     "status": "v"
     }
    },
    "summary": "",
-   "known_as": "",
+   "known_as": "Uncle Archibald, Archibald Hopkins Sr.",
    "work": [],
-   "death": "",
-   "story": [],
-   "sources": [],
+   "death": "Died at his home at Green's Harbour on 28 Nov 1972, aged 72, leaving his wife Hilda and three daughters {v}. Buried at Faith United Church Cemetery: \"Husband of Hilda Hopkins\" {v}.",
+   "story": [
+    "Albert Henry's younger brother. In 1935 he, Hilda and their daughter Rita Mildred lived next door to his parents {v}; by 1945 the children were Charlie, Sadie and Rita {v}. An \"Able Seaman Charles Hopkins, son of Mr. and Mrs. Archibald Hopkins\", engaged in 1967, was probably his son {s}."
+   ],
+   "sources": [
+    [
+     "v",
+     "Death notice, Evening Telegram, 28 Nov 1972, p. 2",
+     "https://collections.mun.ca/digital/collection/telegram21/id/264724"
+    ],
+    [
+     "v",
+     "Headstone transcription (NGB)",
+     "https://ngb.chebucto.org/Cemetery/cem-grn-hbr-uc-tb.shtml"
+    ],
+    [
+     "v",
+     "1935 census, Green's Harbour (NGB)",
+     "https://ngb.chebucto.org/Census/C1935/35-greens-hbr-tb.shtml"
+    ]
+   ],
    "media": [],
    "chapters": [],
    "lead": false,
@@ -1374,15 +1420,38 @@
    "fams": [
     "F12"
    ],
-   "born": null,
-   "died": null,
-   "events": {},
+   "born": 1905,
+   "died": 1977,
+   "events": {
+    "birt": {
+     "date": "2 Aug 1905",
+     "place": "",
+     "note": "Headstone, Faith United Cemetery",
+     "url": "https://ngb.chebucto.org/Cemetery/cem-grn-hbr-uc-tb.shtml",
+     "status": "v"
+    },
+    "deat": {
+     "date": "14 Apr 1977",
+     "place": "",
+     "note": "Headstone, Faith United Cemetery",
+     "url": "https://ngb.chebucto.org/Cemetery/cem-grn-hbr-uc-tb.shtml",
+     "status": "v"
+    }
+   },
    "summary": "Wife of Archibald Hopkins (b. 1900); surname not found.",
    "known_as": "",
    "work": [],
    "death": "",
-   "story": [],
-   "sources": [],
+   "story": [
+    "Wife of Archibald Hopkins Sr. Born 2 Aug 1905, died 14 Apr 1977 {v}. Her maiden name is not known."
+   ],
+   "sources": [
+    [
+     "v",
+     "Headstone transcription (NGB)",
+     "https://ngb.chebucto.org/Cemetery/cem-grn-hbr-uc-tb.shtml"
+    ]
+   ],
    "media": [],
    "chapters": [],
    "lead": false,
@@ -1493,15 +1562,21 @@
     }
    },
    "summary": "",
-   "known_as": "Jack of Green's Harbour",
-   "work": [],
+   "known_as": "Jack (\"John\") of Green's Harbour",
+   "work": [
+    "Wartime labourer in the United States, 1945 {s}",
+    "Logging or woods work in New York {f}"
+   ],
    "death": "Died at home in Green's Harbour on 24 Jul 2005, aged 82 {v}. Buried at Faith United Church Cemetery.",
    "story": [
     "## Growing up at Green's Harbour",
     "William John \"Jack\" Hopkins was born at Green's Harbour on 29 Jun 1923 and baptised in the Methodist church there, the eldest of seven children of **Albert Henry Hopkins** and **Agnes Langer** {v}. He grew up for years in the same house as his grandparents, John Thomas and Maria.",
     "His father was a First World War veteran of the Canadian Expeditionary Force {v}. In 1939, when Jack was 16, about a hundred Green's Harbour men were out of work, and Albert signed the public resolution asking the government for road work so the men could \"procure food and clothing for our families\" {v}.",
     "{img:dn1939_roadwork.jpg|Green's Harbour Asks Road Work, 1939}",
-    "At 22, in 1945, Jack was still single and living at home {v}. He married **Patricia Jane \"Jane\" Hutchings**, who came from New York {f}. He lost his little sister Winnie Levinia at four in 1947 {v}, and in 1958 his mother came home from the Sanatorium in St. John's, recovered from tuberculosis {v}. In 1961 Albert, William J. (Jack), A. J. and Joseph Hopkins all gave to a Green's Harbour subscription list {v}.",
+    "## New York, 1945",
+    "On 23 Apr 1945 a **William Hopkins, 21, single, born Green's Harbour**, landed at New York on a US Army Air Transport Command plane, listed as a \"Dairy Worker\" brought in as imported labour by the **US War Food Administration** {s}. Wartime America was short of men for its farms and forests, and Newfoundlanders were flown in to fill the gap. Family memory says Jack went to work in logging or Christmas-tree cutting {f}.",
+    "That is very likely where he met **Patricia Jane Hutchinson**, then 15, whose father Lyle was a photographer in New York {f}. By autumn Jack was home, and they married at Green's Harbour on **11 Nov 1945** {v}. In 1964 the Green's Harbour news column noted that \"Mr. and Mrs. John Hopkins\" had celebrated their 19th anniversary {v}. To his family he was **John**: his sisters' obituaries call him that, and Jane's headstone reads \"Wife of John Hopkins\" {v}.",
+    "He lost his little sister Winnie Levinia at four in 1947 {v}, and in 1958 his mother came home from the Sanatorium in St. John's, recovered from tuberculosis {v}. In 1961 Albert, William J. (Jack), A. J. and Joseph Hopkins all gave to a Green's Harbour subscription list {v}.",
     "## The truck accident, September 1964",
     "At 5:30 p.m. on Monday 21 Sep 1964, Jack and his father were among six passengers riding in the back of a pick-up truck at Green's Harbour. The back was enclosed by a wooden box with rear doors. The truck, driven by its owner Gordon Marsh, was moving when \"an axle broke and the back wheel came off\" {v}.",
     "Albert, 66, jumped from the truck and struck his head. He was pronounced dead on arrival at the General Hospital in St. John's at 8 p.m. {v}. **Jack also jumped.** The *Evening Telegram* reported that he \"was treated at the Carbonear Hospital for head injuries and later released\" {v}. A Canadian Press item in the *Daily News* two days later said he \"was seriously injured\" {v}. The fuller local report says he was released, so his injuries were probably less serious than the wire story made them sound {l}.",
@@ -1509,7 +1584,7 @@
     "His father's obituary called Albert \"a veteran of the First World War\". He left his widow Aggie, three sons, two daughters and grandchildren. Rev. Hickman of the United Church took the funeral, and \"a large crowd attended\" {v}. Jack had also lost his brother Albert Ernest, at 33, the year before {v}.",
     "{img:et1964_obit.jpg|Obituary of Albert Hopkins}",
     "## Later years",
-    "Jane died in 1994 {v}. Jack lived on at Green's Harbour and died at home on 24 Jul 2005, aged 82 {v}. His work, any wartime service, and how he and Jane met are still to be found. His full 2005 obituary, from Warren's Funeral Home in Dildo or *The Telegram*, would likely tell more."
+    "Jane died in 1994 {v}. Jack lived on at Green's Harbour and \"passed peacefully away in his own home\" on 24 Jul 2005, aged 82 {v}. His obituary in *The Telegram* lists the brothers and sister who went before him, Albert, Archibald and Winnie, and the five sons and two daughters who survived him, along with his brother Joe and his sisters Cecily and Nellie. He named two of his daughters after his mother Agnes and his little sister Winnie {v}. The funeral was at Faith United Church, Green's Harbour, and he was buried in its cemetery {v}."
    ],
    "sources": [
     [
@@ -1541,6 +1616,26 @@
      "v",
      "Green's Harbour subscription list, Evening Telegram, 14 Nov 1961",
      ""
+    ],
+    [
+     "v",
+     "Obituary, The Telegram, 26 Jul 2005 (NGB transcription)",
+     "https://ngb.chebucto.org/Newspaper-Obits/tele-obits-jul05.shtml"
+    ],
+    [
+     "v",
+     "Find a Grave 290904116",
+     "https://www.findagrave.com/memorial/290904116"
+    ],
+    [
+     "s",
+     "US arrival index card, New York, 23 Apr 1945 (FamilySearch)",
+     "https://www.familysearch.org/ark:/61903/1:1:7D8N-X8N2"
+    ],
+    [
+     "v",
+     "19th anniversary, Evening Telegram, 20 Nov 1964, p. 12",
+     "https://collections.mun.ca/digital/collection/telegram21/id/183871"
     ]
    ],
    "media": [
@@ -1557,25 +1652,27 @@
   },
   {
    "id": "PJ",
-   "name": "Patricia Jane Hutchings",
-   "surname": "Hutchings",
+   "name": "Patricia Jane Hutchinson",
+   "surname": "Hutchinson",
    "sex": "F",
    "living": false,
    "direct": true,
    "relation": "grandmother",
-   "famc": [],
+   "famc": [
+    "FX2"
+   ],
    "fams": [
     "F18"
    ],
-   "born": 1928,
+   "born": 1929,
    "died": 1994,
    "events": {
     "birt": {
-     "date": "1928",
-     "place": "New York, USA",
-     "note": "Family-supplied",
-     "url": "",
-     "status": "f"
+     "date": "18 Oct 1929",
+     "place": "upstate New York, USA",
+     "note": "FamilySearch tree profile PNTC-9QG (no sources cited); 1930 US census shows Patricia, 1",
+     "url": "https://www.familysearch.org/tree/person/details/PNTC-9QG",
+     "status": "s"
     },
     "deat": {
      "date": "1994",
@@ -1592,16 +1689,53 @@
      "status": "v"
     }
    },
-   "summary": "\"Jane\". Maiden name and New York origin family-supplied.",
-   "known_as": "\"Jane\", from New York",
-   "work": [],
-   "death": "",
-   "story": [],
+   "summary": "\"Jane\". Surname corrected from Hutchings to Hutchinson (family-supplied, 10 Dec 2026). Birth year: headstone transcription 1918, Find a Grave 1928, 1930 census and FamilySearch tree 1929.",
+   "known_as": "\"Jane\", from New York; first president of the Green's Harbour Red Cross",
+   "work": [
+    "President of the Green's Harbour Red Cross centre, 1952 {v}",
+    "Corresponding secretary, United Church Women, 1968 {v}"
+   ],
+   "death": "Died in April 1994 at Green's Harbour {s}. Buried at Faith United Church Cemetery, Green's Harbour. Her headstone reads \"Patrica Jane Hopkins; 1918–1994; Wife of John Hopkins\" {v}; Find a Grave reads the year as 1928. The 1930 census points to 1929 {s}.",
+   "story": [
+    "Jane was born **Patricia Hutchinson** on 18 Oct 1929 in upstate New York {s}, the daughter of **Lyle Victor Hutchinson** and **Sylva Annette Cook** {s}. In 1930 the family lived at Irondequoit, outside Rochester, with Lyle's mother Nellie {s}. By 1940 her parents had divorced, and Patricia, 11, was living with her father at New Hyde Park, Long Island {s}. Family memory says Lyle was \"a photographer of some sort\" and that Jane had an **older brother, Kenneth** {f}.",
+    "She probably met Jack in New York in 1945, when he was there as a wartime worker {s}. They married at Green's Harbour on **11 Nov 1945**, when she was just 16 {v}, and she made her life in a Newfoundland outport far from home.",
+    "She became a leader in her new community. In July 1952, when the Canadian Red Cross set up a centre at Green's Harbour, \"Mrs. John Hopkins\" was elected its **first president** {v}. In 1968 she was corresponding secretary of the **United Church Women** {v}. She and Jack raised seven children."
+   ],
    "sources": [
     [
      "v",
      "Find a Grave 178657144",
      "https://www.findagrave.com/memorial/178657144"
+    ],
+    [
+     "v",
+     "Headstone transcription, Faith United Cemetery (NGB)",
+     "https://ngb.chebucto.org/Cemetery/cem-grn-hbr-uc-tb.shtml"
+    ],
+    [
+     "s",
+     "1930 US census, Irondequoit, N.Y. (FamilySearch)",
+     "https://www.familysearch.org/ark:/61903/1:1:X7Z1-GP2"
+    ],
+    [
+     "s",
+     "1940 US census, New Hyde Park, N.Y. (FamilySearch)",
+     "https://www.familysearch.org/ark:/61903/1:1:K3YB-G43"
+    ],
+    [
+     "s",
+     "FamilySearch tree, Patricia Hutchinson PNTC-9QG",
+     "https://www.familysearch.org/tree/person/details/PNTC-9QG"
+    ],
+    [
+     "v",
+     "Red Cross centre, Evening Telegram, 17 Jul 1952, p. 2",
+     "https://collections.mun.ca/digital/collection/telegram21/id/91648"
+    ],
+    [
+     "v",
+     "United Church Women, Evening Telegram, 20 Dec 1968, p. 33",
+     "https://collections.mun.ca/digital/collection/telegram21/id/222147"
     ]
    ],
    "media": [],
@@ -1644,15 +1778,42 @@
     }
    },
    "summary": "Find a Grave 286318533",
-   "known_as": "\"Arch\"",
-   "work": [],
-   "death": "",
-   "story": [],
+   "known_as": "\"Arch\", Archibald Hopkins Jr.",
+   "work": [
+    "Woods or mill worker, A.N.D. Company, Grand Falls, 1958 {v}",
+    "Committee for Green's Harbour's first dispensary, 1955 {v}",
+    "Officer of Loyal Orange Lodge No. 9, Green's Harbour, 1960-67 {s}"
+   ],
+   "death": "Died in 2005, a few months before his brother Jack {v}. Buried at Faith United Church Cemetery, Green's Harbour. His obituary has not been found.",
+   "story": [
+    "Arch was called **\"Archibald Hopkins Jr.\"** to tell him apart from his uncle Archibald {v}. He married **Mary Rowe**, a daughter of Orestes and Louisa Rowe. His sister Nellie later married Mary's brother Walter, so two Hopkins married two Rowes {v}.",
+    "In December 1955, after a public meeting at the French Hall, he was named to the committee to build a **dispensary** at Green's Harbour \"for the use of the doctor and the benefit of the public\" {v}. In April 1958 he and his brother Joe left home together for work with the **A.N.D. Company at Grand Falls**, which ran the paper mill and its logging camps {v}. An \"Arch Hopkins\" held office in the Orange Lodge at Green's Harbour through the 1960s {s}."
+   ],
    "sources": [
     [
      "v",
      "Find a Grave 286318533",
      "https://www.findagrave.com/memorial/286318533"
+    ],
+    [
+     "v",
+     "Mary's headstone: \"Wife of Archibald Hopkins Jr.\" (NGB)",
+     "https://ngb.chebucto.org/Cemetery/cem-grn-hbr-uc-tb.shtml"
+    ],
+    [
+     "v",
+     "Dispensary committee, Evening Telegram, 12 Dec 1955, p. 15",
+     "https://collections.mun.ca/digital/collection/telegram21/id/117208"
+    ],
+    [
+     "v",
+     "To Grand Falls, Evening Telegram, 26 Apr 1958, p. 9",
+     "https://collections.mun.ca/digital/collection/telegram21/id/141884"
+    ],
+    [
+     "s",
+     "Orange Lodge officers, Evening Telegram, 1960-67",
+     "https://collections.mun.ca/digital/collection/telegram21/id/153067"
     ]
    ],
    "media": [],
@@ -1694,12 +1855,19 @@
    "known_as": "",
    "work": [],
    "death": "",
-   "story": [],
+   "story": [
+    "Daughter of Orestes and Louisa Rowe; her brother Walter married Arch's sister Nellie {v}. Her headstone reads \"Mary (Rowe) Hopkins; 1921–2001; Wife of Archibald Hopkins Jr.\"; Find a Grave gives her death as 2000 {v}."
+   ],
    "sources": [
     [
      "v",
      "Find a Grave 178078996",
      "https://www.findagrave.com/memorial/178078996"
+    ],
+    [
+     "v",
+     "Headstone transcription (NGB)",
+     "https://ngb.chebucto.org/Cemetery/cem-grn-hbr-uc-tb.shtml"
     ]
    ],
    "media": [],
@@ -1741,16 +1909,34 @@
    },
    "summary": "\"Joe\"; Richard Joseph in censuses. Find a Grave 285324338",
    "known_as": "\"Joe\"",
-   "work": [],
-   "death": "",
+   "work": [
+    "A.N.D. Company, Grand Falls, 1958 {v}"
+   ],
+   "death": "Died at The Shag Rock Manor on 27 Jan 2023, aged 95, after a couple of months there {v}. Funeral at Faith United Church, Green's Harbour, on 30 Jan 2023; buried in Faith United Church Cemetery {v}.",
    "story": [
-    "Married to Florence Fost for 69 years. His obituary remembers that he \"could be very sarcastic at times, in a fun way.\" {v}"
+    "Joe was the last of the seven. He married **Florence Fost** of Heart's Delight, daughter of Charles and Elizabeth (Bishop) Fost, about 1953-54, and they were married 69 years {v}. In April 1958 he and his brother Arch left Green's Harbour together for work with the A.N.D. Company at Grand Falls {v}. The local news columns often mention Florence and the children visiting her parents at Heart's Delight {v}.",
+    "His obituary remembers that he \"was a loving husband and father. He could be very sarcastic at times, in a fun way.\" {v}"
    ],
    "sources": [
     [
      "v",
+     "Obituary, Warren's Funeral Home",
+     "https://www.warrensfuneralhome.ca/obituary/joseph-hopkins"
+    ],
+    [
+     "v",
      "Find a Grave 285324338",
      "https://www.findagrave.com/memorial/285324338"
+    ],
+    [
+     "v",
+     "To Grand Falls, Evening Telegram, 26 Apr 1958, p. 9",
+     "https://collections.mun.ca/digital/collection/telegram21/id/141884"
+    ],
+    [
+     "v",
+     "Fost death notice, Evening Telegram, 12 Oct 1974, p. 2",
+     "https://collections.mun.ca/digital/collection/telegram21/id/287840"
     ]
    ],
    "media": [],
@@ -1799,18 +1985,39 @@
     },
     "deat": {
      "date": "26 Sep 1963",
-     "place": "",
-     "note": "Aged 33",
-     "url": "",
-     "status": ""
+     "place": "Green's Harbour, Trinity Bay, Newfoundland",
+     "note": "At home, after a long illness. Evening Telegram, 4 Oct 1963, p. 24",
+     "url": "https://collections.mun.ca/digital/collection/telegram21/id/174486",
+     "status": "v"
+    },
+    "buri": {
+     "date": "28 Sep 1963",
+     "place": "Faith United Church Cemetery, Green's Harbour, Newfoundland",
+     "note": "Rev. Hickman, United Church",
+     "url": "https://www.findagrave.com/memorial/178875296",
+     "status": "v"
     }
    },
    "summary": "Find a Grave 178875296",
-   "known_as": "",
-   "work": [],
-   "death": "Died 26 Sep 1963, aged only 33, a year before his father. Cause not yet found.",
-   "story": [],
+   "known_as": "\"Albert Hopkins Jr.\"",
+   "work": [
+    "Diploma in servicing electrical appliances, National Radio Institute, 1962 {v}"
+   ],
+   "death": "Died at home at Green's Harbour on 26 Sep 1963, aged 33, \"after a long illness\" {v}. He was unmarried and lived with his parents. Rev. Hickman of the United Church took the funeral on 28 Sep, and he is buried at Faith United Church Cemetery: \"Son of Albert H. & Agnes Hopkins\" {v}. The illness is not named. With TB in the family, tuberculosis is possible, but that is only a guess {l}.",
+   "story": [
+    "In December 1962, nine months before he died, the *Evening Telegram* reported that Albert E. Hopkins of Green's Harbour had finished a correspondence course in **servicing electrical appliances** with the National Radio Institute of Washington, D.C., \"with creditable grades\" {v}. He was probably already ill at home when he did it."
+   ],
    "sources": [
+    [
+     "v",
+     "Death notice, Evening Telegram, 4 Oct 1963, p. 24",
+     "https://collections.mun.ca/digital/collection/telegram21/id/174486"
+    ],
+    [
+     "v",
+     "Diploma, Evening Telegram, 22 Dec 1962, p. 10",
+     "https://collections.mun.ca/digital/collection/telegram21/id/171537"
+    ],
     [
      "v",
      "Find a Grave 178875296",
@@ -1824,10 +2031,10 @@
   },
   {
    "id": "EL",
-   "name": "Helen Maria \"Nellie\" Hopkins",
+   "name": "Ellen Maria \"Nellie\" Hopkins",
    "surname": "Hopkins",
    "sex": "F",
-   "living": true,
+   "living": false,
    "direct": false,
    "relation": "grandaunt",
    "famc": [
@@ -1836,27 +2043,94 @@
    "fams": [
     "F16"
    ],
-   "note": "Living. Details are kept private.",
+   "born": 1932,
+   "died": 2021,
+   "events": {
+    "birt": {
+     "date": "15 Jun 1932",
+     "place": "Green's Harbour, Trinity Bay, Newfoundland",
+     "note": "Obituary, Warren's Funeral Home",
+     "url": "https://www.warrensfuneralhome.ca/obituary/ellen-nellie-rowe-hopkins",
+     "status": "v"
+    },
+    "deat": {
+     "date": "10 Aug 2021",
+     "place": "Private Josiah Squibb Memorial Pavilion, Carbonear, Newfoundland",
+     "note": "Of Heart's Content, aged 89",
+     "url": "https://www.warrensfuneralhome.ca/obituary/ellen-nellie-rowe-hopkins",
+     "status": "v"
+    }
+   },
+   "summary": "Also recorded as Helen Maria (1935 census), Ella M. (1945) and Helen (1966).",
+   "known_as": "\"Nellie\" of Heart's Content",
+   "work": [
+    "Choir member and ACW member, St. Mary's Anglican Church, Heart's Content {v}",
+    "S.U.F. Ladies Auxiliary {v}",
+    "Volunteer for the CNIB, Red Cross and Heart & Lung Association {v}"
+   ],
+   "death": "Died 10 Aug 2021, aged 89, at the Private Josiah Squibb Memorial Pavilion in Carbonear, where she had lived for over four years {v}. Her funeral was held under Covid-19 restrictions {v}. Burial place not found; probably St. Mary's Anglican cemetery, Heart's Content {s}.",
+   "story": [
+    "Born 15 Jun 1932, Nellie appears as Helen, Ella and Ellen in different records {v}. She married **Walter Rowe** at Green's Harbour United Church on 21 Sep 1950 {v}, and moved to Heart's Content, the harbour where her great-great-grandfather William was born. She joined the Anglican church there {v}.",
+    "Her obituary paints her clearly: she sang in the St. Mary's choir for many years, belonged to the ACW and the Society of United Fishermen Ladies Auxiliary, \"loved her card games and there wasn't a baby or wedding shower that she didn't attend\", and loved to sing and dance, appearing in \"more than a few concerts\". Even in the care home, staff said \"she made their day with her humor\" {v}."
+   ],
+   "sources": [
+    [
+     "v",
+     "Obituary, Warren's Funeral Home",
+     "https://www.warrensfuneralhome.ca/obituary/ellen-nellie-rowe-hopkins"
+    ],
+    [
+     "v",
+     "16th anniversary, Evening Telegram, 23 Sep 1966, p. 37",
+     "https://collections.mun.ca/digital/collection/telegram21/id/201154"
+    ]
+   ],
+   "media": [],
+   "chapters": [],
    "lead": false,
-   "line": false,
-   "summary": null
+   "line": false
   },
   {
    "id": "WR",
    "name": "Walter Rowe",
    "surname": "Rowe",
    "sex": "M",
-   "living": true,
+   "living": false,
    "direct": false,
    "relation": "husband of Ken's grandaunt",
    "famc": [],
    "fams": [
     "F16"
    ],
-   "note": "Living. Details are kept private.",
+   "born": null,
+   "died": 2002,
+   "events": {
+    "deat": {
+     "date": "2002",
+     "place": "",
+     "note": "Named in Nellie's obituary",
+     "url": "https://www.warrensfuneralhome.ca/obituary/ellen-nellie-rowe-hopkins",
+     "status": "v"
+    }
+   },
+   "summary": "",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [
+    "Son of Orestus and Louisa Rowe of Heart's Content; his sister Mary married Nellie's brother Arch {v}. He married Nellie Hopkins in 1950 and died in 2002 {v}."
+   ],
+   "sources": [
+    [
+     "v",
+     "Nellie's obituary",
+     "https://www.warrensfuneralhome.ca/obituary/ellen-nellie-rowe-hopkins"
+    ]
+   ],
+   "media": [],
+   "chapters": [],
    "lead": false,
-   "line": false,
-   "summary": null
+   "line": false
   },
   {
    "id": "CM",
@@ -1876,32 +2150,48 @@
    "died": 2020,
    "events": {
     "birt": {
-     "date": "about 1937",
+     "date": "11 Sep 1937",
      "place": "Green's Harbour, Trinity Bay, Newfoundland",
-     "note": "",
-     "url": "",
-     "status": ""
+     "note": "Find a Grave 204999518",
+     "url": "https://www.findagrave.com/memorial/204999518",
+     "status": "v"
     },
     "deat": {
      "date": "21 May 2020",
-     "place": "Dildo, Trinity Bay, Newfoundland",
-     "note": "Aged 82",
-     "url": "",
-     "status": ""
+     "place": "Private Josiah Squibb Memorial Pavilion, Carbonear, Newfoundland",
+     "note": "Of Dildo, aged 82",
+     "url": "https://www.findagrave.com/memorial/204999518",
+     "status": "v"
+    },
+    "buri": {
+     "date": "2020",
+     "place": "New Salvation Army Cemetery, Dildo, Trinity Bay, Newfoundland",
+     "note": "Private burial (Covid-19 restrictions)",
+     "url": "https://www.findagrave.com/memorial/204999518",
+     "status": "v"
     }
    },
    "summary": "Find a Grave 204999518",
-   "known_as": "",
-   "work": [],
-   "death": "",
+   "known_as": "Cecily of Dildo",
+   "work": [
+    "Higdon's Seafoods, until the cod moratorium of 1992 {v}",
+    "Salvation Army, Trinity Bay South Corps {v}"
+   ],
+   "death": "Died 21 May 2020, aged 82, at the Private Josiah Squibb Memorial Pavilion, Carbonear, with her daughter and a son present {v}. Because of Covid-19 restrictions the burial was private, at the **New Salvation Army Cemetery, Dildo** {v}.",
    "story": [
-    "Worked at Higdon's Seafoods until the cod moratorium, volunteered at the Salvation Army thrift store and a school breakfast program, loved to go trouting, and was known for a comical personality that covered her shyness {v}."
+    "Born 11 Sep 1937, Cecily married **Raymond G. Pretty**, son of Mae and Angus Pretty, in 1955, and they were married 49 years {v}. Like her sister Nellie, she took her husband's church, the **Salvation Army** {v}. She lost two infant sons, and in 2009 her son Mervin, at 49 {v}.",
+    "She worked at Higdon's Seafoods for many years until the cod moratorium, volunteered at the Salvation Army thrift store and the Crescent Collegiate breakfast program, and was \"an excellent cook, baker, knitter, loved to crochet and go trouting\". Her obituary says: \"With her comical personality, she was sure to make you laugh, that was how she covered her shyness.\" {v}"
    ],
    "sources": [
     [
      "v",
      "Find a Grave 204999518",
      "https://www.findagrave.com/memorial/204999518"
+    ],
+    [
+     "v",
+     "Mervin S. Pretty, Find a Grave 222627503",
+     "https://www.findagrave.com/memorial/222627503"
     ]
    ],
    "media": [],
@@ -1911,7 +2201,7 @@
   },
   {
    "id": "RP",
-   "name": "Raymond Pretty",
+   "name": "Raymond G. Pretty",
    "surname": "Pretty",
    "sex": "M",
    "living": false,
@@ -1921,23 +2211,38 @@
    "fams": [
     "F17"
    ],
-   "born": null,
+   "born": 1933,
    "died": 2005,
    "events": {
     "deat": {
      "date": "May 2005",
      "place": "",
-     "note": "",
-     "url": "",
-     "status": ""
+     "note": "Cecily's obituary",
+     "url": "https://www.findagrave.com/memorial/204999518",
+     "status": "v"
+    },
+    "birt": {
+     "date": "1933",
+     "place": "",
+     "note": "Cecily's obituary",
+     "url": "https://www.findagrave.com/memorial/204999518",
+     "status": "v"
     }
    },
    "summary": "",
    "known_as": "",
    "work": [],
    "death": "",
-   "story": [],
-   "sources": [],
+   "story": [
+    "Son of Mae and Angus Pretty. Married Cecily Hopkins in 1955; died in May 2005 {v}."
+   ],
+   "sources": [
+    [
+     "v",
+     "Cecily's obituary (Find a Grave 204999518)",
+     "https://www.findagrave.com/memorial/204999518"
+    ]
+   ],
    "media": [],
    "chapters": [],
    "lead": false,
@@ -1976,9 +2281,10 @@
    "summary": "Find a Grave 178875245",
    "known_as": "",
    "work": [],
-   "death": "Died 11 May 1947, aged 4 years 8 months. Cause not yet found.",
+   "death": "Died 11 May 1947, aged 4 years 8 months, and buried at Faith United Church Cemetery: \"Daughter of Albert H. & Agnes Hopkins\" {v}. Family memory says she died of an illness {f}. No notice was found in the *Evening Telegram*, and her death registration is not indexed online; it can be requested from Vital Statistics or The Rooms.",
    "story": [
-    "Her middle name repeats Levinia, William's first wife, three generations on."
+    "Her middle name repeats Levinia, William's first wife, three generations on.",
+    "In the 1945 census she is with her parents and all six brothers and sisters {v}. Years later her brother Jack named a daughter Winnie {v}."
    ],
    "sources": [
     [
@@ -3193,6 +3499,112 @@
    "dates": "1893–?",
    "lead": false,
    "line": false
+  },
+  {
+   "id": "LYH",
+   "name": "Lyle Victor Hutchinson",
+   "surname": "Hutchinson",
+   "sex": "M",
+   "living": false,
+   "direct": false,
+   "relation": "great-grandfather",
+   "famc": [],
+   "fams": [
+    "FX2"
+   ],
+   "born": 1891,
+   "died": 1955,
+   "events": {
+    "birt": {
+     "date": "9 Feb 1891",
+     "place": "Greece, Monroe County, New York, USA",
+     "note": "FamilySearch tree PNTH-YD9",
+     "url": "https://www.familysearch.org/tree/person/details/PNTH-YD9",
+     "status": "s"
+    }
+   },
+   "summary": "",
+   "known_as": "Jane's father; \"a photographer of some sort\"",
+   "work": [
+    "Photographer {f}",
+    "Self-employed, 1942 {s}"
+   ],
+   "death": "Died in 1955, according to a FamilySearch tree {l}. Place not found.",
+   "story": [
+    "Born 9 Feb 1891 at Greece, outside Rochester, New York, son of Albert Hutchinson, from England, and Nellie Chittenden {s}. He married three times: Irene Hettinger in 1916, Ruth Alice Burton in 1921, and **Sylva Annette Cook** in 1928 {s}. Jane's older brother Kenneth was probably a son of his first marriage {l}.",
+    "In 1940 he was divorced and lodging at New Hyde Park, Long Island, with Patricia, 11 {s}. His 1942 draft card gives his employer as himself, which fits family memory that he was a photographer {s}."
+   ],
+   "sources": [
+    [
+     "s",
+     "1930 US census, Irondequoit (FamilySearch)",
+     "https://www.familysearch.org/ark:/61903/1:1:X7Z1-GP2"
+    ],
+    [
+     "s",
+     "1940 US census, New Hyde Park (FamilySearch)",
+     "https://www.familysearch.org/ark:/61903/1:1:K3YB-G43"
+    ],
+    [
+     "s",
+     "WWII draft card, 1942 (FamilySearch)",
+     "https://www.familysearch.org/ark:/61903/1:1:F3F1-XPG"
+    ],
+    [
+     "l",
+     "FamilySearch tree PNTH-YD9",
+     "https://www.familysearch.org/tree/person/details/PNTH-YD9"
+    ]
+   ],
+   "media": [],
+   "chapters": [
+    14
+   ],
+   "dates": "1891–1955",
+   "lead": true,
+   "line": false
+  },
+  {
+   "id": "SYC",
+   "name": "Sylva Annette Cook",
+   "surname": "Cook",
+   "sex": "F",
+   "living": false,
+   "direct": false,
+   "relation": "great-grandmother",
+   "famc": [],
+   "fams": [
+    "FX2"
+   ],
+   "born": 1906,
+   "died": null,
+   "events": {},
+   "summary": "",
+   "known_as": "",
+   "work": [],
+   "death": "",
+   "story": [
+    "Born about 1906 in Pennsylvania {s}. She married Lyle Hutchinson on 17 Jul 1928 in Livingston County, New York, and was Jane's mother {s}. They had divorced by 1940. A FamilySearch tree says she remarried and had a son, Ronald Charles Barrett (1935–1991) {l}, and gives her death as 1975 or 1989 {l}."
+   ],
+   "sources": [
+    [
+     "s",
+     "1930 US census, Irondequoit (FamilySearch)",
+     "https://www.familysearch.org/ark:/61903/1:1:X7Z1-GP2"
+    ],
+    [
+     "l",
+     "FamilySearch tree PNTC-9QG",
+     "https://www.familysearch.org/tree/person/details/PNTC-9QG"
+    ]
+   ],
+   "media": [],
+   "chapters": [
+    14
+   ],
+   "dates": "about 1906–?",
+   "lead": true,
+   "line": false
   }
  ],
  "families": [
@@ -3376,10 +3788,10 @@
    "chil": [],
    "cs": {},
    "marr": {
-    "date": "",
-    "place": "",
-    "note": "",
-    "url": ""
+    "date": "17 Jun 1914",
+    "place": "New Harbour, Trinity Bay, Newfoundland",
+    "note": "Strong lead: groom Richard Seward, 21, fisherman; bride Mary L. Hopkins, 21. Rev. T. W. Upward; witnesses Douglas Rowe and Clara Cranford",
+    "url": "https://ngb.chebucto.org/Vstats/post-1891-vol-7-mar-1913-1916-tb.shtml"
    }
   },
   {
@@ -3441,7 +3853,13 @@
    "husb": "WR",
    "wife": "EL",
    "chil": [],
-   "cs": {}
+   "cs": {},
+   "marr": {
+    "date": "21 Sep 1950",
+    "place": "Green's Harbour United Church, Newfoundland",
+    "note": "Rev. R. Gillingham. 16th anniversary notice, Evening Telegram, 23 Sep 1966, p. 37",
+    "url": "https://collections.mun.ca/digital/collection/telegram21/id/201154"
+   }
   },
   {
    "id": "F17",
@@ -3450,10 +3868,10 @@
    "chil": [],
    "cs": {},
    "marr": {
-    "date": "",
+    "date": "1955",
     "place": "",
-    "note": "",
-    "url": ""
+    "note": "Find a Grave",
+    "url": "https://www.findagrave.com/memorial/204999518"
    }
   },
   {
@@ -3471,10 +3889,10 @@
    ],
    "cs": {},
    "marr": {
-    "date": "",
-    "place": "",
-    "note": "",
-    "url": ""
+    "date": "11 Nov 1945",
+    "place": "Green's Harbour, Trinity Bay, Newfoundland",
+    "note": "Family-supplied date; 19th anniversary noted in the Evening Telegram, 20 Nov 1964, p. 12",
+    "url": "https://collections.mun.ca/digital/collection/telegram21/id/183871"
    }
   },
   {
@@ -3611,6 +4029,23 @@
     "note": "",
     "url": ""
    }
+  },
+  {
+   "id": "FX2",
+   "husb": "LYH",
+   "wife": "SYC",
+   "chil": [
+    "PJ"
+   ],
+   "cs": {
+    "PJ": "l"
+   },
+   "marr": {
+    "date": "17 Jul 1928",
+    "place": "Livingston County, New York, USA",
+    "note": "Strong lead: FamilySearch marriage index",
+    "url": "https://www.familysearch.org/tree/person/details/PNTH-YD9"
+   }
   }
  ],
  "early": [
@@ -3704,12 +4139,14 @@
   {
    "n": 10,
    "title": "Mary Hannah and the road to Boston",
-   "md": "**Mary Hannah Butler** was born on 2 June 1837 at Port de Grave, daughter of John and Mary Butler, Methodists. At 19 she married William Martin, and their daughter **Velina** was born on 29 February 1860. William Martin died young, and in 1873 the widowed Mary Hannah married William Hopkins and moved to Green's Harbour, taking on five stepchildren. She was widowed a second time at about 41, and lost her home a year and a half later.\n\nAfter the auction of 1880, Mary Hannah vanishes from every record found so far. But her children didn't stay. Her son James Benjamin Butler, named with her maiden name, is not found again after his baptism. Her daughters went to Massachusetts.\n\nThey were part of a great movement. From the 1880s onward, thousands of Newfoundlanders, many of them young women, left for \"the Boston States\", where there was steady wage work in factories, shops and domestic service. Chelsea, Somerville and Boston itself had large Newfoundland and Maritime communities, and a girl who went up often brought her sisters after her.\n\n**Velina** married John C. Moore, and their son William was born in Newfoundland around 1884; by 1890 they were in Massachusetts. John Moore died in 1893, the year their daughter Ethel May was born at Chelsea, just across the river from Boston. Velina then made a life with **Fred M. Wilband** of Saint John, New Brunswick, and formally married him in 1907. She died in Boston on 12 May 1912, aged 52, of **cancer of the uterus**, and was buried at Garden Cemetery, Chelsea.\n\n**Ethel Minnie Hopkins**, William's daughter, lost her father at 5 and her home at nearly 7, and emigrated in 1887, aged 13. On 27 December 1893, as \"Minnie E. Hopkins\", she married **Frank Jones** at Chelsea; the record names her parents as William and Mary H. Butler. In 1900 she and Velina lived on the same census page. Ethel named her children **Leah May**, **Ethel Velina** and **William**, after her two half-sisters and her father. The family moved from Chelsea to Boston and then Somerville, and Ethel died on 2 February 1957, aged 83.\n\nMary Hannah very likely went to Massachusetts with her daughters, perhaps remarrying under a new name, but that is not yet shown.\n\n**Sources and proof**\n- {v} Mary Hannah's baptism ([NGB](https://ngb.chebucto.org/Vstats/pre-1891-bay-roberts-meth-bap-1836-1851-p-1-24-pdg.shtml)) and first marriage ([FS](https://www.familysearch.org/ark:/61903/1:1:QK9T-FF2N)).\n- {v} Velina's death record naming her parents ([FS](https://www.familysearch.org/ark:/61903/1:1:N4QC-FB1)); her 1907 marriage ([FS](https://www.familysearch.org/ark:/61903/1:1:N4XV-9T7)); her grave ([Find a Grave 199128701](https://www.findagrave.com/memorial/199128701/velina-wilband)). {s} Cause of death from the Find a Grave biography, until the certificate image is checked.\n- {v} Ethel's marriage ([FS](https://www.familysearch.org/ark:/61903/1:1:FHCF-F36)) and 1900 census. {s} Her 1957 death, from the Boston obituary index.\n- {l} Mary Hannah after 1880; James Benjamin after 1877."
+   "md": "**Mary Hannah Butler** was born on 2 June 1837 at Port de Grave, daughter of John and Mary Butler, Methodists. At 19 she married William Martin, and their daughter **Velina** was born on 29 February 1860. William Martin died young, and in 1873 the widowed Mary Hannah married William Hopkins and moved to Green's Harbour, taking on five stepchildren. She was widowed a second time at about 41, and lost her home a year and a half later.\n\nAfter the auction of 1880, Mary Hannah vanishes from every record found so far. But her children didn't stay. Her son James Benjamin Butler, named with her maiden name, is not found again after his baptism. Her daughters went to Massachusetts.\n\nThey were part of a great movement. From the 1880s onward, thousands of Newfoundlanders, many of them young women, left for \"the Boston States\", where there was steady wage work in factories, shops and domestic service. Chelsea, Somerville and Boston itself had large Newfoundland and Maritime communities, and a girl who went up often brought her sisters after her.\n\n**Velina** married John C. Moore, and their son William was born in Newfoundland around 1884; by 1890 they were in Massachusetts. John Moore died in 1893, the year their daughter Ethel May was born at Chelsea, just across the river from Boston. Velina then made a life with **Fred M. Wilband** of Saint John, New Brunswick, and formally married him in 1907. She died in Boston on 12 May 1912, aged 52, of **cancer of the uterus**, and was buried at Garden Cemetery, Chelsea.\n\n**Ethel Minnie Hopkins**, William's daughter, lost her father at 5 and her home at nearly 7, and emigrated in 1887, aged 13. On 27 December 1893, as \"Minnie E. Hopkins\", she married **Frank Jones** at Chelsea; the record names her parents as William and Mary H. Butler. In 1900 she and Velina lived on the same census page. Ethel named her children **Leah May**, **Ethel Velina** and **William**, after her two half-sisters and her father. The family moved from Chelsea to Boston and then Somerville, and Ethel died on 2 February 1957, aged 83.\n\nMary Hannah very likely went to Massachusetts with her daughters, perhaps remarrying under a new name, but that is not yet shown.\n\n**Sources and proof**\n- {v} Mary Hannah's baptism ([NGB](https://ngb.chebucto.org/Vstats/pre-1891-bay-roberts-meth-bap-1836-1851-p-1-24-pdg.shtml)) and first marriage ([FS](https://www.familysearch.org/ark:/61903/1:1:QK9T-FF2N)).\n- {v} Velina's death record naming her parents ([FS](https://www.familysearch.org/ark:/61903/1:1:N4QC-FB1)); her 1907 marriage ([FS](https://www.familysearch.org/ark:/61903/1:1:N4XV-9T7)); her grave ([Find a Grave 199128701](https://www.findagrave.com/memorial/199128701/velina-wilband)). {s} Cause of death from the Find a Grave biography, until the certificate image is checked.\n- {v} Ethel's marriage ([FS](https://www.familysearch.org/ark:/61903/1:1:FHCF-F36)) and 1900 census. {s} Her 1957 death, from the Boston obituary index.\n- {l} Mary Hannah after 1880; James Benjamin after 1877.",
+   "side": true
   },
   {
    "n": 11,
    "title": "The ones who stayed: Emma, Leah, Cisley and Archibald",
-   "md": "Levinia's other children stayed in Trinity Bay and married into its families.\n\n**Emma**, the eldest, married **James Reid** of Old Perlican at New Harbour in November 1872, a few weeks before her father remarried. In April 1879 the constable served the court papers on her as \"Emma Read\". She and James raised a family at Green's Harbour. James died of **pulmonary tuberculosis** on 12 October 1914, aged 65; Emma died of **\"heart trouble\"** ten months later, on 16 August 1915, also 65. Dr. Tait attended them both. Tuberculosis, \"consumption\", was the great killer of Newfoundland in those years, spreading easily in small crowded houses through long winters.\n\n**Leah** married **John Reed** at Green's Harbour on 20 November 1880, the week of the auction. Their son, born the next September, was named **William James**, very likely for her father. Leah died in 1917.\n\n**Cecilia, \"Cisley\"**, was about 18 when her father died. In 1877 she had witnessed a Rowe wedding at Green's Harbour, and in July 1881 she married **James Cranford** at New Harbour. She died in 1912.\n\n**Archibald** was about 13 in 1879. He is probably the Archibald Hopkins who married **Caroline Hutching** at Bay Bulls Arm (Sunnyside) in 1892, and was a fisherman at \"the Bottom\" of Bay Bull's Arm in 1898. He died on 30 May 1921 and was buried at Sunnyside. In the census taken that summer, a widowed Caroline and a young woman named Mary Hopkins, born 1892, were living in a Hutchings household there, possibly his widow and daughter.\n\nIn 1905 Archibald was appointed to the Bay Bulls Arm Road Board, though he had resigned by June. In November 1914 he was a patient at the General Hospital in St. John's. Bay Bulls Arm was where the first transatlantic cable had been landed in 1858, a few years before Archibald was born (Chapter 6). ({v} *Daily News* and other St. John's papers, via the Digital Archives Initiative; that this Archibald is William's son is still {s}.)\n\n**Sources and proof**\n- {v} Emma's marriage ([FS](https://www.familysearch.org/ark:/61903/1:1:QK9T-PVL3)) and both Reid deaths with causes ([Green's Harbour Methodist burials 1913–34](https://ngb.chebucto.org/Parish/tb/grn-hbr-meth-bur-1913-1934-tb.shtml)).\n- {v} Leah's marriage ([NGB](https://ngb.chebucto.org/Vstats/pre-1891-greens-hbr-ang-mar-1874-1890-p-22-33-tb.shtml)).\n- {v} Cisley's marriage ([FS](https://www.familysearch.org/ark:/61903/1:1:QK9T-5385)). {s} That she was William's daughter.\n- {s} Archibald as William's son; {v} the 1898 directory entry; {l} Caroline and Mary in 1921."
+   "md": "Levinia's other children stayed in Trinity Bay and married into its families.\n\n**Emma**, the eldest, married **James Reid** of Old Perlican at New Harbour in November 1872, a few weeks before her father remarried. In April 1879 the constable served the court papers on her as \"Emma Read\". She and James raised a family at Green's Harbour. James died of **pulmonary tuberculosis** on 12 October 1914, aged 65; Emma died of **\"heart trouble\"** ten months later, on 16 August 1915, also 65. Dr. Tait attended them both. Tuberculosis, \"consumption\", was the great killer of Newfoundland in those years, spreading easily in small crowded houses through long winters.\n\n**Leah** married **John Reed** at Green's Harbour on 20 November 1880, the week of the auction. Their son, born the next September, was named **William James**, very likely for her father. Leah died in 1917.\n\n**Cecilia, \"Cisley\"**, was about 18 when her father died. In 1877 she had witnessed a Rowe wedding at Green's Harbour, and in July 1881 she married **James Cranford** at New Harbour. She died in 1912.\n\n**Archibald** was about 13 in 1879. He is probably the Archibald Hopkins who married **Caroline Hutching** at Bay Bulls Arm (Sunnyside) in 1892, and was a fisherman at \"the Bottom\" of Bay Bull's Arm in 1898. He died on 30 May 1921 and was buried at Sunnyside. In the census taken that summer, a widowed Caroline and a young woman named Mary Hopkins, born 1892, were living in a Hutchings household there, possibly his widow and daughter.\n\nIn 1905 Archibald was appointed to the Bay Bulls Arm Road Board, though he had resigned by June. In November 1914 he was a patient at the General Hospital in St. John's. Bay Bulls Arm was where the first transatlantic cable had been landed in 1858, a few years before Archibald was born (Chapter 6). ({v} *Daily News* and other St. John's papers, via the Digital Archives Initiative; that this Archibald is William's son is still {s}.)\n\n**Sources and proof**\n- {v} Emma's marriage ([FS](https://www.familysearch.org/ark:/61903/1:1:QK9T-PVL3)) and both Reid deaths with causes ([Green's Harbour Methodist burials 1913–34](https://ngb.chebucto.org/Parish/tb/grn-hbr-meth-bur-1913-1934-tb.shtml)).\n- {v} Leah's marriage ([NGB](https://ngb.chebucto.org/Vstats/pre-1891-greens-hbr-ang-mar-1874-1890-p-22-33-tb.shtml)).\n- {v} Cisley's marriage ([FS](https://www.familysearch.org/ark:/61903/1:1:QK9T-5385)). {s} That she was William's daughter.\n- {s} Archibald as William's son; {v} the 1898 directory entry; {l} Caroline and Mary in 1921.",
+   "side": true
   },
   {
    "n": 12,

@@ -143,6 +143,9 @@ main{flex:1;position:relative;overflow:hidden}
 .compact .chev{transform:scale(.6)}
 .compact.hz .half{padding:0 6px;gap:6px;border-left-width:3px}
 .compact.hz .crest{left:calc(6px + var(--pw) - 9px);bottom:3px}
+.side{position:absolute;height:26px;min-width:30px;padding:0 9px;border-radius:99px;border:1px dashed var(--acc);background:var(--bg);color:var(--acc);font:800 12px/24px 'Plus Jakarta Sans',sans-serif;white-space:nowrap;z-index:2}.side.open{border-style:solid}
+.compact .side{transform:scale(.7)}
+.sidefold{margin:18px 0 0}.sidefold .chlist{margin-top:10px}.kick.side{color:var(--mute)}
 .glabel{position:absolute;font-size:12px;font-weight:700;color:var(--mute);white-space:nowrap}
 .tools{position:absolute;right:14px;top:14px;display:flex;flex-direction:column;gap:2px;z-index:3;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:4px;box-shadow:var(--shadow)}
 .tools button{width:42px;height:42px;border-radius:10px;border:0;background:none;display:grid;place-items:center;color:var(--ink)}
@@ -423,10 +426,13 @@ const relText=p=>{
   if(p.line)t=`Generation ${lineGen(p)} of the Hopkins line`;
   else{
     const ps=parentsOf(p.id).filter(Boolean);
-    if(ps.length)t=`${p.sex==='F'?'Daughter':p.sex==='M'?'Son':'Child'} of ${ps.map(x=>x.name).join(' & ')}`;
+    // someone who married into the Hopkins line is named by that marriage first
+    if(ps.length&&!famsOf(p.id).some(f=>spouseIn(f,p.id)?.line))t=`${p.sex==='F'?'Daughter':p.sex==='M'?'Son':'Child'} of ${ps.map(x=>x.name).join(' & ')}`;
     else{
       const sps=famsOf(p.id).map(f=>({f,sp:spouseIn(f,p.id)})).filter(x=>x.sp);
-      if(sps.length){const rank=x=>x.sp.line?0:hasParents(x.sp.id)?1:2;const {f,sp}=[...sps].sort((a,b)=>rank(a)-rank(b))[0];const theirs=famsOf(sp.id).filter(g=>spouseIn(g,sp.id));const i=theirs.indexOf(f);
+      const dk=famsOf(p.id).flatMap(f=>f.chil).map(c=>P[c]).find(k=>k.direct);
+      if(dk&&!sps.some(x=>x.sp.line))t=`${p.sex==='F'?'Mother':p.sex==='M'?'Father':'Parent'} of ${dk.name}`;
+      else if(sps.length){const rank=x=>x.sp.line?0:hasParents(x.sp.id)?1:2;const {f,sp}=[...sps].sort((a,b)=>rank(a)-rank(b))[0];const theirs=famsOf(sp.id).filter(g=>spouseIn(g,sp.id));const i=theirs.indexOf(f);
         const w=p.sex==='F'?'wife':p.sex==='M'?'husband':'spouse';t=`${theirs.length>1&&i>=0?ordn(i+1)+' '+w:w[0].toUpperCase()+w.slice(1)} of ${sp.name}`;t=t[0].toUpperCase()+t.slice(1)}
     }
   }
@@ -504,6 +510,14 @@ function placeParents(id,cb,cd,left){
   ps.forEach((q,i)=>{placeParents(q.id,ub+i*S.hb+S.hb/2,ud+S.hd,rl);rl+=ws[i]+S.gap});
 }
 const spNote=(id,i,n)=>{if(n<2)return null;const sp=spouseIn(famsOf(id).filter(f=>spouseIn(f,id))[i],id);const w=sp?.sex==='F'?'wife':sp?.sex==='M'?'husband':'spouse';const f=famsOf(id).filter(f=>spouseIn(f,id))[i];const y=f?.marr?.date?(f.marr.date.match(/\d{4}/)||[''])[0]:'';return{s:`${ORD[i]||(i+1)+'th'} ${w}`,t:`${ORD[i]||(i+1)+'th'} ${w} of ${P[id].name}${y?', married '+(/about/.test(f.marr.date)?'about ':'')+y:''}`}};
+// ---- side branches: the main line stays open, everyone else folds behind + and − ----
+let MAIN=new Set(),sideOpen=new Set();
+function computeMain(){MAIN=new Set([...allUp(D.ken),...allDown(D.ken)]);D.people.forEach(p=>{if(p.line||p.direct)MAIN.add(p.id)})}
+const isMain=id=>MAIN.has(id);
+const folds=id=>isMain(id)&&!sideOpen.has(id);
+const shownKids=(id,f)=>folds(id)?f.chil.filter(isMain):f.chil;
+const sideKids=id=>isMain(id)?famsOf(id).flatMap(f=>f.chil).filter(c=>!isMain(c)):[];
+function sideChip(b,d,id,n,label,key=id){const[x,y]=XY(b,d);const open=sideOpen.has(key);html+=`<button class="side ${open?'open':''}" style="left:${x-15}px;top:${y-13}px" data-side="${esc(key)}" title="${esc((open?'Hide ':'Show ')+label)}" aria-label="${esc((open?'Hide ':'Show ')+label)}">${open?'−':'+'+n}</button>`}
 const kidsOf=id=>famsOf(id).flatMap(fm=>fm.chil).map(c=>P[c]);
 const unitOf=c=>[c,...famsOf(c.id).map(fm=>spouseIn(fm,c.id)).filter(Boolean)];
 const dmemo={clear(){}};
@@ -525,10 +539,10 @@ function packKids(ks){const subs=ks.map(build);return{subs,...packTrees(subs)}}
 // children grouped by marriage: each family's children form their own group, hung from that spouse.
 // anchors[i] = breadth offset of family i's stem, relative to the person's own half centre.
 function packFams(id,anchors){
-  const fs=famsOf(id).map((f,i)=>({f,a:anchors[i]})).filter(x=>x.f.chil.length);
+  const fs=famsOf(id).map((f,i)=>({f,a:anchors[i]})).filter(x=>shownKids(id,x.f).length);
   if(!fs.length)return null;
-  if(fs.length===1){const pk=packKids(fs[0].f.chil.map(c=>P[c]));return{multi:false,gs:[{pk,a:0}],pos:[0],L:pk.L,R:pk.R}}
-  const gs=fs.map(x=>{const pk=packKids(x.f.chil.map(c=>P[c]));return{pk,a:x.a,L:pk.L,R:pk.R}});
+  if(fs.length===1){const pk=packKids(shownKids(id,fs[0].f).map(c=>P[c]));return{multi:false,gs:[{pk,a:0}],pos:[0],L:pk.L,R:pk.R}}
+  const gs=fs.map(x=>{const pk=packKids(shownKids(id,x.f).map(c=>P[c]));return{pk,a:x.a,L:pk.L,R:pk.R}});
   const out=packTrees(gs,S.gap*3);
   const c0=(gs[0].a+gs[gs.length-1].a)/2;
   return{multi:true,gs,pos:out.pos.map(p=>p+c0),L:out.L.map(v=>v+c0),R:out.R.map(v=>v+c0)};
@@ -548,6 +562,7 @@ function drawSub(t,cb,topD,pid){
   if(kidsOf(k.id).length){
     if(t.kids){chev(cb,edge-S.vg/2,k.id,'up',`Hide ${k.name}'s children`,'data-togd');drawFams(t.kids,k.id,cb,edge)}
     else chev(cb,edge-18,k.id,'down',`Show ${k.name}'s children`,'data-togd');
+    const sk=sideKids(k.id);if(sk.length&&downExp.has(k.id))sideChip(cb+(t.kids?40:0),t.kids?edge-S.vg/2:edge-18,k.id,sk.length,`${sk.length} more of ${k.name}'s children`);
   }
 }
 function drawKids(pk,pid,pb,pEdge,cd=pEdge-S.vg){
@@ -573,7 +588,9 @@ function drawFams(fk,pid,pb,pEdge,spEdge){
 }
 function placeKids(pid,pb,pEdge,anchors,spEdge){const fk=packFams(pid,anchors);if(fk)drawFams(fk,pid,pb,pEdge,spEdge)}
 function layout(){
-  setSizes();memo.clear();html='';paths='';showAll=new Set([focus]);inSibRow=new Set([...(showSibs&&visParents(focus).length?sibsOf(focus).map(x=>x.id):[]),...famsOf(focus).flatMap(fm=>fm.chil)]);
+  setSizes();memo.clear();html='';paths='';showAll=new Set([focus]);
+  const sibKey='s:'+focus,sibFold=isMain(focus)&&!sideOpen.has(sibKey),sibAll=showSibs&&visParents(focus).length?sibsOf(focus):[];
+  inSibRow=new Set([...(sibFold?[]:sibAll.map(x=>x.id)),...famsOf(focus).flatMap(fm=>fm.chil)]);
   const f=P[focus];
   const spouses=famsOf(focus).map(fm=>spouseIn(fm,focus)).filter(Boolean);
   const top=span(focus),fb=top/2-S.bb/2;
@@ -581,7 +598,8 @@ function layout(){
   let sb=fb+S.bb+S.gap;
   const spAt=new Map(),spD=orient==='v'?S.bd-S.hd:0;
   spouses.forEach((s,i)=>{unitAt([s],sb,spD,false,[spNote(focus,i,spouses.length)]);wire([[sb-S.gap,spD+S.hd/2],[sb,spD+S.hd/2]]);spAt.set(s.id,sb+S.hb/2-top/2);sb+=S.hb+S.gap});
-  const sibs=showSibs&&visParents(focus).length?sibsOf(focus):[];
+  const sibs=sibFold?[]:sibAll;
+  if(sibFold&&sibAll.length)sideChip(fb-28,(orient==='v'?S.bd-S.hd:0)+S.hd/2,focus,sibAll.length,`${sibAll.length} brothers and sisters`,sibKey);
   if(sibs.length){
     const mid=S.bd+S.vg/2,d=orient==='v'?S.bd-S.hd:0,edge=d+S.hd;
     // older siblings to the left (or above), keeping birth order around the focus
@@ -591,12 +609,14 @@ function layout(){
     const st=[];all.forEach(x=>{unitAt([x],lb,d);cs.push(lb+S.hb/2);st.push(linkStat(x.id)==='l');lb+=S.hb+S.gap});
     cs.forEach((c,i)=>wire([[c,mid],[c,edge]],st[i]));
     wire([[Math.min(...cs),mid],[top/2,mid]],st.every(Boolean));
+    if(isMain(focus))sideChip(Math.min(...cs)-S.hb/2-28,d+S.hd/2,focus,sibs.length,'brothers and sisters',sibKey);
     html+=`<div class="glabel" style="${(()=>{const[x,y]=XY(Math.min(...cs)-S.hb/2,orient==='v'?edge+20:d-4);return`left:${x}px;top:${orient==='v'?y:y-20}px`})()}">Brothers and sisters</div>`;
   }
   placeParents(focus,top/2,S.bd,0);
   placeKids(focus,top/2,0,famsOf(focus).map(fm=>{const sp=spouseIn(fm,focus);return sp?spAt.get(sp.id):0}),a=>a===0?0:spD);
+  {const sk=sideKids(focus);if(sk.length){const shown=famsOf(focus).some(f=>shownKids(focus,f).length);sideChip(top/2+(shown?40:0),shown?-S.vg/2:-18,focus,sk.length,`${sk.length} more children`)}}
   stage.innerHTML=html+`<svg id="wires" width="1" height="1"></svg>`;
-  const els=[...stage.querySelectorAll('.unit,.chev,.glabel')];
+  const els=[...stage.querySelectorAll('.unit,.chev,.glabel,.side')];
   let minX=Infinity,minY=Infinity,maxX=-Infinity,maxY=-Infinity;
   els.forEach(e=>{const x=parseFloat(e.style.left),y=parseFloat(e.style.top),w=e.offsetWidth,h=e.offsetHeight;minX=Math.min(minX,x);minY=Math.min(minY,y);maxX=Math.max(maxX,x+w);maxY=Math.max(maxY,y+h)});
   const pad=30,dx=pad-minX,dy=pad-minY;
@@ -608,7 +628,7 @@ function layout(){
 }
 function allUp(id,set=new Set()){set.add(id);parentsOf(id).forEach(q=>q&&!set.has(q.id)&&allUp(q.id,set));return set}
 function allDown(id,set=new Set()){set.add(id);kidsOf(id).forEach(k=>!set.has(k.id)&&allDown(k.id,set));return set}
-function isAllOpen(){const u=allUp(focus),d=allDown(focus);return [...u].every(x=>!hasParents(x)||expanded.has(x))&&[...d].every(x=>!kidsOf(x).length||downExp.has(x)||x===focus)}
+function isAllOpen(){const u=allUp(focus),d=allDown(focus);if([...d].some(x=>sideKids(x).length&&!sideOpen.has(x)))return false;return [...u].every(x=>!hasParents(x)||expanded.has(x))&&[...d].every(x=>!kidsOf(x).length||downExp.has(x)||x===focus)}
 function setExpandBtn(){const on=focus&&isAllOpen();$('zall').setAttribute('aria-label',on?'Collapse to default':'Expand all');$('zall').innerHTML=`<svg class="i"><use href="#i-${on?'collapse':'expand'}"/></svg>`}
 function apply(){stage.style.transform=`translate(${tx}px,${ty}px) scale(${sc})`}
 function fit(){
@@ -629,7 +649,7 @@ $('zin').onclick=()=>zoom(1.25);$('zout').onclick=()=>zoom(.8);$('zfit').onclick
 function setOrient(o){orient=o;store.set('hf-orient',o);$('o-v').classList.toggle('on',o==='v');$('o-h').classList.toggle('on',o==='h');if(focus){layout();fit()}}
 $('o-s').onclick=()=>{showSibs=!showSibs;store.set('hf-sibs',showSibs?'1':'0');$('o-s').classList.toggle('on',showSibs);$('o-s').setAttribute('aria-pressed',showSibs);if(focus){layout();apply()}};$('o-s').classList.toggle('on',showSibs);
 $('o-v').onclick=()=>setOrient('v');$('o-h').onclick=()=>setOrient('h');setOrient(orient);
-$('zall').onclick=()=>{if(!focus)return;if(isAllOpen()){wholeMode=false;defaultExpand(focus)}else{expanded=allUp(focus);downExp=allDown(focus);wholeMode=true}layout();fit();setExpandBtn()};
+$('zall').onclick=()=>{if(!focus)return;if(isAllOpen()){wholeMode=false;defaultExpand(focus);sideOpen.clear()}else{expanded=allUp(focus);downExp=allDown(focus);sideOpen=new Set([...MAIN,'s:'+focus]);wholeMode=true}layout();fit();setExpandBtn()};
 $('zwhole').onclick=()=>{wholeMode=true;go('whole')};
 $('b-home').onclick=()=>{sel=null;closePanel();go('tree-'+home())};
 
@@ -656,8 +676,13 @@ tree.addEventListener('wheel',e=>{
 },{passive:false});
 stage.addEventListener('click',e=>{
   if(moved>6)return;
+  const sd=e.target.closest('[data-side]');
+  if(sd){const key=sd.dataset.side,id=key.replace(/^s:/,'');const a0=stage.querySelector(`.half[data-id="${CSS.escape(id)}"]`)?.getBoundingClientRect();
+    sideOpen.has(key)?sideOpen.delete(key):sideOpen.add(key);layout();
+    const a1=stage.querySelector(`.half[data-id="${CSS.escape(id)}"]`)?.getBoundingClientRect();if(a0&&a1){tx+=a0.left-a1.left;ty+=a0.top-a1.top}apply();setExpandBtn();return}
   const t=e.target.closest('[data-tog],[data-togd]');
   if(t){const down='togd' in t.dataset,id=down?t.dataset.togd:t.dataset.tog;
+    if(down&&!downExp.has(id)&&!famsOf(id).some(f=>shownKids(id,f).length))sideOpen.add(id);
     // keep the clicked spot still while the tree grows or shrinks
     const r=t.getBoundingClientRect(),tr=tree.getBoundingClientRect();const before={x:(r.left+r.width/2-tr.left-tx)/sc,y:(r.top+r.height/2-tr.top-ty)/sc};
     const anchorId=id;const anchorEl=()=>stage.querySelector(`.half[data-id="${CSS.escape(anchorId)}"]`);
@@ -866,13 +891,22 @@ function peoplePage(){
 /* ---------- story ---------- */
 function storyIndex(){
   $('storyP').innerHTML=`<h1 class="ptitle">The Hopkins Family of Trinity Bay</h1><p style="color:var(--mute);margin:0 0 16px">From the first Hopkins planter at Scilly Cove in 1675 to the present day, told from the records. Each chapter ends with its sources, marked ${bd('v')} ${bd('s')} or ${bd('l')}.</p>
-  <div class="chlist">${D.chapters.map(c=>`<a href="#ch-${c.n}"><span class="n">${c.n&&c.n<99?c.n:c.n===0?'i':'E'}</span><span><b>${esc(c.title)}</b>${c.n&&c.n<99?`<small>Chapter ${c.n}</small>`:''}</span></a>`).join('')}</div>`;
+  <div class="chlist">${D.chapters.filter(c=>!c.side).map(chLink).join('')}</div>${sideFold(D.chapters.filter(c=>c.side),'idx')}`;
+  wireFold();
 }
+const chLink=c=>`<a href="#ch-${c.n}"><span class="n">${c.n&&c.n<99?c.n:c.n===0?'i':'E'}</span><span><b>${esc(c.title)}</b>${c.n&&c.n<99?`<small>${c.side?'Side story · ':''}Chapter ${c.n}</small>`:''}</span></a>`;
+const foldOpen=new Set();
+function sideFold(cs,key){if(!cs.length)return'';const o=foldOpen.has(key);return`<div class="sidefold"><button class="btn" data-fold="${key}" aria-expanded="${o}">${o?'−':'+'} Side stories (${cs.length})</button>${o?`<div class="chlist">${cs.map(chLink).join('')}</div>`:''}</div>`}
+function wireFold(){$('storyP').querySelectorAll('[data-fold]').forEach(b=>b.onclick=()=>{const k=b.dataset.fold;foldOpen.has(k)?foldOpen.delete(k):foldOpen.add(k);const y=$('storyV').scrollTop;route();$('storyV').scrollTop=y})}
 function chapter(n){
   const i=D.chapters.findIndex(c=>c.n===n);const c=D.chapters[i];if(!c){storyIndex();return}
-  const pv=D.chapters[i-1],nx=D.chapters[i+1];
-  $('storyP').innerHTML=`<a class="back" href="#story">${ic('left')} All chapters</a><article class="story card" style="padding-top:20px">${c.n&&c.n<99?`<div class="kick">Chapter ${c.n}</div>`:''}<h2>${esc(c.title)}</h2>${block(c.md.replace(/^!\[.*$/gm,''))}</article>
+  // the pager follows the main line; side chapters fold in after the chapter they branch from
+  const main=D.chapters.filter(x=>!x.side);let pv,nx,after=[];
+  if(c.side){pv=D.chapters[i-1];nx=D.chapters[i+1]}
+  else{const j=main.indexOf(c);pv=main[j-1];nx=main[j+1];for(let k=i+1;k<D.chapters.length&&D.chapters[k].side;k++)after.push(D.chapters[k])}
+  $('storyP').innerHTML=`<a class="back" href="#story">${ic('left')} All chapters</a><article class="story card" style="padding-top:20px">${c.n&&c.n<99?`<div class="kick ${c.side?'side':''}">${c.side?'Side story · ':''}Chapter ${c.n}</div>`:''}<h2>${esc(c.title)}</h2>${block(c.md.replace(/^!\[.*$/gm,''))}${sideFold(after,'ch'+c.n)}</article>
   <div class="pager">${pv?`<a class="btn" href="#ch-${pv.n}">${ic('left')} Previous</a>`:'<span></span>'}${nx?`<a class="btn p" href="#ch-${nx.n}">Next ${ic('right')}</a>`:''}</div>`;
+  wireFold();
 }
 
 /* ---------- routing ---------- */
@@ -886,10 +920,10 @@ function route(){
   if(h==='story'){show('storyV','story');storyIndex();$('storyV').scrollTop=0;return}
   if((m=h.match(/^ch-(\d+)$/))){show('storyV','story');chapter(+m[1]);$('storyV').scrollTop=0;return}
   show('tree','tree');
-  if(h==='whole'){const root=D.root;focus=root;expanded=allUp(root);downExp=allDown(root);wholeMode=true;layout();fit();setExpandBtn();return}
+  if(h==='whole'){const root=D.root;focus=root;expanded=allUp(root);downExp=new Set([...allDown(root)].filter(isMain));sideOpen.clear();wholeMode=true;layout();fit();setExpandBtn();return}
   m=h.match(/^tree-(\w+)$/);
   const want=m&&P[m[1]]?m[1]:(focus||home());
-  if(focus!==want||prevRoute==='whole'){wholeMode=false;focus=want;defaultExpand(want);layout();fit()}
+  if(focus!==want||prevRoute==='whole'){wholeMode=false;focus=want;sideOpen.clear();defaultExpand(want);layout();fit()}
   else if(!stage.childElementCount){defaultExpand(want);layout();fit()}
   setExpandBtn();
   if(sel&&P[sel])select(sel);
@@ -897,7 +931,7 @@ function route(){
 try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude/.test(location.hostname))navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
 fetch('data.json').then(r=>r.json()).then(async d=>{
   D=d;CAP=d.captions||{};d.people.forEach(p=>P[p.id]=p);d.families.forEach(f=>F[f.id]=f);
-  await loadEdits();
+  await loadEdits();computeMain();
   addEventListener('hashchange',route);route();
   let lw=tree.clientWidth;new ResizeObserver(()=>{if($('tree').classList.contains('on')&&tree.clientWidth!==lw){lw=tree.clientWidth;fit()}}).observe(tree);
 }).catch(()=>{stage.innerHTML='<p style="padding:90px 20px">The family data could not be loaded. Please refresh the page.</p>'});
