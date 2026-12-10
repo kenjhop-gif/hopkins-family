@@ -390,7 +390,7 @@ function md(t){
   let s=esc(t);
   s=s.replace(/\{img:([\w.\-]+)\|([^}]*)\}/g,(m,f,a)=>`<figure><img src="${imgSrc(f)}" alt="${a}" loading="lazy" data-lb="${f}"><figcaption>${esc(CAP[f]?.caption||'')}</figcaption></figure>`);
   s=s.replace(/\{([vslxf])\}/g,(m,k)=>bd(k));
-  s=s.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+|#[\w-]*)\)/g,(m,a,u)=>u==='#'?a:`<a href="${u}" target="_blank" rel="noopener">${a}</a>`);
+  s=s.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+|#[\w-]*)\)/g,(m,a,u)=>u==='#'?a:u[0]==='#'?`<a href="${u}">${a}</a>`:`<a href="${u}" target="_blank" rel="noopener">${a}</a>`);
   s=s.replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/(^|[^*\w])\*([^*\n]+)\*/g,'$1<i>$2</i>');
   return s;
 }
@@ -896,6 +896,14 @@ function storyIndex(){
   <div class="chlist">${D.chapters.filter(c=>!c.side).map(chLink).join('')}</div>${sideFold(D.chapters.filter(c=>c.side),'idx')}`;
   wireFold();
 }
+// People in a chapter, and the chapters about their parents and children
+function related(c){
+  const ppl=D.people.filter(p=>!p.living&&(p.chapters||[]).includes(c.n)).sort((a,b)=>sortYear(a)-sortYear(b));
+  if(!ppl.length)return'';
+  const near=new Set();ppl.forEach(p=>[...parentsOf(p.id),...kidsOf(p.id)].forEach(q=>q&&!q.living&&(q.chapters||[]).forEach(n=>n!==c.n&&near.add(n))));
+  const chs=D.chapters.filter(x=>near.has(x.n));
+  return`<div class="card related"><h3>People in this chapter</h3><ul class="plist">${ppl.map(p=>plink(p,esc(relText(p)))).join('')}</ul>${chs.length?`<h3 style="margin-top:16px">Related chapters</h3><div class="chlist">${chs.map(chLink).join('')}</div>`:''}</div>`;
+}
 const chLink=c=>`<a href="#ch-${c.n}"><span class="n">${c.n&&c.n<99?c.n:c.n===0?'i':'E'}</span><span><b>${esc(c.title)}</b>${c.n&&c.n<99?`<small>${c.side?'Side story · ':''}Chapter ${c.n}</small>`:''}</span></a>`;
 const foldOpen=new Set();
 function sideFold(cs,key){if(!cs.length)return'';const o=foldOpen.has(key);return`<div class="sidefold"><button class="btn" data-fold="${key}" aria-expanded="${o}">${o?'−':'+'} Side stories (${cs.length})</button>${o?`<div class="chlist">${cs.map(chLink).join('')}</div>`:''}</div>`}
@@ -907,6 +915,7 @@ function chapter(n){
   if(c.side){pv=D.chapters[i-1];nx=D.chapters[i+1]}
   else{const j=main.indexOf(c);pv=main[j-1];nx=main[j+1];for(let k=i+1;k<D.chapters.length&&D.chapters[k].side;k++)after.push(D.chapters[k])}
   $('storyP').innerHTML=`<a class="back" href="#story">${ic('left')} All chapters</a><article class="story card" style="padding-top:20px">${c.n&&c.n<99?`<div class="kick ${c.side?'side':''}">${c.side?'Side story · ':''}Chapter ${c.n}</div>`:''}<h2>${esc(c.title)}</h2>${block(c.md.replace(/^!\[.*$/gm,''))}${sideFold(after,'ch'+c.n)}</article>
+  ${related(c)}
   <div class="pager">${pv?`<a class="btn" href="#ch-${pv.n}">${ic('left')} Previous</a>`:'<span></span>'}${nx?`<a class="btn p" href="#ch-${nx.n}">Next ${ic('right')}</a>`:''}</div>`;
   wireFold();
 }
