@@ -15,10 +15,16 @@
   "u-JT-photo-mxhq8vlc.jpg": {
    "alt": "Photo of John Thomas Hopkins",
    "caption": ""
+  },
+  "u-AH-photo-mxhqb02m.jpg": {
+   "alt": "Photo of Albert Henry Hopkins",
+   "caption": ""
   }
  },
  "media": {
-  "AH": [],
+  "AH": [
+   "u-AH-photo-mxhqb02m.jpg"
+  ],
   "JT": [
    "u-JT-photo-mxhq8vlc.jpg"
   ]
@@ -26,6 +32,9 @@
  "story": {
   "JT": [
    "u-JT-photo-mxhq8vlc.jpg"
+  ],
+  "AH": [
+   "u-AH-photo-mxhqb02m.jpg"
   ]
  }
 }
