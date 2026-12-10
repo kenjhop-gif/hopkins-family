@@ -11,12 +11,24 @@
   "u-AH-photo-mxhq7a6h.jpg": {
    "alt": "Photo of Albert Henry Hopkins",
    "caption": ""
+  },
+  "u-JT-photo-mxhq8vlc.jpg": {
+   "alt": "Photo of John Thomas Hopkins",
+   "caption": ""
   }
  },
  "media": {
   "AH": [
    "u-AH-photo-mxhq6s05.jpg",
    "u-AH-photo-mxhq7a6h.jpg"
+  ],
+  "JT": [
+   "u-JT-photo-mxhq8vlc.jpg"
+  ]
+ },
+ "story": {
+  "JT": [
+   "u-JT-photo-mxhq8vlc.jpg"
   ]
  }
 }
