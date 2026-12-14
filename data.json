@@ -1740,7 +1740,8 @@
    ],
    "death": "Died in April 1994 at Green's Harbour {s}. Buried at Faith United Church Cemetery, Green's Harbour. Her headstone reads \"Patrica Jane Hopkins; 1918–1994; Wife of John Hopkins\" {v}; Find a Grave reads the year as 1928. The 1930 census points to 1929 {s}.",
    "story": [
-    "Jane was born **Patricia Hutchinson** on 18 Oct 1929 in upstate New York {s}, the daughter of **Lyle Victor Hutchinson** and **Sylva Annette Cook** {s}. In 1930 the family lived at Irondequoit, outside Rochester, with Lyle's mother Nellie {s}. By 1940 her parents had divorced, and Patricia, 11, was living with her father at New Hyde Park, Long Island {s}. Her mother had married **Herbert Barrett** and was raising a second family near Rochester, including Jane's half-brother Ronald Charles Barrett (1935–1991) {v}. Family memory says Lyle was \"a photographer of some sort\" {f}.",
+    "Jane was born **Patricia Hutchinson** on 18 Oct 1929 in upstate New York {s}, the daughter of **Lyle Victor Hutchinson** and **Sylva Annette Cook** {s}. In 1930 the family rented a house at **1382 Titus Avenue, Irondequoit**, outside Rochester, with Lyle's mother Nellie. Lyle ran a gas station and Sylva inspected cameras in a camera factory {v}{f}. At Christmas 1931 they were at **18 Castleton Road**, in Greece, just outside the city {f}, and in 1934 Jane was enrolled at **School No. 42**, Rochester {f}. By 1940 her parents had divorced, and Patricia, 11, was living with her father at New Hyde Park, Long Island {v}. Her mother had married **Herbert Barrett** and was raising a second family near Rochester. Jane had a half-sister, Martha Jean Barrett, and more than one half-brother, among them Ronald Charles Barrett (1935–1991) {f}{v}. She **kept in touch with her aunt Emma Cook** {f}, probably her mother's sister Emma (1913–1992) {s}. Family memory says Lyle was \"a photographer of some sort\" and also worked at a hospital {f}.",
+    "In 1945 **Jane and Jack lived on adjoining farms** {f}. It was not Lyle's farm {f}; family memory says it may have belonged to the Cook family {f}. Her father died on 24 Sep 1948 at Tompkins, Delaware County, next to Sanford, where she had married {v}. He was buried at Cannonsville, and in 1963 his grave was moved to Pepacton Cemetery to make way for New York City's Cannonsville Reservoir {v}.",
     "Her younger brother **Kenneth Lyle Hutchinson**, about two years younger, spent part of his childhood in an **orphanage** around the time their parents split {f}. The 1940 census finds a Kenneth Hutchinson, 8, at the New York Orphan Asylum, Hastings-on-Hudson, there since at least 1935 {s}. Family memory says he later served in the forces, possibly in Korea {f}, and he did. A Kenneth L. Hutchinson, 19, was a Marine at Camp Lejeune in April 1950 {s}. **Corporal Kenneth L. Hutchinson, US Marine Corps, Korea**, born 8 Jan 1931, died 24 Sep 2020, aged 89, and is buried in the Southern Nevada Veterans Memorial Cemetery, Boulder City {v}. The family knew he lived in Nevada later in life {f}, and he had lived for years in Las Vegas {s}.",
     "She met Jack in New York, where he was a wartime farm worker {f}. They married on **11 Nov 1945 at Sanford, Broome County, New York**, when she was just 16 {v}. In 1946 they came home to Green's Harbour by ferry and train across Newfoundland {f}. Newfoundland was still a separate country, but no record of her entry has been found yet {l}. She made her life in a Newfoundland outport far from home.",
     "She became a leader in her new community. In July 1952, when the Canadian Red Cross set up a centre at Green's Harbour, \"Mrs. John Hopkins\" was elected its **first president** {v}. In 1968 she was corresponding secretary of the **United Church Women** {v}. She and Jack raised seven children."
@@ -1805,6 +1806,31 @@
      "v",
      "United Church Women, Evening Telegram, 20 Dec 1968, p. 33",
      "https://collections.mun.ca/digital/collection/telegram21/id/222147"
+    ],
+    [
+     "v",
+     "Lyle V. Hutchinson death, 24 Sep 1948, Tompkins, N.Y.: NY State Death Index",
+     "https://www.familysearch.org/ark:/61903/1:1:QGK5-8BNS"
+    ],
+    [
+     "v",
+     "Lyle Victor Hutchinson grave: Find a Grave 69498682",
+     "https://www.findagrave.com/memorial/69498682"
+    ],
+    [
+     "v",
+     "Sylva Annette Cook DeWitt grave: Find a Grave 206058239",
+     "https://www.findagrave.com/memorial/206058239"
+    ],
+    [
+     "s",
+     "Aunt Emma Mozele Cook (1913-1992): FamilySearch tree 9QTQ-S8T",
+     "https://www.familysearch.org/tree/person/details/9QTQ-S8T"
+    ],
+    [
+     "v",
+     "Sylva Cook and family, 1920 census, Pike Twp., Pa.",
+     "https://www.familysearch.org/ark:/61903/1:1:MX9X-J4S"
     ]
    ],
    "media": [],
@@ -3595,7 +3621,7 @@
     "FX2"
    ],
    "born": 1891,
-   "died": 1955,
+   "died": 1948,
    "events": {
     "birt": {
      "date": "9 Feb 1891",
@@ -3603,34 +3629,77 @@
      "note": "FamilySearch tree PNTH-YD9",
      "url": "https://www.familysearch.org/tree/person/details/PNTH-YD9",
      "status": "s"
+    },
+    "deat": {
+     "date": "24 Sep 1948",
+     "place": "Tompkins, Delaware County, New York, USA",
+     "note": "New York State Death Index, no. 52677",
+     "url": "https://www.familysearch.org/ark:/61903/1:1:QGK5-8BNS",
+     "status": "v"
+    },
+    "buri": {
+     "date": "1948; moved 1963",
+     "place": "Cannonsville Cemetery; reburied Pepacton Cemetery, Andes, Delaware County, New York, USA",
+     "note": "Find a Grave 69498682",
+     "url": "https://www.findagrave.com/memorial/69498682",
+     "status": "v"
     }
    },
    "summary": "",
-   "known_as": "Jane's father; \"a photographer of some sort\"",
+   "known_as": "Jane's father; \"a photographer of some sort\" who also worked at a hospital",
    "work": [
     "Photographer {f}",
-    "Self-employed, 1942 {s}"
+    "Worked at a hospital {f}",
+    "Proprietor of a gas station, Irondequoit, 1930 {v}",
+    "Postal clerk, U.S. Post Office, 1940 {v}",
+    "Air Corps supply warehouse, Mitchel Field, Long Island, 1942 {v}"
    ],
-   "death": "Died in 1955, according to a FamilySearch tree {l}. Place not found.",
+   "death": "Died 24 Sep 1948 at Tompkins, Delaware County, New York, aged 57 {v}. Cause not yet known. Buried at Cannonsville Cemetery; in 1963 his remains were moved to Pepacton Cemetery, Andes, plot \"Cannonsville 60-2\", when New York City flooded the valley for the Cannonsville Reservoir {v}. His plaque reads \"HUTCHINSON / Lyle Victor / 1891 – 1948 / CANNONSVILLE 60/2\" {v}.",
    "story": [
-    "Born 9 Feb 1891 at Greece, outside Rochester, New York, son of Albert Hutchinson, from England, and Nellie Chittenden {s}. He married three times: Irene Hettinger in 1916, Ruth Alice Burton in 1921, and **Sylva Annette Cook** in 1928 {s}. With Sylva he had Jane (1929) and **Kenneth Lyle** (1931–2020), who served as a Marine corporal in Korea {f}{s}. When the marriage broke up, Jane stayed with Lyle and Kenneth went to an orphanage {f}{s}.",
-    "In 1940 he was divorced and lodging at New Hyde Park, Long Island, with Patricia, 11 {s}. His 1942 draft card gives his employer as himself, which fits family memory that he was a photographer {s}."
+    "Born 9 Feb 1891 at Greece, outside Rochester, New York, son of Albert Hutchinson, from England, and Nellie Chittenden {s}. He married three times: Irene Hettinger in 1916, Ruth Alice Burton in 1921, and **Sylva Annette Cook** in 1928 {s}. With Sylva he had Jane (1929) and **Kenneth Lyle** (1931–2020), who served as a Marine corporal in Korea {f}{v}. When the marriage broke up, Jane stayed with Lyle and Kenneth went to an orphanage {f}{s}. His first cousin **Hilda Hutchinson** married into the Eaton family {f}: Marguerite Hilda Hutchinson of Rochester married Mark Ainsley Eaton in Los Angeles in 1917 {s}.",
+    "In 1930 he rented 1382 Titus Avenue, Irondequoit, and was **proprietor of a gas station** {v}. In 1940 he was divorced, lodging at New Hyde Park, Long Island, with Patricia, 11, and working as a **postal clerk for the U.S. Post Office** {v}. In 1942 he lived at 241-32 86th Road, Bellerose, Queens, and worked at the **Air Corps supply warehouse at Mitchel Field**, the big Army Air Forces base on Long Island {v}. Family memory says he was a photographer and also worked at a hospital {f}; those jobs are not yet found in the records.",
+    "He died on 24 Sep 1948 at Tompkins, in Delaware County, near Deposit {v}, three years after Jane married at Sanford, the next town over. He was buried at Cannonsville. When New York City built the Cannonsville Reservoir, 941 people were moved out and the valley's cemeteries were dug up; in 1963 Lyle was reburied at Pepacton Cemetery {v}."
    ],
    "sources": [
     [
-     "s",
-     "1930 US census, Irondequoit (FamilySearch)",
+     "v",
+     "1930 US census, Irondequoit, sheet 14B, line 93 (FamilySearch)",
      "https://www.familysearch.org/ark:/61903/1:1:X7Z1-GP2"
     ],
     [
-     "s",
-     "1940 US census, New Hyde Park (FamilySearch)",
+     "v",
+     "1940 US census, New Hyde Park, sheet 13B, line 51 (FamilySearch)",
      "https://www.familysearch.org/ark:/61903/1:1:K3YB-G43"
     ],
     [
-     "s",
-     "WWII draft card, 1942 (FamilySearch)",
+     "v",
+     "WWII draft card, Queens, 1942 (FamilySearch)",
      "https://www.familysearch.org/ark:/61903/1:1:F3F1-XPG"
+    ],
+    [
+     "v",
+     "NY State Death Index, 24 Sep 1948, Tompkins, no. 52677",
+     "https://www.familysearch.org/ark:/61903/1:1:QGK5-8BNS"
+    ],
+    [
+     "v",
+     "Find a Grave 69498682, Pepacton Cemetery",
+     "https://www.findagrave.com/memorial/69498682"
+    ],
+    [
+     "v",
+     "Cannonsville Reservoir and its cemeteries (Ghost Lakes)",
+     "https://ghostlakes.blogspot.com/2012/02/cannonsville-reservoir.html"
+    ],
+    [
+     "v",
+     "Pepacton Cemetery (NYC Water)",
+     "https://medium.com/nycwater/pepacton-cemetery-aa2d9cb823a8"
+    ],
+    [
+     "s",
+     "Hilda Hutchinson and Mark Ainsley Eaton, California records (FamilySearch)",
+     "https://www.familysearch.org/ark:/61903/1:1:QGLW-SDVG"
     ],
     [
      "l",
@@ -3642,7 +3711,7 @@
    "chapters": [
     14
    ],
-   "dates": "1891–1955",
+   "dates": "1891–1948",
    "lead": true,
    "line": false
   },
@@ -3659,19 +3728,46 @@
     "FX2"
    ],
    "born": 1906,
-   "died": null,
-   "events": {},
+   "died": 1975,
+   "events": {
+    "birt": {
+     "date": "12 Sep 1906",
+     "place": "Warren Township, Bradford County, Pennsylvania, USA",
+     "note": "FamilySearch tree LVTK-FL1",
+     "url": "https://www.familysearch.org/tree/person/details/LVTK-FL1",
+     "status": "s"
+    },
+    "deat": {
+     "date": "Feb 1975",
+     "place": "Rochester, Monroe County, New York, USA",
+     "note": "Find a Grave 206058239",
+     "url": "https://www.findagrave.com/memorial/206058239",
+     "status": "v"
+    },
+    "buri": {
+     "date": "1975",
+     "place": "Riverside Cemetery, Rochester, New York, USA",
+     "note": "Find a Grave 206058239",
+     "url": "https://www.findagrave.com/memorial/206058239",
+     "status": "v"
+    }
+   },
    "summary": "",
-   "known_as": "",
-   "work": [],
-   "death": "",
+   "known_as": "Jane's mother",
+   "work": [
+    "Student, Cook Academy, Montour Falls, N.Y., 1926 {f}",
+    "Inspector, camera manufacturing, Rochester, 1930 {v}"
+   ],
+   "death": "Died February 1975 at Rochester, New York, aged 68, as Sylva Annette Cook DeWitt {v}. Buried in Riverside Cemetery, Rochester {v}. Obituary not yet found.",
    "story": [
-    "Born about 1906 in Pennsylvania {s}. She married Lyle Hutchinson on 17 Jul 1928 in Livingston County, New York, and was Jane's mother {s}. They had divorced by 1940. By then she was **Mrs. Herbert Barrett** of Greece, near Rochester, with three young children, among them Ronald Charles Barrett (1935–1991), Jane's half-brother {v}. A FamilySearch tree gives her death as 1975 or 1989 {l}."
+    "Born 12 Sep 1906 in Bradford County, Pennsylvania {s}, eldest of the ten children of **Samuel Garfield Cook** (1881–1955) and **Mina Estella \"Minnie\" Foster** (1887–1929) {s}. She grew up on the family farm in Pike Township, Bradford County {v}. In 1926 she was enrolled at **Cook Academy**, a Baptist-run school at Montour Falls, New York {f}.",
+    "She married Lyle Hutchinson on 17 Jul 1928 at Livonia, Livingston County, New York {v}. Her mother died the next spring, five months before Jane was born {s}. In 1930 Sylva, 23, worked as an **inspector in a camera factory** {v}, very likely Kodak in Rochester {l}.",
+    "They had divorced by 1940. By then she was **Mrs. Herbert Barrett** of Greece, near Rochester, with three young children, among them Ronald Charles Barrett (1935–1991) {v}. She later married **Raymond DeWitt** {f}{v}. Her sister Emma, with whom Jane kept in touch {f}, lived at Waverly, New York."
    ],
    "sources": [
     [
-     "s",
-     "1930 US census, Irondequoit (FamilySearch)",
+     "v",
+     "1930 US census, Irondequoit, sheet 14B, line 94 (FamilySearch)",
      "https://www.familysearch.org/ark:/61903/1:1:X7Z1-GP2"
     ],
     [
@@ -3680,16 +3776,66 @@
      "https://www.familysearch.org/ark:/61903/1:1:KQTR-WKM"
     ],
     [
-     "l",
-     "FamilySearch tree PNTC-9QG",
-     "https://www.familysearch.org/tree/person/details/PNTC-9QG"
+     "v",
+     "1920 US census, Pike Twp., Bradford Co., Pa. (FamilySearch)",
+     "https://www.familysearch.org/ark:/61903/1:1:MX9X-J4S"
+    ],
+    [
+     "v",
+     "1910 US census, Pike, Bradford Co., Pa. (FamilySearch)",
+     "https://www.familysearch.org/ark:/61903/1:1:MG49-2QP"
+    ],
+    [
+     "v",
+     "Marriage licence, Livingston Co., N.Y., 17 Jul 1928 (FamilySearch)",
+     "https://www.familysearch.org/ark:/61903/1:1:V6HZ-PW5"
+    ],
+    [
+     "v",
+     "Find a Grave 206058239, Riverside Cemetery",
+     "https://www.findagrave.com/memorial/206058239"
+    ],
+    [
+     "v",
+     "Social Security Death Index (FamilySearch)",
+     "https://www.familysearch.org/ark:/61903/1:1:JR9B-N3F"
+    ],
+    [
+     "s",
+     "FamilySearch tree LVTK-FL1",
+     "https://www.familysearch.org/tree/person/details/LVTK-FL1"
+    ],
+    [
+     "s",
+     "Father Samuel Garfield Cook: FamilySearch tree K645-4FW",
+     "https://www.familysearch.org/tree/person/details/K645-4FW"
+    ],
+    [
+     "v",
+     "Samuel Cook, Tioga, N.Y., 1940 census",
+     "https://www.familysearch.org/ark:/61903/1:1:K7S9-ZWF"
+    ],
+    [
+     "s",
+     "Mother Mina Estella Foster: FamilySearch tree K6H3-BQZ",
+     "https://www.familysearch.org/tree/person/details/K6H3-BQZ"
+    ],
+    [
+     "s",
+     "Sister Emma Mozele Cook: FamilySearch tree 9QTQ-S8T",
+     "https://www.familysearch.org/tree/person/details/9QTQ-S8T"
+    ],
+    [
+     "v",
+     "Cook Academy, Montour Falls (Schuyler County history)",
+     "https://ldsgenealogy.com/NY/Schuyler-County-NY-the-first-hundred-years-1854-1954.htm"
     ]
    ],
    "media": [],
    "chapters": [
     14
    ],
-   "dates": "about 1906–?",
+   "dates": "1906–1975",
    "lead": true,
    "line": false
   },
