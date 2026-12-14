@@ -127,6 +127,7 @@ main{flex:1;position:relative;overflow:hidden}
 .mord{position:absolute;top:6px;right:6px;font-size:10px;font-weight:800;background:var(--accbg);color:var(--acc);padding:0 6px;border-radius:99px;line-height:1.6;white-space:nowrap}
 .half .tag~.mord{top:24px}
 .mord.more{cursor:pointer;background:var(--card);box-shadow:inset 0 0 0 1.5px var(--acc)}
+.fb{position:absolute;top:-13px;left:50%;transform:translateX(-50%);font-size:11px;font-weight:800;background:var(--bg);color:var(--acc);border:1.5px dashed var(--acc);padding:0 8px;border-radius:99px;line-height:20px;white-space:nowrap;z-index:2}.hz .fb{top:50%;left:auto;right:-10px;transform:translateY(-50%)}
 .mord.more:hover{background:var(--acc);color:var(--accink)}
 .hz .mord{top:4px;right:6px}.hz .tag~.mord{top:22px}
 .compact .mord{font-size:8px;padding:0 4px;top:3px;right:3px}.compact .mord.more{display:none}
@@ -145,6 +146,7 @@ main{flex:1;position:relative;overflow:hidden}
 .compact.hz .crest{left:calc(6px + var(--pw) - 9px);bottom:3px}
 .side{position:absolute;height:26px;min-width:30px;padding:0 9px;border-radius:99px;border:1px dashed var(--acc);background:var(--bg);color:var(--acc);font:800 12px/24px 'Plus Jakarta Sans',sans-serif;white-space:nowrap;z-index:2}.side.open{border-style:solid}
 .compact .side{transform:scale(.7)}
+.fam{position:absolute;height:30px;padding:0 12px;border-radius:99px;border:1.5px dashed var(--acc);background:var(--bg);color:var(--acc);font:800 12.5px/27px 'Plus Jakarta Sans',sans-serif;white-space:nowrap;z-index:2;text-align:center}.fam.open{border-style:solid}.compact .fam{transform:scale(.7)}
 .sidefold{margin:18px 0 0}.sidefold .chlist{margin-top:10px}.kick.side{color:var(--mute)}
 .glabel{position:absolute;font-size:12px;font-weight:700;color:var(--mute);white-space:nowrap}
 .tools{position:absolute;right:14px;top:14px;display:flex;flex-direction:column;gap:2px;z-index:3;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:4px;box-shadow:var(--shadow)}
@@ -469,7 +471,8 @@ const XY=(b,d)=>orient==='v'?[b,-d]:[d,b];
 const BOX=(b,d,wb,wd)=>orient==='v'?{l:b,t:-(d+wd)}:{l:d,t:b};
 function defaultExpand(id){
   expanded=new Set();downExp=new Set();
-  const walk=(pid,dd)=>{if(dd>=3||!pid)return;expanded.add(pid);parentsOf(pid).forEach(q=>q&&walk(q.id,dd+1))};
+  // married-in families (anyone not on the Hopkins line) stay folded behind their own + button until tapped
+  const walk=(pid,dd)=>{if(dd>=3||!pid||(dd&&!P[pid].line))return;expanded.add(pid);parentsOf(pid).forEach(q=>q&&walk(q.id,dd+1))};
   walk(id,0);
 }
 // The parents' card row: father first, then all his wives in marriage order (like William's row), so the
@@ -494,9 +497,11 @@ const marrWord=p=>{const sps=famsOf(p.id).map(f=>spouseIn(f,p.id)).filter(Boolea
 function halfHTML(p,note){
   const mw=note?'':(showAll.has(p.id)?'':marrWord(p));
   const ns=showSibs&&p.id!==focus&&!inSibRow.has(p.id)?sibsOf(p.id).length:0;
-  return `<button class="half ${p.sex} ${p.line?'line':''} ${p.id===sel?'sel':''}" data-id="${esc(p.id)}">${p.line?'<span class="crest" title="Hopkins line">H</span>':''}${p.lead?'<span class="tag">Lead</span>':''}${note?`<span class="mord" title="${esc(note.t)}">${esc(note.s)}</span>`:''}${mw?`<span class="mord more" data-sib="${esc(p.id)}" title="Married more than once. Tap to see all ${esc(mw)} and their children">${esc(mw)}</span>`:''}${ns?`<span class="sib" data-sib="${esc(p.id)}" title="Show ${esc(p.name)}'s brothers and sisters">+${ns}</span>`:''}${ph(p)}<span class="t"><b>${esc(p.name)}</b><small>${esc(cardYrs(p))}</small></span></button>`;
+  return `<button class="half ${p.sex} ${p.line?'line':''} ${p.id===sel?'sel':''}" data-id="${esc(p.id)}">${p.line?'<span class="crest" title="Hopkins line">H</span>':''}${p.lead?'<span class="tag">Lead</span>':''}${note?`<span class="mord" title="${esc(note.t)}">${esc(note.s)}</span>`:''}${mw?`<span class="mord more" data-sib="${esc(p.id)}" title="Married more than once. Tap to see all ${esc(mw)} and their children">${esc(mw)}</span>`:''}${ns?`<span class="sib" data-sib="${esc(p.id)}" title="Show ${esc(p.name)}'s brothers and sisters">+${ns}</span>`:''}${fb(p)}${ph(p)}<span class="t"><b>${esc(p.name)}</b><small>${esc(cardYrs(p))}</small></span></button>`;
 }
-let html,paths,inSibRow=new Set(),showAll=new Set();
+let html,paths,inSibRow=new Set(),showAll=new Set(),upIds=new Set(),kidIds=new Set();
+// someone married in whose own parents are recorded but not drawn here: + opens their family (centres the tree on them)
+const fb=p=>isBranch(p.id)&&!upIds.has(p.id)&&!kidIds.has(p.id)&&hasParents(p.id)&&!parentsOf(p.id).some(q=>q?.line)&&!(famcOf(p.id)&&famcOf(p.id)===famcOf(focus))?`<span class="fb" data-sib="${esc(p.id)}" title="Show ${esc(p.name)}'s family">+ ${esc(famName(p.id))}</span>`:'';
 function unitAt(people,b,d,big,notes){
   const n=people.length,wb=big?S.bb:n*S.hb,wd=big?S.bd:S.hd,o=BOX(b,d,wb,wd);
   html+=`<div class="unit ${big?'big focus':''} ${people.some(p=>p.lead)?'lead':''}" style="left:${o.l}px;top:${o.t}px">${people.map((q,i)=>halfHTML(q,notes?.[i])).join('')}</div>`;
@@ -504,10 +509,15 @@ function unitAt(people,b,d,big,notes){
 const DIR={up:{v:'up',h:'right'},down:{v:'down',h:'left'}};
 function chev(b,d,id,dir,label,attr='data-tog'){const[x,y]=XY(b,d);html+=`<button class="chev" style="left:${x-15}px;top:${y-15}px" ${attr}="${esc(id)}" aria-label="${esc(label)}"><svg class="i"><use href="#i-${DIR[dir][orient]}"/></svg></button>`}
 function wire(pts,lead,line){paths+=`<path class="${lead?'lead':''} ${line?'line':''}" d="M${pts.map(([b,d])=>XY(b,d).join(' ')).join('L')}"/>`}
+// + / − family button for anyone not on the Hopkins line, named after their own birth family
+const famName=id=>{const[fa,mo]=parentsOf(id),q=fa||mo;const sn=q?.surname||(q?.name||'').split(' ').slice(-1)[0];return sn&&sn!==q?.name?sn+' family':'family'};
+const isBranch=id=>!P[id].line;
+function famChip(b,d,id,open,attr='data-tog'){const[x,y]=XY(b,d);const lbl=(open?'− ':'+ ')+famName(id),w=Math.round(lbl.length*7.3+28);
+  html+=`<button class="fam ${open?'open':''}" style="left:${x-w/2}px;top:${y-15}px;width:${w}px" ${attr}="${esc(id)}" aria-label="${esc((open?'Hide ':'Show ')+P[id].name+"'s family")}" title="${esc((open?'Hide ':'Show ')+P[id].name+"'s family")}">${esc(lbl)}</button>`}
 // parents of `id`; the child's half is centred at breadth cb, its ancestor-facing edge at depth cd; region starts at `left`
 function placeParents(id,cb,cd,left){
   const ps=visParents(id);
-  if(!ps.length){if(hasParents(id))chev(cb,cd+18,id,'up',`Show ${P[id].name}'s parents`);return}
+  if(!ps.length){if(hasParents(id))isBranch(id)?famChip(cb,cd+20,id,false):chev(cb,cd+18,id,'up',`Show ${P[id].name}'s parents`);return}
   const total=span(id),ws=ps.map(q=>span(q.id));
   const above=ws.reduce((a,b)=>a+b,0)+S.gap*(ws.length-1);
   const pu=parentUnit(id),k=pu.u.length-ps.length,r0=left+Math.max(0,(total-above-k*S.hb)/2);
@@ -518,7 +528,7 @@ function placeParents(id,cb,cd,left){
   unitAt(pu.u,ub,ud,false,pu.notes);
   const ucb=ps.length<2?ub+ps.length*S.hb/2:ub+pu.m*S.hb,mid=cd+S.vg/2;
   wire([[ucb,ud],[ucb,mid],[cb,mid],[cb,cd]],linkStat(id)==='l',P[id].line&&ps.some(q=>q.line));
-  chev(ucb,mid,id,'down',`Hide ${P[id].name}'s parents`);
+  isBranch(id)?famChip(ucb,mid,id,true):chev(ucb,mid,id,'down',`Hide ${P[id].name}'s parents`);
   rl=r0;
   ps.forEach((q,i)=>{const at=pu.u.indexOf(q);placeParents(q.id,ub+at*S.hb+S.hb/2,ud+S.hd,rl);rl+=ws[i]+S.gap});
 }
@@ -581,7 +591,7 @@ function drawSub(t,cb,topD,pid){
 function drawKids(pk,pid,pb,pEdge,cd=pEdge-S.vg){
   const bus=(pEdge+cd)/2,cs=[];
   pk.subs.forEach((t,i)=>{
-    const cb=pb+pk.pos[i];cs.push(cb);
+    const cb=pb+pk.pos[i];cs.push(cb);kidIds.add(t.k.id);
     wire([[cb,bus],[cb,cd]],linkStat(t.k.id)==='l');
     if(P[pid].line&&t.k.line)wire([[pb,pEdge],[pb,bus],[cb,bus],[cb,cd]],linkStat(t.k.id)==='l',true);
     drawSub(t,cb,cd,pid);
@@ -602,6 +612,7 @@ function drawFams(fk,pid,pb,pEdge,spEdge){
 function placeKids(pid,pb,pEdge,anchors,spEdge){const fk=packFams(pid,anchors);if(fk)drawFams(fk,pid,pb,pEdge,spEdge)}
 function layout(){
   setSizes();memo.clear();html='';paths='';showAll=new Set([focus]);
+  upIds=new Set();kidIds=new Set();(function up(id){upIds.add(id);visParents(id).forEach(q=>up(q.id))})(focus);
   const sibKey='s:'+focus,sibFold=isMain(focus)&&!sideOpen.has(sibKey),sibAll=showSibs&&visParents(focus).length?sibsOf(focus):[];
   inSibRow=new Set([...(sibFold?[]:sibAll.map(x=>x.id)),...famsOf(focus).flatMap(fm=>fm.chil)]);
   const f=P[focus];
@@ -629,7 +640,7 @@ function layout(){
   placeKids(focus,top/2,0,famsOf(focus).map(fm=>{const sp=spouseIn(fm,focus);return sp?spAt.get(sp.id):0}),a=>a===0?0:spD);
   {const sk=sideKids(focus);if(sk.length){const shown=famsOf(focus).some(f=>shownKids(focus,f).length);sideChip(top/2+(shown?40:0),shown?-S.vg/2:-18,focus,sk.length,`${sk.length} more children`)}}
   stage.innerHTML=html+`<svg id="wires" width="1" height="1"></svg>`;
-  const els=[...stage.querySelectorAll('.unit,.chev,.glabel,.side')];
+  const els=[...stage.querySelectorAll('.unit,.chev,.glabel,.side,.fam')];
   let minX=Infinity,minY=Infinity,maxX=-Infinity,maxY=-Infinity;
   els.forEach(e=>{const x=parseFloat(e.style.left),y=parseFloat(e.style.top),w=e.offsetWidth,h=e.offsetHeight;minX=Math.min(minX,x);minY=Math.min(minY,y);maxX=Math.max(maxX,x+w);maxY=Math.max(maxY,y+h)});
   const pad=30,dx=pad-minX,dy=pad-minY;
