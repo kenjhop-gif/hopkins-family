@@ -3712,7 +3712,7 @@
     14
    ],
    "dates": "1891–1948",
-   "lead": true,
+   "lead": false,
    "line": false
   },
   {
@@ -3836,7 +3836,7 @@
     14
    ],
    "dates": "1906–1975",
-   "lead": true,
+   "lead": false,
    "line": false
   },
   {
@@ -4292,7 +4292,7 @@
     "PJ"
    ],
    "cs": {
-    "PJ": "l"
+    "PJ": "v"
    },
    "marr": {
     "date": "17 Jul 1928",
