@@ -217,6 +217,18 @@ button.x{position:absolute;right:14px;top:14px;width:38px;height:38px;border-rad
 .lb img{display:block;max-width:none;width:min(1400px,100%);margin:60px auto 30px}
 .lb button.x{position:fixed;background:#fff;color:#111;border:0;z-index:2;top:max(14px,env(safe-area-inset-top))}
 .lb p{color:#d5dbe3;max-width:800px;margin:0 auto 40px;padding:0 16px;font-size:14px}
+/* saved copies of source documents */
+.svtag{display:inline-block;margin-left:6px;padding:0 6px;border-radius:6px;background:var(--acc);color:var(--accink);font-size:11px;font-weight:700;line-height:17px;vertical-align:1px;white-space:nowrap;text-decoration:none}
+.sv{position:fixed;inset:0;z-index:60;background:var(--bg);display:none;flex-direction:column}
+.sv.on{display:flex}
+.svbar{display:flex;align-items:center;gap:10px;padding:10px 12px;padding-top:max(10px,env(safe-area-inset-top));border-bottom:1px solid var(--line);background:var(--card,var(--bg))}
+.svbar b{flex:1;font-size:14.5px;line-height:1.3;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.svbar .btn{min-height:38px;padding:0 12px;font-size:13.5px;flex:none}
+#svb{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y pinch-zoom}
+#svb iframe{display:block;width:100%;height:100%;border:0;background:#fff}
+#svb figure{margin:0 auto 24px;max-width:1400px}
+#svb img{display:block;width:100%;height:auto;background:#fff}
+#svb figcaption,#svb .svnote{font-size:13.5px;color:var(--mute);padding:8px 14px}
 
 /* ---------- pages ---------- */
 .hero{background:var(--bg);border-bottom:1px solid var(--line)}
@@ -334,6 +346,7 @@ figcaption{font-size:13.5px;color:var(--mute);margin-top:8px;font-family:'Plus J
 <div class="ov" id="ovSearch" role="dialog" aria-label="Search"><div class="dlg"><h2>Find a person</h2><input class="search" id="sq" type="search" placeholder="Name, place or year" autocomplete="off"><ul class="plist" id="sres" style="margin-top:8px"></ul></div></div>
 <div class="ov" id="ovSet" role="dialog" aria-label="Settings"><div class="dlg" id="setBody"></div></div>
 <div class="ov" id="ovEd" role="dialog" aria-label="Add a picture"><div class="dlg" id="edBody"></div></div>
+<div class="sv" id="sv" role="dialog" aria-label="Saved copy of a source"><div class="svbar"><button class="btn" id="svx" aria-label="Close">×</button><b id="svt"></b><a class="btn" id="svo" target="_blank" rel="noopener">Original website ↗</a></div><div id="svb"></div></div>
 <div class="lb" id="lb"><button class="x" id="lbx" aria-label="Close">×</button><img id="lbimg" alt=""><p id="lbcap"></p></div>
 <script>
 {
@@ -384,7 +397,7 @@ function openSettings(){
 }
 $('b-set').onclick=openSettings;
 document.querySelectorAll('.ov').forEach(o=>o.addEventListener('click',e=>{if(e.target===o)o.classList.remove('on')}));
-addEventListener('keydown',e=>{if(e.key==='Escape'){document.querySelectorAll('.ov.on,.lb.on').forEach(o=>o.classList.remove('on'));closePanel()}});
+addEventListener('keydown',e=>{if(e.key==='Escape'){document.querySelectorAll('.ov.on,.lb.on,.sv.on').forEach(o=>o.classList.remove('on'));closePanel()}});
 const home=()=>homeId&&P[homeId]?homeId:D.ken;
 
 /* ---------- helpers ---------- */
@@ -392,7 +405,7 @@ function md(t){
   let s=esc(t);
   s=s.replace(/\{img:([\w.\-]+)\|([^}]*)\}/g,(m,f,a)=>`<figure><img src="${imgSrc(f)}" alt="${a}" loading="lazy" data-lb="${f}"><figcaption>${esc(CAP[f]?.caption||'')}</figcaption></figure>`);
   s=s.replace(/\{([vslxf])\}/g,(m,k)=>bd(k));
-  s=s.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+|#[\w-]*)\)/g,(m,a,u)=>u==='#'?a:u[0]==='#'?`<a href="${u}">${a}</a>`:`<a href="${u}" target="_blank" rel="noopener">${a}</a>`);
+  s=s.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+|#[\w-]*)\)/g,(m,a,u)=>u==='#'?a:u[0]==='#'?`<a href="${u}">${a}</a>`:xlink(u,a));
   s=s.replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/(^|[^*\w])\*([^*\n]+)\*/g,'$1<i>$2</i>');
   return s;
 }
@@ -753,6 +766,19 @@ function openPanel(id){
 }
 function closePanel(){panel.classList.remove('open');sel=null;stage.querySelectorAll('.half.sel').forEach(c=>c.classList.remove('sel'))}
 
+/* ---------- saved copies of source documents ----------
+   sources.json maps a source's web address to copies saved in sources/, so a source opens even if the website changes or goes away. */
+let SRC={};const srcP=fetch('sources.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
+const unesc=u=>u.replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>');
+function xlink(u,label){const k=unesc(u);return SRC[k]?`<a href="${u}" target="_blank" rel="noopener" data-src="${u}">${label}</a><a class="svtag" href="${u}" data-src="${u}" title="Open the saved copy">saved copy</a>`:`<a href="${u}" target="_blank" rel="noopener">${label}</a>`}
+function openSrc(u){const r=SRC[u];if(!r)return false;$('svt').textContent=r.title||'Saved copy';$('svo').href=u;
+  const b=$('svb');b.scrollTop=0;
+  if(r.kind==='image')b.innerHTML=r.files.map((f,i)=>`<figure><img src="sources/${encodeURI(f)}" alt="${esc((r.captions||[])[i]||r.title||'')}"><figcaption>${esc((r.captions||[])[i]||'')}</figcaption></figure>`).join('')+`<p class="svnote">Saved from ${esc(r.site||'the archive')} on ${esc(r.saved||'')}. Pinch or zoom to read the small print.</p>`;
+  else b.innerHTML=`<iframe src="sources/${encodeURI(r.files[0])}" title="${esc(r.title||'Saved copy')}"></iframe>`;
+  $('sv').classList.add('on');return true}
+document.addEventListener('click',e=>{const a=e.target.closest('[data-src]');if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;if(openSrc(unesc(a.dataset.src)))e.preventDefault()});
+$('svx').onclick=()=>{$('sv').classList.remove('on');$('svb').innerHTML=''};
+
 /* ---------- lightbox ---------- */
 document.addEventListener('click',e=>{const im=e.target.closest('[data-lb]');if(!im)return;const f=im.dataset.lb;$('lbimg').src=imgSrc(f);$('lbimg').alt=CAP[f]?.alt||'';$('lbcap').textContent=CAP[f]?.caption||'';$('lb').classList.add('on');$('lb').scrollTop=0});
 $('lbx').onclick=()=>$('lb').classList.remove('on');
@@ -887,7 +913,7 @@ function personPage(id){
   }else if(ptab==='sources'){
     const ev=Object.entries(p.events).filter(([k,e])=>e.note||e.url).map(([k,e])=>[e.status||'l',`${{birt:'Birth',deat:'Death',buri:'Burial'}[k]}: ${e.note||'record'}`,e.url]);
     const all=[...p.sources,...ev];
-    h+=`<div class="card">`+(all.length?`<ul class="src">${all.map(([s,t,u])=>`<li>${bd(s)}<span>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t)}</span></li>`).join('')}</ul>`:`<p class="empty" style="margin-top:14px">No sources listed yet.</p>`);
+    h+=`<div class="card">`+(all.length?`<ul class="src">${all.map(([s,t,u])=>`<li>${bd(s)}<span>${u?xlink(esc(u),esc(t)):esc(t)}</span></li>`).join('')}</ul>`:`<p class="empty" style="margin-top:14px">No sources listed yet.</p>`);
     h+=`<p class="key">${bd('v')} a record says it directly. ${bd('s')} several records point to it. ${bd('l')} a single clue or family tradition.</p></div>`;
   }else{
     const mine=EDITS.media?.[id]||[];
@@ -965,7 +991,7 @@ function route(){
 try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude/.test(location.hostname))navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
 fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(async d=>{
   D=d;CAP=d.captions||{};d.people.forEach(p=>P[p.id]=p);d.families.forEach(f=>F[f.id]=f);
-  await loadEdits();computeMain();
+  SRC=await srcP;await loadEdits();computeMain();
   addEventListener('hashchange',route);route();
   let lw=tree.clientWidth;new ResizeObserver(()=>{if($('tree').classList.contains('on')&&tree.clientWidth!==lw){lw=tree.clientWidth;fit()}}).observe(tree);
 }).catch(()=>{stage.innerHTML='<p style="padding:90px 20px">The family data could not be loaded. Please refresh the page.</p>'});
