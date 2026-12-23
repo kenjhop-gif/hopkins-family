@@ -263,7 +263,7 @@ button.x{position:absolute;right:14px;top:14px;width:38px;height:38px;border-rad
 .src li+li{border-top:1px solid var(--line)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin-top:16px}
 .grid button{border:1px solid var(--line);border-radius:12px;padding:0;background:var(--soft);overflow:hidden;text-align:left}
-.grid>div>button[data-srcimg]{width:100%;flex:1}.grid .srclink{display:block;padding:6px 2px 0;font-size:13px;font-weight:600}
+.grid>div>button[data-srcimg]{width:100%;flex:1;border:1px solid var(--line);border-radius:12px;padding:0;background:var(--soft);overflow:hidden;text-align:left}.grid .srclink{display:block;padding:6px 2px 0;font-size:13px;font-weight:600}
 .grid img{width:100%;height:150px;object-fit:cover;object-position:top;display:block}
 .grid span{display:block;padding:8px 10px;font-size:12.5px;color:var(--mute);line-height:1.35}
 figure{margin:16px 0}
@@ -780,9 +780,9 @@ function openSrc(u,only){const r=SRC[u];if(!r)return false;$('svt').textContent=
   $('sv').classList.add('on');return true}
 document.addEventListener('click',e=>{const a=e.target.closest('[data-src]');if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;if(openSrc(unesc(a.dataset.src),a.dataset.i))e.preventDefault()});
 /* source images that belong to a person: any saved page image behind a link in their record or story */
-function srcImgs(p){const seen=new Set(),out=[];const txt=JSON.stringify({s:p.sources,e:p.events,st:p.story,d:p.death,w:p.work,su:p.summary});
+function srcImgs(p){const seen=new Set(),out=[],hid=EDITS.hideSrc?.[p.id]||[];const txt=JSON.stringify({s:p.sources,e:p.events,st:p.story,d:p.death,w:p.work,su:p.summary});
   for(const m of txt.matchAll(/https?:\/\/[^\s"\\)\]]+/g)){const u=m[0].replace(/[.,;]+$/,'');const r=SRC[u];const im=r&&(r.kind==='image'?r.files:r.images);if(!im||!im.length||seen.has(u))continue;seen.add(u);
-    im.forEach((f,i)=>out.push({u,f,i,cap:(r.captions||[])[i]||'',title:r.title||''}))}
+    im.forEach((f,i)=>{if(!hid.includes(f))out.push({u,f,i,cap:(r.captions||[])[i]||'',title:r.title||''})})}
   return out}
 $('svx').onclick=()=>{$('sv').classList.remove('on');$('svb').innerHTML=''};
 
@@ -878,6 +878,13 @@ function editDialog(id,kind,inStory){
       done()}catch(e){$('esv').disabled=false;say(e.message,1)}};
   const rm=$('erm');if(rm)rm.onclick=async()=>{rm.disabled=true;say('Saving...');try{await saveEdits(e=>{(e.photo??={})[id]=null},`Remove profile picture for ${p.name}`);done()}catch(e){rm.disabled=false;say(e.message,1)}};
 }
+async function hideSrc(id,f){
+  if(!confirm('Remove this record picture from '+P[id].name+"'s Photos? The source link stays, and you can bring it back."))return;
+  try{await saveEdits(e=>{e.hideSrc=e.hideSrc||{};const l=e.hideSrc[id]=e.hideSrc[id]||[];if(!l.includes(f))l.push(f)},`Hide record picture for ${P[id].name}`);personPage(id)}catch(e){alert(e.message)}
+}
+async function unhideSrc(id){
+  try{await saveEdits(e=>{if(e.hideSrc)delete e.hideSrc[id]},`Bring back record pictures for ${P[id].name}`);personPage(id)}catch(e){alert(e.message)}
+}
 async function removePhoto(id,f){
   if(!confirm('Remove this photo from '+P[id].name+"'s profile?"))return;
   try{await saveEdits(e=>{for(const k of['media','story'])if(e[k]?.[id])e[k][id]=e[k][id].filter(x=>x!==f)},`Remove photo from ${P[id].name}`);personPage(id)}catch(e){alert(e.message)}
@@ -926,12 +933,14 @@ function personPage(id){
   }else{
     const mine=EDITS.media?.[id]||[],si=srcImgs(p);
     if(p.media.length||!si.length||ghTok)h+=`<div class="card">`+(ghTok?`<div class="edbar" style="margin:0 0 12px"><button class="btn" data-ed="photo">${ic('plus')} Add a photo</button></div>`:'')+(p.media.length?`<div class="grid">${p.media.map(m=>`<div><button data-lb="${esc(m)}"><img src="${esc(imgSrc(m))}" alt="${esc(CAP[m]?.alt||'')}" loading="lazy"><span>${esc(CAP[m]?.alt||'')}</span></button>${ghTok&&mine.includes(m)?`<button class="rm" data-rm="${esc(m)}">Remove</button>`:''}</div>`).join('')}</div>`:si.length?'':`<p class="empty" style="margin-top:14px">No photos or documents yet.</p>`)+`</div>`;
-    if(si.length)h+=`<div class="card"><h3>From the records</h3><p class="key" style="margin:0 0 10px">Original pages and photos behind ${p.sex==='F'?'her':p.sex==='M'?'his':'their'} sources. Tap one to see it full size.</p><div class="grid">${si.map(x=>`<div><button data-srcimg="${esc(x.f)}" data-cap="${esc(x.cap||x.title)}"><img src="sources/${encodeURI(x.f)}" alt="${esc(x.cap||x.title)}" loading="lazy"><span>${esc(x.title)}</span></button><a class="srclink" href="${esc(x.u)}" target="_blank" rel="noopener">Original site ↗</a></div>`).join('')}</div></div>`;
+    if(si.length)h+=`<div class="card"><h3>From the records</h3><p class="key" style="margin:0 0 10px">Original pages and photos behind ${p.sex==='F'?'her':p.sex==='M'?'his':'their'} sources. Tap one to see it full size.</p><div class="grid">${si.map(x=>`<div><button data-srcimg="${esc(x.f)}" data-cap="${esc(x.cap||x.title)}"><img src="sources/${encodeURI(x.f)}" alt="${esc(x.cap||x.title)}" loading="lazy"><span>${esc(x.title)}</span></button><a class="srclink" href="${esc(x.u)}" target="_blank" rel="noopener">Original site ↗</a>${ghTok?`<button class="rm" data-rmsrc="${esc(x.f)}">Remove</button>`:''}</div>`).join('')}</div>${ghTok&&(EDITS.hideSrc?.[id]||[]).length?`<p style="margin:12px 0 0"><button class="btn" data-unhide="1">Bring back ${(EDITS.hideSrc[id]).length} removed</button></p>`:''}</div>`;
   }
   $('personV').innerHTML=h+'</div>';
   $('personV').querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{ptab=b.dataset.tab;personPage(id)});
   $('personV').querySelectorAll('[data-ed]').forEach(b=>b.onclick=()=>editDialog(id,b.dataset.ed==='pp'?'pp':'photo',b.dataset.ed==='story'));
   $('personV').querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>removePhoto(id,b.dataset.rm));
+  $('personV').querySelectorAll('[data-rmsrc]').forEach(b=>b.onclick=()=>hideSrc(id,b.dataset.rmsrc));
+  $('personV').querySelectorAll('[data-unhide]').forEach(b=>b.onclick=()=>unhideSrc(id));
 }
 
 /* ---------- people ---------- */
