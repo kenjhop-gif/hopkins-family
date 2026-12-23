@@ -3618,6 +3618,8 @@
    "relation": "great-grandfather",
    "famc": [],
    "fams": [
+    "FX6",
+    "FX7",
     "FX2"
    ],
    "born": 1891,
@@ -3660,9 +3662,9 @@
    ],
    "death": "Died 24 Sep 1948 at Tompkins, Delaware County, New York, aged 57 {v}. Cause not yet known. Buried at Cannonsville Cemetery; in 1963 his remains were moved to Pepacton Cemetery, Andes, plot \"Cannonsville 60-2\", when New York City flooded the valley for the Cannonsville Reservoir {v}. His plaque reads \"HUTCHINSON / Lyle Victor / 1891 – 1948 / CANNONSVILLE 60/2\" {v}.",
    "story": [
-    "Born 9 Feb 1891 at Greece, outside Rochester, New York, son of Albert Hutchinson, from England, and Nellie Chittenden {s}. He married three times: Irene Hettinger in 1916, Ruth Alice Burton in 1921, and **Sylva Annette Cook** in 1928 {s}. With Sylva he had Jane (1929) and **[Kenneth Lyle](#person-KLH)** (1931–2020), who served as a Marine corporal in Korea {f}{v}. When the marriage broke up, Jane stayed with Lyle and Kenneth went to an orphanage {f}{s}. His first cousin **Hilda Hutchinson** married into the Eaton family {f}: Marguerite Hilda Hutchinson of Rochester married Mark Ainsley Eaton in Los Angeles in 1917 {s}.",
+    "Born 9 Feb 1891 at Greece, outside Rochester, New York, son of Albert Hutchinson, from England, and Nellie Chittenden {s}. He married three times. His first wife, **[Irene Hettinger](#person-IHE)**, a Kodak worker like him, married him in 1916 and died in December 1918, aged 20 {v}. His second marriage, to **[Ruth Alice Burton](#person-RBU)** in 1921, was annulled {v}. In 1928 he married **[Sylva Annette Cook](#person-SYC)** {v}. With Sylva he had Jane (1929) and **[Kenneth Lyle](#person-KLH)** (1931–2020), who served as a Marine corporal in Korea {f}{v}. When the marriage broke up, Jane stayed with Lyle and Kenneth went to an orphanage {f}{s}. His first cousin **Hilda Hutchinson** married into the Eaton family {f}: Marguerite Hilda Hutchinson of Rochester married Mark Ainsley Eaton in Los Angeles in 1917 {s}.",
     "## Kodak years",
-    "At 19, in 1910, he was living with his widowed mother at Greece and working as a **trimmer in a casket factory** {v}. By 1917 he was working for **Eastman Kodak** in Rochester, the world's biggest photographic company, as a shipper in the **Velox** department, which made photographic printing paper. He lived at 504 Lewiston Avenue, Rochester, and his mother and his wife depended on him {v}. In 1920, widowed, he owned the Lewiston Avenue house and was a **film coater at Kodak** {v}. He was a keen photographer himself: he took many photographs, and hundreds of them survive with Ken {f}.",
+    "At 19, in 1910, he was living with his widowed mother at Greece and working as a **trimmer in a casket factory** {v}. By 1917 he was working for **Eastman Kodak** in Rochester, the world's biggest photographic company, as a shipper in the **Velox** department, which made photographic printing paper. He lived at 504 Lewiston Avenue, Rochester, and his mother and his wife depended on him {v}. His draft card describes him as tall and slender, with brown eyes and brown hair {v}. In 1920, widowed, he owned the Lewiston Avenue house and was a **film coater at Kodak** {v}. He was a keen photographer himself: he took many photographs, and hundreds of them survive with Ken {f}.",
     "In 1928 he was managing a gas or service station at **Sayre, Pennsylvania**, where Sylva's family lived. Sylva, 21, was also a Kodak employee {v}. In 1930 he rented 1382 Titus Avenue, Irondequoit, and was **proprietor of a gas station** {v}. In 1931 he bought property in Monroe County {v}, probably 18 Castleton Road, where the family spent Christmas 1931 {l}.",
     "## Later years",
     " In 1940 he was divorced, lodging at New Hyde Park, Long Island, with Patricia, 11, and working as a **postal clerk for the U.S. Post Office** {v}. In 1942 he lived at 241-32 86th Road, Bellerose, Queens, and worked at the **Air Corps supply warehouse at Mitchel Field**, the big Army Air Forces base on Long Island {v}. Family memory says he was a photographer and also worked at a hospital {f}; those jobs are not yet found in the records.",
@@ -3738,6 +3740,16 @@
      "l",
      "FamilySearch tree PNTH-YD9",
      "https://www.familysearch.org/tree/person/details/PNTH-YD9"
+    ],
+    [
+     "v",
+     "First marriage, to Irene Hettinger, 11 Jul 1916 (FamilySearch)",
+     "https://www.familysearch.org/ark:/61903/1:1:XVPT-R4L"
+    ],
+    [
+     "v",
+     "Second marriage, to Ruth Alice Burton, 14 Sep 1921 (FamilySearch)",
+     "https://www.familysearch.org/ark:/61903/1:1:KZ9Q-3GY"
     ]
    ],
    "media": [],
@@ -4183,6 +4195,150 @@
    "lead": false,
    "line": false,
    "summary": null
+  },
+  {
+   "id": "IHE",
+   "name": "Irene Caroline Hettinger",
+   "surname": "Hettinger",
+   "sex": "F",
+   "living": false,
+   "direct": false,
+   "relation": "wife of Ken's great-grandfather",
+   "famc": [],
+   "fams": [
+    "FX6"
+   ],
+   "born": 1898,
+   "died": 1918,
+   "events": {
+    "birt": {
+     "date": "15 Apr 1898",
+     "place": "Rochester, Monroe County, New York, USA",
+     "note": "Find a Grave 151247568; April 1898 in the 1900 US census",
+     "url": "https://www.findagrave.com/memorial/151247568",
+     "status": "v"
+    },
+    "deat": {
+     "date": "13 Dec 1918",
+     "place": "63 Doran Street, Rochester, New York, USA",
+     "note": "New York State Death Index; newspaper death notice on Find a Grave",
+     "url": "https://www.familysearch.org/ark:/61903/1:1:QGP6-TFCP",
+     "status": "v"
+    },
+    "buri": {
+     "date": "Dec 1918",
+     "place": "Mount Hope Cemetery, Rochester, New York, USA",
+     "note": "Single Grave BB, row 164, grave 43. Find a Grave 151247568",
+     "url": "https://www.findagrave.com/memorial/151247568",
+     "status": "v"
+    }
+   },
+   "summary": "",
+   "known_as": "Lyle Hutchinson's first wife, who died at 20",
+   "work": [
+    "Eastman Kodak, Rochester, 1916 {v}"
+   ],
+   "death": "Died on Friday night, 13 Dec 1918, at the family home, 63 Doran Street, Rochester, aged 20 {v}. Neither the notice nor the index gives a cause. The great influenza epidemic reached Rochester that September, and cases rose again in early to mid-December, so flu is possible but unproven {l}. Her funeral was on the Monday afternoon at Ryan & McIntee's undertaking parlours, 196 Main Street West, and she was buried in Mount Hope Cemetery {v}. Her small stone reads \"IRENE C. / WIFE OF / L. V. HUTCHINSON / 1898 – 1918\" {v}.",
+   "story": [
+    "Irene was born in Rochester on 15 Apr 1898, the elder daughter of Joseph G. Hettinger and Lena (Madeline) Diehl {v}. She grew up in the city with her sister Cora and brother Joseph {v}.",
+    "At 18 she was living at 284 Driving Park Avenue and working at **Kodak**, and so was **[Lyle Hutchinson](#person-LYH)**, who was 25 {v}. They probably met there {l}. They married in Rochester on 11 Jul 1916 {v}.",
+    "They had less than two and a half years together. Her death notice names her husband, her parents, her sister and her brother, and no children {v}. The 1920 census shows Lyle as a widower, back with his mother {v}."
+   ],
+   "sources": [
+    [
+     "v",
+     "Marriage register, Rochester, 11 Jul 1916, no. 4314 (FamilySearch)",
+     "https://www.familysearch.org/ark:/61903/1:1:XVPT-R4L"
+    ],
+    [
+     "v",
+     "Headstone and newspaper death notice: Find a Grave 151247568",
+     "https://www.findagrave.com/memorial/151247568"
+    ],
+    [
+     "v",
+     "New York State Death Index, 13 Dec 1918 (FamilySearch)",
+     "https://www.familysearch.org/ark:/61903/1:1:QGP6-TFCP"
+    ],
+    [
+     "v",
+     "1910 US census, Rochester, Ward 14 (FamilySearch)",
+     "https://www.familysearch.org/ark:/61903/1:1:M5MV-CHD"
+    ],
+    [
+     "v",
+     "1900 US census, Rochester (FamilySearch)",
+     "https://www.familysearch.org/ark:/61903/1:1:MSJQ-PR7"
+    ],
+    [
+     "l",
+     "The 1918 influenza epidemic in Rochester (Influenza Encyclopedia)",
+     "https://www.influenzaarchive.org/cities/city-rochester.html"
+    ]
+   ],
+   "media": [],
+   "chapters": [],
+   "dates": "1898–1918",
+   "lead": false,
+   "line": false
+  },
+  {
+   "id": "RBU",
+   "name": "Ruth Alice Burton",
+   "surname": "Burton",
+   "sex": "F",
+   "living": false,
+   "direct": false,
+   "relation": "wife of Ken's great-grandfather",
+   "famc": [],
+   "fams": [
+    "FX7"
+   ],
+   "born": 1894,
+   "died": null,
+   "events": {
+    "birt": {
+     "date": "Mar 1894",
+     "place": "Auburn, Cayuga County, New York, USA",
+     "note": "Month from the 1900 US census index; Auburn from her 1921 marriage licence",
+     "url": "https://www.familysearch.org/ark:/61903/1:1:KZ9Q-3GY",
+     "status": "v"
+    }
+   },
+   "summary": "",
+   "known_as": "Lyle Hutchinson's second wife; the marriage was annulled",
+   "work": [
+    "Saleslady, Rochester, 1921 {v}"
+   ],
+   "death": "",
+   "story": [
+    "Ruth was born at Auburn, New York, in 1894, the daughter of Bion Burton and Luella Rowe {v}. She was still at home in Auburn with her parents in 1920 {v}.",
+    "In September 1921 she was 27, a **saleslady** living at 438 Flower City Park, Rochester {v}. She married **[Lyle Hutchinson](#person-LYH)**, a widower of 30 who worked at Kodak, in Rochester on 14 Sep 1921. The Rev. Albert W. Beaven married them, and they planned to live at Lyle's home, 584 Lewiston Avenue {v}.",
+    "The marriage was **annulled**. When Lyle married Sylva in 1928 he told the clerk that his first wife was dead and his second marriage annulled, with annulment papers dated 9 Apr 1927 at Binghamton, New York {v}. The reason is not known. No children have been found.",
+    "Ruth married again: a Ruth Alice Burton with the same parents married **Paul Davis Brink** in Cayuga County on 15 Jan 1927 {v}. That is about three months before the date Lyle gave for the annulment papers, and the records seen so far don't explain why {l}. By 1940 a Paul Brink of the right age in Cayuga County had a wife named Edith, so that marriage may have ended too {l}. Ruth's later life and death have not been found."
+   ],
+   "sources": [
+    [
+     "v",
+     "Marriage register, Rochester, 14 Sep 1921 (FamilySearch)",
+     "https://www.familysearch.org/ark:/61903/1:1:KZ9Q-3GY"
+    ],
+    [
+     "v",
+     "Annulment noted on Lyle's marriage licence, Livonia, 17 Jul 1928 (FamilySearch)",
+     "https://www.familysearch.org/ark:/61903/1:1:V6HZ-PWL"
+    ],
+    [
+     "v",
+     "Marriage to Paul Davis Brink, Cayuga County, 15 Jan 1927 (FamilySearch)",
+     "https://www.familysearch.org/ark:/61903/1:1:Q2CL-23KG"
+    ]
+   ],
+   "media": [],
+   "chapters": [],
+   "dates": "born 1894",
+   "lead": false,
+   "line": false
   }
  ],
  "families": [
@@ -4606,6 +4762,32 @@
     "place": "",
     "note": "",
     "url": ""
+   }
+  },
+  {
+   "id": "FX6",
+   "husb": "LYH",
+   "wife": "IHE",
+   "chil": [],
+   "cs": {},
+   "marr": {
+    "date": "11 Jul 1916",
+    "place": "Rochester, New York, USA",
+    "note": "Verified: Monroe County marriage register, no. 4314",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:XVPT-R4L"
+   }
+  },
+  {
+   "id": "FX7",
+   "husb": "LYH",
+   "wife": "RBU",
+   "chil": [],
+   "cs": {},
+   "marr": {
+    "date": "14 Sep 1921",
+    "place": "Rochester, New York, USA",
+    "note": "Verified: Monroe County marriage register. Later annulled",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:KZ9Q-3GY"
    }
   },
   {
