@@ -32,6 +32,10 @@
   "u-JK-photo-mxhqifxi.jpg": {
    "alt": "Photo of William John \"Jack\" Hopkins",
    "caption": ""
+  },
+  "u-PJ-photo-my05j299.jpg": {
+   "alt": "Photo of Patricia Jane Hutchinson",
+   "caption": ""
   }
  },
  "media": {
@@ -44,6 +48,9 @@
   "JK": [
    "u-JK-photo-mxhqhbbd.jpg",
    "u-JK-photo-mxhqifxi.jpg"
+  ],
+  "PJ": [
+   "u-PJ-photo-my05j299.jpg"
   ]
  },
  "story": {
@@ -56,6 +63,9 @@
   "JK": [
    "u-JK-photo-mxhqhbbd.jpg",
    "u-JK-photo-mxhqifxi.jpg"
+  ],
+  "PJ": [
+   "u-PJ-photo-my05j299.jpg"
   ]
  }
 }
