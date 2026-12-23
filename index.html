@@ -381,7 +381,7 @@ function openSettings(){
   <p style="margin:0 0 10px;color:var(--mute);font-size:14.5px">The tree opens on <b style="color:var(--ink)">${esc(P[home()].name)}</b>. To change it, open someone's details and tap "Make home person".</p>
   ${homeId?`<div class="opts"><button id="rh">Reset to default</button></div>`:''}
   <h3 style="font-size:15px;margin:6px 0 10px">Adding pictures (Ken only)</h3>
-  ${ghTok?`<p style="margin:0 0 10px;color:var(--mute);font-size:14.5px">Editing is on for this device. Open anyone's profile to add or change their pictures.</p><div class="opts"><button id="edoff">Turn off editing</button></div>`:`<p style="margin:0 0 10px;color:var(--mute);font-size:14.5px">Paste your GitHub key to add profile pictures and photos from this device.</p><label class="fld">GitHub key<input type="password" id="tok" autocomplete="off"></label><div class="opts"><button id="edon">Turn on editing</button></div><p class="edmsg" id="tokmsg"></p>`}
+  ${keyBad?`<p style="margin:0 0 10px;color:var(--mute);font-size:14.5px">The GitHub key on this device no longer works (it has probably expired). Turn editing off, then paste a new key.</p>`:""}${ghTok?`<p style="margin:0 0 10px;color:var(--mute);font-size:14.5px">Editing is on for this device. Open anyone's profile to add or change their pictures.</p><div class="opts"><button id="edoff">Turn off editing</button></div>`:`<p style="margin:0 0 10px;color:var(--mute);font-size:14.5px">Paste your GitHub key to add profile pictures and photos from this device.</p><label class="fld">GitHub key<input type="password" id="tok" autocomplete="off"></label><div class="opts"><button id="edon">Turn on editing</button></div><p class="edmsg" id="tokmsg"></p>`}
   <p class="key">Settings are saved on this device.</p>`;
   $('ovSet').classList.add('on');
   $('sx').onclick=()=>$('ovSet').classList.remove('on');
@@ -390,10 +390,7 @@ function openSettings(){
   $('setBody').querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{avStyle=b.dataset.a;store.set('hf-avatar',avStyle);redraw();openSettings()});
   const rh=$('rh');if(rh)rh.onclick=()=>{homeId='';store.set('hf-home','');openSettings()};
   const eo=$('edoff');if(eo)eo.onclick=()=>{ghTok='';store.set('hf-gh','');openSettings();route()};
-  const en=$('edon');if(en)en.onclick=async()=>{const t=$('tok').value.trim();if(!t)return;$('tokmsg').className='edmsg';$('tokmsg').textContent='Checking the key...';
-    try{const r=await fetch('https://api.github.com/repos/'+REPO,{headers:{Authorization:'Bearer '+t,Accept:'application/vnd.github+json'}});const j=await r.json();
-      if(!r.ok||!j.permissions?.push)throw new Error(r.ok?'This key can read the app but cannot save to it. Give it Contents: Read and write.':'GitHub did not accept this key.');
-      ghTok=t;store.set('hf-gh',t);await loadEdits();openSettings();route()}catch(e){$('tokmsg').className='edmsg err';$('tokmsg').textContent=e.message}};
+  const en=$('edon');if(en)en.onclick=()=>turnOnEditing(()=>{openSettings();route()});
 }
 $('b-set').onclick=openSettings;
 document.querySelectorAll('.ov').forEach(o=>o.addEventListener('click',e=>{if(e.target===o)o.classList.remove('on')}));
@@ -797,7 +794,7 @@ $('sres').addEventListener('click',e=>{const a=e.target.closest('a');if(a){$('ov
    Saved straight to the GitHub repo: pictures go in img/, and edits.json records who they belong to.
    edits.json is laid over data.json when the app loads, so rebuilding data.json never loses them. */
 const REPO='kenjhop-gif/hopkins-family';
-let ghTok=store.get('hf-gh','');
+let ghTok=store.get('hf-gh',''),keyBad=false;
 let EDITS={};const LOCAL={};
 const imgSrc=f=>LOCAL[f]||'img/'+f;
 // The public site can take a while to publish new pictures, so read them straight from GitHub until it does
@@ -807,7 +804,8 @@ const b64=t=>btoa(unescape(encodeURIComponent(t))),unb64=t=>decodeURIComponent(e
 async function gh(path,opt={}){
   const r=await fetch('https://api.github.com/repos/'+REPO+'/contents/'+path+(opt.method?'':'?t='+Date.now()),{method:opt.method||'GET',body:opt.body,cache:'no-store',headers:{Authorization:'Bearer '+ghTok,Accept:'application/vnd.github+json'}});
   if(r.status===404&&!opt.method)return null;
-  if(!r.ok){const e=new Error(r.status===401?'GitHub did not accept the key. Turn editing off and on again in Settings.':'GitHub said '+r.status+'. Please try again.');e.status=r.status;throw e}
+  if(r.status===401)keyBad=true;
+  if(!r.ok){const e=new Error(r.status===401?'Your GitHub key no longer works (it has probably expired). Close this and tap the button again to paste a new key.':r.status===403?'GitHub refused to save. The key may not have Contents: Read and write for this app.':'GitHub said '+r.status+'. Please try again.');e.status=r.status;throw e}
   return r.json();
 }
 function applyEdits(){
@@ -829,7 +827,8 @@ function syncNote(){if(document.getElementById('syncNote'))return;const d=docume
   d.querySelector('button').onclick=()=>d.remove();document.body.appendChild(d)}
 async function loadEdits(){
   try{
-    if(ghTok){const j=await gh('edits.json');EDITS=j?JSON.parse(unb64(j.content)):{};LIVE=true}
+    let j;if(ghTok&&!keyBad)try{j=await gh('edits.json')}catch(e){j=undefined}
+    if(j!==undefined){EDITS=j?JSON.parse(unb64(j.content)):{};LIVE=true}
     else{let r=await fetch(RAW+'edits.json?t='+Math.floor(Date.now()/60000),{cache:'no-cache'}).catch(()=>null);
       if(r?.ok)LIVE=true;else r=await fetch('edits.json',{cache:'no-cache'});EDITS=r.ok?await r.json():{}}
   }catch(e){EDITS=EDITS||{}}
@@ -854,7 +853,25 @@ function shrink(file,square){return new Promise((res,rej)=>{
   im.onerror=()=>rej(new Error('That file could not be opened as a picture. Try a JPEG or PNG.'));im.src=u})}
 const slug=t=>t.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,30)||'photo';
 async function upload(dataUrl,name,msg){await gh('img/'+name,{method:'PUT',body:JSON.stringify({message:msg,content:dataUrl.split(',')[1]})});LOCAL[name]=dataUrl}
+// Checks the GitHub key typed in #tok, saves it on this device, then runs next()
+async function turnOnEditing(next){const t=$('tok').value.trim();if(!t)return;$('tokmsg').className='edmsg';$('tokmsg').textContent='Checking the key...';
+  try{const r=await fetch('https://api.github.com/repos/'+REPO,{headers:{Authorization:'Bearer '+t,Accept:'application/vnd.github+json'}}).catch(()=>{throw new Error("This copy of the app can't reach GitHub. Open the live app to add pictures.")});const j=await r.json();
+    if(!r.ok||!j.permissions?.push)throw new Error(r.ok?'This key can read the app but cannot save to it. Give it Contents: Read and write.':'GitHub did not accept this key. Check it was copied in full, or make a new one.');
+    ghTok=t;keyBad=false;store.set('hf-gh',t);await loadEdits();next()}catch(e){$('tokmsg').className='edmsg err';$('tokmsg').textContent=e.message}}
+const KEY_URL='https://github.com/settings/personal-access-tokens/new';
+// Shown instead of the picture dialog when this device has no working GitHub key, or this copy can't reach GitHub
+function setupDialog(id,kind,inStory){
+  const away=!LIVE&&!/github\.io$/.test(location.hostname);
+  $('edBody').innerHTML=`<button class="x" id="ex" aria-label="Close" style="position:relative;float:right">${ic('x')}</button><h2>Adding pictures</h2>`+(away?
+  `<p style="margin:0 0 12px">Pictures can't be added in this copy of the app because it can't reach GitHub, where the pictures are kept.</p><p style="margin:0 0 12px"><a href="${LIVE_URL}#person-${esc(id)}" target="_blank" rel="noopener">Open this person in the live app</a> and add the picture there. It will then show on every device.</p>`:
+  `<p style="margin:0 0 12px">${keyBad?'The GitHub key saved on this device no longer works. It has probably expired. Paste a new key to carry on.':'This device is not set up for adding pictures yet. Paste your GitHub key once and it stays saved on this device.'}</p>
+  <label class="fld">GitHub key<input type="password" id="tok" autocomplete="off"></label><div class="btns"><button class="btn p" id="edon">Turn on editing</button></div><p class="edmsg" id="tokmsg"></p>
+  <p class="key">Need a key? <a href="${KEY_URL}" target="_blank" rel="noopener">Make one on GitHub</a>: choose the hopkins-family repository, give it Contents: Read and write, and pick a long expiry date.</p>`);
+  $('ovEd').classList.add('on');$('ex').onclick=()=>$('ovEd').classList.remove('on');
+  const en=$('edon');if(en)en.onclick=()=>turnOnEditing(()=>{route();editDialog(id,kind,inStory)});
+}
 function editDialog(id,kind,inStory){
+  if(!ghTok||keyBad)return setupDialog(id,kind,inStory);
   const p=P[id],pp=kind==='pp';let data=null;
   $('edBody').innerHTML=`<button class="x" id="ex" aria-label="Close" style="position:relative;float:right">${ic('x')}</button><h2>${pp?'Profile picture':'Add a photo'}</h2>
   <p style="margin:0 0 12px;color:var(--mute);font-size:14.5px">${esc(p.name)}</p>
@@ -889,7 +906,7 @@ function personPage(id){
   const p=P[id];if(!p||p.living){go('tree-'+id);return}
   const nsrc=p.sources.length+Object.values(p.events).filter(e=>e.url).length;
   let h=`<div class="hero ${p.sex}"><div class="wrap"><a class="back" href="#tree-${esc(id)}">${ic('left')} Back to tree</a>
-  <div class="who">${ph(p)}<div><h1 class="ptitle">${esc(p.name)}</h1><span class="chip ${p.lead?'lead':''}">${esc(relText(p))}</span>${ghTok?`<div class="edbar"><button class="btn" data-ed="pp">${p.photo?'Change':'Add'} profile picture</button></div>`:''}</div></div>
+  <div class="who">${ph(p)}<div><h1 class="ptitle">${esc(p.name)}</h1><span class="chip ${p.lead?'lead':''}">${esc(relText(p))}</span>${true?`<div class="edbar"><button class="btn" data-ed="pp">${p.photo?'Change':'Add'} profile picture</button></div>`:''}</div></div>
   <div class="stats"><div class="stat"><small>Lived</small><b>${esc(yrs(p)||'Unknown')}</b></div><div class="stat"><small>Sources</small><b>${nsrc}</b></div><div class="stat"><small>Photos</small><b>${p.media.length}</b></div></div>`;
   const tabs=[['about','About'],['family','Family'],['sources','Sources'],['photos','Photos']];
   h+=`<div class="tabs" role="tablist">${tabs.map(([k,l])=>`<button data-tab="${k}" class="${ptab===k?'on':''}" role="tab">${l}</button>`).join('')}</div></div></div><div class="wrap">`;
@@ -925,7 +942,7 @@ function personPage(id){
     h+=`<p class="key">${bd('v')} a record says it directly. ${bd('s')} several records point to it. ${bd('l')} a single clue or family tradition.</p></div>`;
   }else{
     const mine=EDITS.media?.[id]||[];
-    h+=`<div class="card">`+(ghTok?`<div class="edbar" style="margin:0 0 12px"><button class="btn" data-ed="photo">${ic('plus')} Add a photo</button></div>`:'')+(p.media.length?`<div class="grid">${p.media.map(m=>`<div><button data-lb="${esc(m)}"><img src="${esc(imgSrc(m))}" alt="${esc(CAP[m]?.alt||'')}" loading="lazy"><span>${esc(CAP[m]?.alt||'')}</span></button>${ghTok&&mine.includes(m)?`<button class="rm" data-rm="${esc(m)}">Remove</button>`:''}</div>`).join('')}</div>`:`<p class="empty" style="margin-top:14px">No photos or documents yet.</p>`)+`</div>`;
+    h+=`<div class="card">`+(true?`<div class="edbar" style="margin:0 0 12px"><button class="btn" data-ed="photo">${ic('plus')} Add a photo</button></div>`:'')+(p.media.length?`<div class="grid">${p.media.map(m=>`<div><button data-lb="${esc(m)}"><img src="${esc(imgSrc(m))}" alt="${esc(CAP[m]?.alt||'')}" loading="lazy"><span>${esc(CAP[m]?.alt||'')}</span></button>${ghTok&&mine.includes(m)?`<button class="rm" data-rm="${esc(m)}">Remove</button>`:''}</div>`).join('')}</div>`:`<p class="empty" style="margin-top:14px">No photos or documents yet.</p>`)+`</div>`;
   }
   $('personV').innerHTML=h+'</div>';
   $('personV').querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{ptab=b.dataset.tab;personPage(id)});
