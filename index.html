@@ -263,6 +263,7 @@ button.x{position:absolute;right:14px;top:14px;width:38px;height:38px;border-rad
 .src li+li{border-top:1px solid var(--line)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin-top:16px}
 .grid button{border:1px solid var(--line);border-radius:12px;padding:0;background:var(--soft);overflow:hidden;text-align:left}
+.grid a.srcph{display:block;border:1px solid var(--line);border-radius:12px;background:var(--soft);overflow:hidden;text-decoration:none;flex:1}
 .grid img{width:100%;height:150px;object-fit:cover;object-position:top;display:block}
 .grid span{display:block;padding:8px 10px;font-size:12.5px;color:var(--mute);line-height:1.35}
 figure{margin:16px 0}
@@ -771,12 +772,18 @@ function closePanel(){panel.classList.remove('open');sel=null;stage.querySelecto
 let SRC={};const srcP=fetch('sources.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
 const unesc=u=>u.replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>');
 function xlink(u,label){const k=unesc(u);return SRC[k]?`<a href="${u}" target="_blank" rel="noopener" data-src="${u}">${label}</a><a class="svtag" href="${u}" data-src="${u}" title="Open the saved copy">saved copy</a>`:`<a href="${u}" target="_blank" rel="noopener">${label}</a>`}
-function openSrc(u){const r=SRC[u];if(!r)return false;$('svt').textContent=r.title||'Saved copy';$('svo').href=u;
+function openSrc(u,only){const r=SRC[u];if(!r)return false;$('svt').textContent=r.title||'Saved copy';$('svo').href=u;
   const b=$('svb');b.scrollTop=0;
-  if(r.kind==='image')b.innerHTML=r.files.map((f,i)=>`<figure><img src="sources/${encodeURI(f)}" alt="${esc((r.captions||[])[i]||r.title||'')}"><figcaption>${esc((r.captions||[])[i]||'')}</figcaption></figure>`).join('')+`<p class="svnote">Saved from ${esc(r.site||'the archive')} on ${esc(r.saved||'')}. Pinch or zoom to read the small print.</p>`;
+  const imgs=r.kind==='image'?r.files:only!=null&&r.images?r.images:null;
+  if(imgs)b.innerHTML=imgs.map((f,i)=>only!=null&&i!==+only?'':`<figure><img src="sources/${encodeURI(f)}" alt="${esc((r.captions||[])[i]||r.title||'')}"><figcaption>${esc((r.captions||[])[i]||'')}</figcaption></figure>`).join('')+`<p class="svnote">Saved from ${esc(r.site||'the archive')} on ${esc(r.saved||'')}. Pinch or zoom to read the small print.</p>`;
   else b.innerHTML=`<iframe src="sources/${encodeURI(r.files[0])}" title="${esc(r.title||'Saved copy')}"></iframe>`;
   $('sv').classList.add('on');return true}
-document.addEventListener('click',e=>{const a=e.target.closest('[data-src]');if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;if(openSrc(unesc(a.dataset.src)))e.preventDefault()});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-src]');if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;if(openSrc(unesc(a.dataset.src),a.dataset.i))e.preventDefault()});
+/* source images that belong to a person: any saved page image behind a link in their record or story */
+function srcImgs(p){const seen=new Set(),out=[];const txt=JSON.stringify({s:p.sources,e:p.events,st:p.story,d:p.death,w:p.work,su:p.summary});
+  for(const m of txt.matchAll(/https?:\/\/[^\s"\\)\]]+/g)){const u=m[0].replace(/[.,;]+$/,'');const r=SRC[u];const im=r&&(r.kind==='image'?r.files:r.images);if(!im||!im.length||seen.has(u))continue;seen.add(u);
+    im.forEach((f,i)=>out.push({u,f,i,cap:(r.captions||[])[i]||'',title:r.title||''}))}
+  return out}
 $('svx').onclick=()=>{$('sv').classList.remove('on');$('svb').innerHTML=''};
 
 /* ---------- lightbox ---------- */
@@ -882,7 +889,7 @@ function personPage(id){
   const nsrc=p.sources.length+Object.values(p.events).filter(e=>e.url).length;
   let h=`<div class="hero ${p.sex}"><div class="wrap"><a class="back" href="#tree-${esc(id)}">${ic('left')} Back to tree</a>
   <div class="who">${ph(p)}<div><h1 class="ptitle">${esc(p.name)}</h1><span class="chip ${p.lead?'lead':''}">${esc(relText(p))}</span>${ghTok?`<div class="edbar"><button class="btn" data-ed="pp">${p.photo?'Change':'Add'} profile picture</button></div>`:''}</div></div>
-  <div class="stats"><div class="stat"><small>Lived</small><b>${esc(yrs(p)||'Unknown')}</b></div><div class="stat"><small>Sources</small><b>${nsrc}</b></div><div class="stat"><small>Photos</small><b>${p.media.length}</b></div></div>`;
+  <div class="stats"><div class="stat"><small>Lived</small><b>${esc(yrs(p)||'Unknown')}</b></div><div class="stat"><small>Sources</small><b>${nsrc}</b></div><div class="stat"><small>Photos</small><b>${p.media.length+srcImgs(p).length}</b></div></div>`;
   const tabs=[['about','About'],['family','Family'],['sources','Sources'],['photos','Photos']];
   h+=`<div class="tabs" role="tablist">${tabs.map(([k,l])=>`<button data-tab="${k}" class="${ptab===k?'on':''}" role="tab">${l}</button>`).join('')}</div></div></div><div class="wrap">`;
   if(ptab==='about'){
@@ -916,8 +923,9 @@ function personPage(id){
     h+=`<div class="card">`+(all.length?`<ul class="src">${all.map(([s,t,u])=>`<li>${bd(s)}<span>${u?xlink(esc(u),esc(t)):esc(t)}</span></li>`).join('')}</ul>`:`<p class="empty" style="margin-top:14px">No sources listed yet.</p>`);
     h+=`<p class="key">${bd('v')} a record says it directly. ${bd('s')} several records point to it. ${bd('l')} a single clue or family tradition.</p></div>`;
   }else{
-    const mine=EDITS.media?.[id]||[];
-    h+=`<div class="card">`+(ghTok?`<div class="edbar" style="margin:0 0 12px"><button class="btn" data-ed="photo">${ic('plus')} Add a photo</button></div>`:'')+(p.media.length?`<div class="grid">${p.media.map(m=>`<div><button data-lb="${esc(m)}"><img src="${esc(imgSrc(m))}" alt="${esc(CAP[m]?.alt||'')}" loading="lazy"><span>${esc(CAP[m]?.alt||'')}</span></button>${ghTok&&mine.includes(m)?`<button class="rm" data-rm="${esc(m)}">Remove</button>`:''}</div>`).join('')}</div>`:`<p class="empty" style="margin-top:14px">No photos or documents yet.</p>`)+`</div>`;
+    const mine=EDITS.media?.[id]||[],si=srcImgs(p);
+    if(p.media.length||!si.length||ghTok)h+=`<div class="card">`+(ghTok?`<div class="edbar" style="margin:0 0 12px"><button class="btn" data-ed="photo">${ic('plus')} Add a photo</button></div>`:'')+(p.media.length?`<div class="grid">${p.media.map(m=>`<div><button data-lb="${esc(m)}"><img src="${esc(imgSrc(m))}" alt="${esc(CAP[m]?.alt||'')}" loading="lazy"><span>${esc(CAP[m]?.alt||'')}</span></button>${ghTok&&mine.includes(m)?`<button class="rm" data-rm="${esc(m)}">Remove</button>`:''}</div>`).join('')}</div>`:si.length?'':`<p class="empty" style="margin-top:14px">No photos or documents yet.</p>`)+`</div>`;
+    if(si.length)h+=`<div class="card"><h3>From the records</h3><p class="key" style="margin:0 0 10px">Original pages and photos behind ${p.sex==='F'?'her':p.sex==='M'?'his':'their'} sources. Tap one to see it full size.</p><div class="grid">${si.map(x=>`<div><a href="${esc(x.u)}" data-src="${esc(x.u)}" data-i="${x.i}" class="srcph"><img src="sources/${encodeURI(x.f)}" alt="${esc(x.cap||x.title)}" loading="lazy"><span>${esc(x.title)}</span></a></div>`).join('')}</div></div>`;
   }
   $('personV').innerHTML=h+'</div>';
   $('personV').querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{ptab=b.dataset.tab;personPage(id)});
