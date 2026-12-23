@@ -1,4 +1,25 @@
 {
+ "http://www.willofjehovah.com/Family%20History/_Rowe,%20Melvin%20Books/Hearts%20Content%20Shipwrights/Edition%202/HCS%20Complete%20ed2%20v2%20tes.htm": {
+  "files": [
+   "other-rowe-hcs.html"
+  ],
+  "kind": "page",
+  "title": "Heart's Content Shipwrights, by Melvin Rowe (2nd ed.): the Hopkins passages (excerpt)",
+  "site": "Heart's Content Shipwrights, by Melvin Rowe",
+  "saved": "2026-12-23"
+ },
+ "https://archive.org/details/New_York_State_Marriage_Index_1945_Brides": {
+  "title": "New York State Marriage Index 1945, brides, sheet 464",
+  "site": "Internet Archive (Reclaim The Records)",
+  "captions": [
+   "Sheet no. 464: HUTCHINSON, PATRICIA, Sanford, groom HOPK[ins], 11 Nov, certificate 36613"
+  ],
+  "files": [
+   "ny1945-brides-464.jpg"
+  ],
+  "kind": "image",
+  "saved": "2026-12-23"
+ },
  "https://collections.mun.ca/digital/collection/dailynews/id/128409": {
   "title": "Green's Harbour road work resolution, Daily News, 3 Aug 1939",
   "site": "Memorial University Digital Archives Initiative",
@@ -999,6 +1020,24 @@
    "fs-33SQ-GRZ8-9MJ9.jpg"
   ],
   "kind": "image",
+  "saved": "2026-12-23"
+ },
+ "https://www.warrensfuneralhome.ca/obituary/ellen-nellie-rowe-hopkins": {
+  "files": [
+   "other-warrens-ellen-nellie-rowe-hopkins.html"
+  ],
+  "kind": "page",
+  "title": "Obituary: Ellen (Nellie) Maria Rowe (Hopkins) (1932-2021), Warren's Funeral Home",
+  "site": "Warren's Funeral Home, Dildo",
+  "saved": "2026-12-23"
+ },
+ "https://www.warrensfuneralhome.ca/obituary/joseph-hopkins": {
+  "files": [
+   "other-warrens-joseph-hopkins.html"
+  ],
+  "kind": "page",
+  "title": "Obituary: Joseph Richard Hopkins (1927-2023), Warren's Funeral Home",
+  "site": "Warren's Funeral Home, Dildo",
   "saved": "2026-12-23"
  }
 }
