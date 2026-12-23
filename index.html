@@ -263,7 +263,7 @@ button.x{position:absolute;right:14px;top:14px;width:38px;height:38px;border-rad
 .src li+li{border-top:1px solid var(--line)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin-top:16px}
 .grid button{border:1px solid var(--line);border-radius:12px;padding:0;background:var(--soft);overflow:hidden;text-align:left}
-.grid a.srcph{display:block;border:1px solid var(--line);border-radius:12px;background:var(--soft);overflow:hidden;text-decoration:none;flex:1}
+.grid>div>button[data-srcimg]{width:100%;flex:1}.grid .srclink{display:block;padding:6px 2px 0;font-size:13px;font-weight:600}
 .grid img{width:100%;height:150px;object-fit:cover;object-position:top;display:block}
 .grid span{display:block;padding:8px 10px;font-size:12.5px;color:var(--mute);line-height:1.35}
 figure{margin:16px 0}
@@ -788,6 +788,7 @@ $('svx').onclick=()=>{$('sv').classList.remove('on');$('svb').innerHTML=''};
 
 /* ---------- lightbox ---------- */
 document.addEventListener('click',e=>{const im=e.target.closest('[data-lb]');if(!im)return;const f=im.dataset.lb;$('lbimg').src=imgSrc(f);$('lbimg').alt=CAP[f]?.alt||'';$('lbcap').textContent=CAP[f]?.caption||'';$('lb').classList.add('on');$('lb').scrollTop=0});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-srcimg]');if(!b)return;$('lbimg').src='sources/'+encodeURI(b.dataset.srcimg);$('lbimg').alt=b.dataset.cap||'';$('lbcap').textContent=b.dataset.cap||'';$('lb').classList.add('on');$('lb').scrollTop=0});
 $('lbx').onclick=()=>$('lb').classList.remove('on');
 
 /* ---------- search ---------- */
@@ -925,7 +926,7 @@ function personPage(id){
   }else{
     const mine=EDITS.media?.[id]||[],si=srcImgs(p);
     if(p.media.length||!si.length||ghTok)h+=`<div class="card">`+(ghTok?`<div class="edbar" style="margin:0 0 12px"><button class="btn" data-ed="photo">${ic('plus')} Add a photo</button></div>`:'')+(p.media.length?`<div class="grid">${p.media.map(m=>`<div><button data-lb="${esc(m)}"><img src="${esc(imgSrc(m))}" alt="${esc(CAP[m]?.alt||'')}" loading="lazy"><span>${esc(CAP[m]?.alt||'')}</span></button>${ghTok&&mine.includes(m)?`<button class="rm" data-rm="${esc(m)}">Remove</button>`:''}</div>`).join('')}</div>`:si.length?'':`<p class="empty" style="margin-top:14px">No photos or documents yet.</p>`)+`</div>`;
-    if(si.length)h+=`<div class="card"><h3>From the records</h3><p class="key" style="margin:0 0 10px">Original pages and photos behind ${p.sex==='F'?'her':p.sex==='M'?'his':'their'} sources. Tap one to see it full size.</p><div class="grid">${si.map(x=>`<div><a href="${esc(x.u)}" data-src="${esc(x.u)}" data-i="${x.i}" class="srcph"><img src="sources/${encodeURI(x.f)}" alt="${esc(x.cap||x.title)}" loading="lazy"><span>${esc(x.title)}</span></a></div>`).join('')}</div></div>`;
+    if(si.length)h+=`<div class="card"><h3>From the records</h3><p class="key" style="margin:0 0 10px">Original pages and photos behind ${p.sex==='F'?'her':p.sex==='M'?'his':'their'} sources. Tap one to see it full size.</p><div class="grid">${si.map(x=>`<div><button data-srcimg="${esc(x.f)}" data-cap="${esc(x.cap||x.title)}"><img src="sources/${encodeURI(x.f)}" alt="${esc(x.cap||x.title)}" loading="lazy"><span>${esc(x.title)}</span></button><a class="srclink" href="${esc(x.u)}" target="_blank" rel="noopener">Original site ↗</a></div>`).join('')}</div></div>`;
   }
   $('personV').innerHTML=h+'</div>';
   $('personV').querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{ptab=b.dataset.tab;personPage(id)});
