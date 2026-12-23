@@ -214,6 +214,9 @@ button.x{position:absolute;right:14px;top:14px;width:38px;height:38px;border-rad
 .opts button.on{background:var(--acc);border-color:var(--acc);color:var(--accink)}
 .lb{position:fixed;inset:0;z-index:60;background:#05080cf0;display:none;overflow:auto;touch-action:pan-x pan-y pinch-zoom}
 .lb.on{display:block}
+.lbz{position:fixed;z-index:2;left:50%;transform:translateX(-50%);top:max(14px,env(safe-area-inset-top));display:flex;gap:6px}
+.lbz button{min-width:44px;height:38px;border:0;border-radius:19px;background:#fff;color:#111;font:700 18px/1 system-ui,sans-serif;padding:0 12px}
+.lb.zoomed img{cursor:grab}.lb.zoomed.drag img{cursor:grabbing}
 .lb img{display:block;max-width:none;width:min(1400px,100%);margin:60px auto 30px}
 .lb button.x{position:fixed;background:#fff;color:#111;border:0;z-index:2;top:max(14px,env(safe-area-inset-top))}
 .lb p{color:#d5dbe3;max-width:800px;margin:0 auto 40px;padding:0 16px;font-size:14px}
@@ -348,7 +351,7 @@ figcaption{font-size:13.5px;color:var(--mute);margin-top:8px;font-family:'Plus J
 <div class="ov" id="ovSet" role="dialog" aria-label="Settings"><div class="dlg" id="setBody"></div></div>
 <div class="ov" id="ovEd" role="dialog" aria-label="Add a picture"><div class="dlg" id="edBody"></div></div>
 <div class="sv" id="sv" role="dialog" aria-label="Saved copy of a source"><div class="svbar"><button class="btn" id="svx" aria-label="Close">×</button><b id="svt"></b><a class="btn" id="svo" target="_blank" rel="noopener">Original website ↗</a></div><div id="svb"></div></div>
-<div class="lb" id="lb"><button class="x" id="lbx" aria-label="Close">×</button><img id="lbimg" alt=""><p id="lbcap"></p></div>
+<div class="lb" id="lb"><button class="x" id="lbx" aria-label="Close">×</button><div class="lbz"><button id="lbm" aria-label="Zoom out">−</button><button id="lbf">Fit</button><button id="lbp" aria-label="Zoom in">+</button></div><img id="lbimg" alt=""><p id="lbcap"></p></div>
 <script>
 {
 const $=id=>document.getElementById(id);
@@ -789,6 +792,22 @@ $('svx').onclick=()=>{$('sv').classList.remove('on');$('svb').innerHTML=''};
 /* ---------- lightbox ---------- */
 document.addEventListener('click',e=>{const im=e.target.closest('[data-lb]');if(!im)return;const f=im.dataset.lb;$('lbimg').src=imgSrc(f);$('lbimg').alt=CAP[f]?.alt||'';$('lbcap').textContent=CAP[f]?.caption||'';$('lb').classList.add('on');$('lb').scrollTop=0});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-srcimg]');if(!b)return;$('lbimg').src='sources/'+encodeURI(b.dataset.srcimg);$('lbimg').alt=b.dataset.cap||'';$('lbcap').textContent=b.dataset.cap||'';$('lb').classList.add('on');$('lb').scrollTop=0});
+/* zoom for the full-screen picture: + / − buttons, double-click or double-tap, ctrl+wheel or trackpad pinch, drag to move */
+let lbZ=1;
+function lbSet(z,cx,cy){const lb=$('lb'),im=$('lbimg');z=Math.max(1,Math.min(8,z));
+  const r=im.getBoundingClientRect();if(cx==null){cx=innerWidth/2;cy=innerHeight/2}
+  const fx=r.width?(cx-r.left)/r.width:.5,fy=r.height?(cy-r.top)/r.height:.5;
+  lbZ=z;im.style.width=z===1?'':Math.round(Math.min(1400,lb.clientWidth)*z)+'px';im.style.margin=z===1?'':'60px 0 30px';
+  lb.classList.toggle('zoomed',z>1);
+  const r2=im.getBoundingClientRect();lb.scrollLeft+=r2.left+fx*r2.width-cx;lb.scrollTop+=r2.top+fy*r2.height-cy}
+$('lbimg').addEventListener('load',()=>lbSet(1));
+$('lbp').onclick=()=>lbSet(lbZ*1.5);$('lbm').onclick=()=>lbSet(lbZ/1.5);$('lbf').onclick=()=>lbSet(1);
+$('lbimg').addEventListener('dblclick',e=>lbSet(lbZ>1?1:3,e.clientX,e.clientY));
+$('lb').addEventListener('wheel',e=>{if(!e.ctrlKey)return;e.preventDefault();lbSet(lbZ*Math.exp(-e.deltaY/200),e.clientX,e.clientY)},{passive:false});
+{let d=null;const lb=$('lb');
+  $('lbimg').addEventListener('pointerdown',e=>{if(lbZ===1||e.pointerType==='touch')return;e.preventDefault();d={x:e.clientX,y:e.clientY,l:lb.scrollLeft,t:lb.scrollTop};lb.classList.add('drag')});
+  addEventListener('pointermove',e=>{if(!d)return;lb.scrollLeft=d.l-(e.clientX-d.x);lb.scrollTop=d.t-(e.clientY-d.y)});
+  addEventListener('pointerup',()=>{d=null;lb.classList.remove('drag')})}
 $('lbx').onclick=()=>$('lb').classList.remove('on');
 
 /* ---------- search ---------- */
