@@ -428,7 +428,7 @@ function block(t){
   if(list)out.push(`<ul>${list.join('')}</ul>`);
   return out.join('');
 }
-const yrs=p=>p.living?'Living':p.dates?p.dates.replace(/ to /g,'–'):(p.born||p.died)?`${p.born??'?'}–${p.died??'?'}`:'';
+const yrs=p=>p.living?(p.maybe?'Private':'Living'):p.dates?p.dates.replace(/ to /g,'–'):(p.born||p.died)?`${p.born??'?'}–${p.died??'?'}`:'';
 const initials=p=>{const w=p.name.replace(/"[^"]*"/g,'').split(/\s+/).filter(Boolean);return((w[0]?.[0]||'')+(w.length>1?w[w.length-1][0]:'')).toUpperCase()};
 const photoOf=p=>!p.living&&p.photo?p.photo:null;
 const ph=(p,cls='')=>{const f=photoOf(p);if(f)return`<span class="ph ${cls}"><img src="${esc(imgSrc(f))}" alt="" loading="lazy"></span>`;return avStyle==='ini'?`<span class="ph ini ${cls}">${esc(initials(p))}</span>`:`<span class="ph ${cls}"><svg><use href="#sil"/></svg></span>`};
@@ -468,6 +468,10 @@ const spouseIn=(f,id)=>P[f.husb===id?f.wife:f.husb]||null;
 const NARROW=innerWidth<600;
 let orient=store.get('hf-orient','v');let showSibs=store.get('hf-sibs','1')==='1';
 const sibsOf=id=>(famcOf(id)?.chil||[]).filter(c=>c!==id).map(c=>P[c]);
+// children of either parent's other marriages
+const halfSibsOf=id=>{const own=famcOf(id);return own?[...new Set(parentsOf(id).filter(Boolean).flatMap(q=>famsOf(q.id)).filter(f=>f!==own).flatMap(f=>f.chil))].filter(c=>c!==id&&!own.chil.includes(c)).map(c=>P[c]):[]};
+const allSibsOf=id=>[...sibsOf(id),...halfSibsOf(id)];
+const sharedParent=(a,b)=>parentsOf(a).find(q=>q&&famsOf(q.id).some(f=>f.chil.includes(b)));
 // sizes: vertical cards are photo-on-top tiles; horizontal cards are rows (photo left, name right)
 const SZ={v:{hb:NARROW?104:118,hd:NARROW?138:148,pw:NARROW?52:58,bb:NARROW?136:156,bd:NARROW?166:180,bp:NARROW?72:84,gap:NARROW?14:22,vg:NARROW?58:66},
           h:{hb:62,hd:NARROW?176:204,pw:42,bb:84,bd:NARROW?210:244,bp:60,gap:12,vg:NARROW?40:52},
@@ -510,12 +514,12 @@ const ORD=['1st','2nd','3rd','4th'];
 const marrWord=p=>{const sps=famsOf(p.id).map(f=>spouseIn(f,p.id)).filter(Boolean);const n=sps.length;if(n<2)return'';const s=sps.every(x=>x.sex==='F')?'wives':sps.every(x=>x.sex==='M')?'husbands':'marriages';return`${n} ${s}`};
 function halfHTML(p,note){
   const mw=note?'':(showAll.has(p.id)?'':marrWord(p));
-  const ns=showSibs&&p.id!==focus&&!inSibRow.has(p.id)?sibsOf(p.id).length:0;
+  const ns=showSibs&&p.id!==focus&&!inSibRow.has(p.id)?allSibsOf(p.id).length:0;
   return `<button class="half ${p.sex} ${p.line?'line':''} ${p.id===sel?'sel':''}" data-id="${esc(p.id)}">${p.line?'<span class="crest" title="Hopkins line">H</span>':''}${p.lead?'<span class="tag">Lead</span>':''}${note?`<span class="mord" title="${esc(note.t)}">${esc(note.s)}</span>`:''}${mw?`<span class="mord more" data-sib="${esc(p.id)}" title="Married more than once. Tap to see all ${esc(mw)} and their children">${esc(mw)}</span>`:''}${ns?`<span class="sib" data-sib="${esc(p.id)}" title="Show ${esc(p.name)}'s brothers and sisters">+${ns}</span>`:''}${fb(p)}${ph(p)}<span class="t"><b>${esc(p.name)}</b><small>${esc(cardYrs(p))}</small></span></button>`;
 }
 let html,paths,inSibRow=new Set(),showAll=new Set(),upIds=new Set(),kidIds=new Set();
 // someone married in whose own parents are recorded but not drawn here: + opens their family (centres the tree on them)
-const fb=p=>isBranch(p.id)&&!upIds.has(p.id)&&!kidIds.has(p.id)&&hasParents(p.id)&&!parentsOf(p.id).some(q=>q?.line)&&!(famcOf(p.id)&&famcOf(p.id)===famcOf(focus))?`<span class="fb" data-sib="${esc(p.id)}" title="Show ${esc(p.name)}'s family">+ ${esc(famName(p.id))}</span>`:'';
+const fb=p=>isBranch(p.id)&&!inSibRow.has(p.id)&&!upIds.has(p.id)&&!kidIds.has(p.id)&&hasParents(p.id)&&!parentsOf(p.id).some(q=>q?.line)&&!(famcOf(p.id)&&famcOf(p.id)===famcOf(focus))?`<span class="fb" data-sib="${esc(p.id)}" title="Show ${esc(p.name)}'s family">+ ${esc(famName(p.id))}</span>`:'';
 function unitAt(people,b,d,big,notes){
   const n=people.length,wb=big?S.bb:n*S.hb,wd=big?S.bd:S.hd,o=BOX(b,d,wb,wd);
   html+=`<div class="unit ${big?'big focus':''} ${people.some(p=>p.lead)?'lead':''}" style="left:${o.l}px;top:${o.t}px">${people.map((q,i)=>halfHTML(q,notes?.[i])).join('')}</div>`;
@@ -546,7 +550,7 @@ function placeParents(id,cb,cd,left){
   rl=r0;
   ps.forEach((q,i)=>{const at=pu.u.indexOf(q);placeParents(q.id,ub+at*S.hb+S.hb/2,ud+S.hd,rl);rl+=ws[i]+S.gap});
 }
-const spNote=(id,i,n)=>{if(n<2)return null;const sp=spouseIn(famsOf(id).filter(f=>spouseIn(f,id))[i],id);const w=sp?.sex==='F'?'wife':sp?.sex==='M'?'husband':'spouse';const f=famsOf(id).filter(f=>spouseIn(f,id))[i];const y=f?.marr?.date?(f.marr.date.match(/\d{4}/)||[''])[0]:'';return{s:`${ORD[i]||(i+1)+'th'} ${w}`,t:`${ORD[i]||(i+1)+'th'} ${w} of ${P[id].name}${y?', married '+(/about/.test(f.marr.date)?'about ':'')+y:''}`}};
+const spNote=(id,i,n)=>{if(n<2)return null;const sp=spouseIn(famsOf(id).filter(f=>spouseIn(f,id))[i],id);const w=sp?.sex==='F'?'wife':sp?.sex==='M'?'husband':'spouse';const f=famsOf(id).filter(f=>spouseIn(f,id))[i];const y=f?.marr?.date?(f.marr.date.match(/\d{4}/)||[''])[0]:'';return{s:`${ORD[i]||(i+1)+'th'} ${w}`,t:`${ORD[i]||(i+1)+'th'} ${w} of ${P[id].name}${y?', married '+((f.marr.date.match(/about|before/)||[''])[0]+' ').trimStart()+y:''}`}};
 // ---- side branches: the main line stays open, everyone else folds behind + and − ----
 let MAIN=new Set(),sideOpen=new Set();
 function computeMain(){MAIN=new Set([...allUp(D.ken),...allDown(D.ken)]);D.people.forEach(p=>{if(p.line||p.direct)MAIN.add(p.id)})}
@@ -627,7 +631,7 @@ function placeKids(pid,pb,pEdge,anchors,spEdge){const fk=packFams(pid,anchors);i
 function layout(){
   setSizes();memo.clear();html='';paths='';showAll=new Set([focus]);
   upIds=new Set();kidIds=new Set();(function up(id){upIds.add(id);visParents(id).forEach(q=>up(q.id))})(focus);
-  const sibKey='s:'+focus,sibFold=isMain(focus)&&!sideOpen.has(sibKey),sibAll=showSibs&&visParents(focus).length?sibsOf(focus):[];
+  const sibKey='s:'+focus,sibFold=isMain(focus)&&!sideOpen.has(sibKey),sibAll=showSibs&&visParents(focus).length?allSibsOf(focus):[];
   inSibRow=new Set([...(sibFold?[]:sibAll.map(x=>x.id)),...famsOf(focus).flatMap(fm=>fm.chil)]);
   const f=P[focus];
   const spouses=famsOf(focus).map(fm=>spouseIn(fm,focus)).filter(Boolean);
@@ -642,13 +646,22 @@ function layout(){
     const mid=S.bd+S.vg/2,d=orient==='v'?S.bd-S.hd:0,edge=d+S.hd;
     // older siblings to the left (or above), keeping birth order around the focus
     // all brothers and sisters to the left (or above), in birth order; spouses stay on the other side
-    const all=famcOf(focus).chil.filter(c=>c!==focus).map(c=>P[c]);
-    let lb=fb-S.gap-all.length*(S.hb+S.gap)+S.gap;const cs=[];
-    const st=[];all.forEach(x=>{unitAt([x],lb,d);cs.push(lb+S.hb/2);st.push(linkStat(x.id)==='l');lb+=S.hb+S.gap});
-    cs.forEach((c,i)=>wire([[c,mid],[c,edge]],st[i]));
-    wire([[Math.min(...cs),mid],[top/2,mid]],st.every(Boolean));
-    if(isMain(focus))sideChip(Math.min(...cs)-S.hb/2-28,d+S.hd/2,focus,sibs.length,'brothers and sisters',sibKey);
-    html+=`<div class="glabel" style="${(()=>{const[x,y]=XY(Math.min(...cs)-S.hb/2,orient==='v'?edge+20:d-4);return`left:${x}px;top:${orient==='v'?y:y-20}px`})()}">Brothers and sisters</div>`;
+    // half-brothers and half-sisters stand in their own group beyond them, not joined to this couple's line
+    const halfs=halfSibsOf(focus),full=sibs.filter(x=>!halfs.includes(x)),step=S.hb+S.gap;
+    const label=(b,s)=>{const[x,y]=XY(b,orient==='v'?edge+20:d-4);html+=`<div class="glabel" style="left:${x}px;top:${orient==='v'?y:y-20}px">${s}</div>`};
+    let lb=fb-full.length*step;const cs=[],st=[];
+    full.forEach((x,i)=>{const b=lb+i*step;unitAt([x],b,d);cs.push(b+S.hb/2);st.push(linkStat(x.id)==='l')});
+    if(full.length){
+      cs.forEach((c,i)=>wire([[c,mid],[c,edge]],st[i]));
+      wire([[Math.min(...cs),mid],[top/2,mid]],st.every(Boolean));
+      label(lb,'Brothers and sisters');
+    }
+    if(halfs.length){
+      lb-=halfs.length*step+(full.length?S.gap*3:S.gap);
+      halfs.forEach((x,i)=>unitAt([x],lb+i*step,d));
+      label(lb,'Half-brothers and half-sisters');
+    }
+    if(isMain(focus))sideChip(lb-(orient==='v'?28:46),d+S.hd/2,focus,sibs.length,'brothers and sisters',sibKey);
   }
   placeParents(focus,top/2,S.bd,0);
   placeKids(focus,top/2,0,famsOf(focus).map(fm=>{const sp=spouseIn(fm,focus);return sp?spAt.get(sp.id):0}),a=>a===0?0:spD);
@@ -750,7 +763,7 @@ function marrRows(id){
 function openPanel(id){
   const p=P[id];
   let h=`<div class="qh ${p.sex}"><button class="x" id="px" aria-label="Close">${ic('x')}</button>${ph(p)}<h2 class="pname">${esc(p.name)}</h2><span class="chip ${p.lead?'lead':''}">${esc(relText(p))}</span><div class="yrs">${esc(yrs(p)||'Dates unknown')}</div></div><div class="pb">`;
-  if(p.living)h+=`<p class="empty" style="margin:0">Living. Details are kept private.</p>`;
+  if(p.living)h+=`<p class="empty" style="margin:0">${esc(p.note||'Living. Details are kept private.')}</p>`;
   else{
     if(p.known_as)h+=`<p style="margin:0 0 14px;font-weight:700">${md(p.known_as)}</p>`;
     h+=`<div class="rows">${evRow('Born','born',p.events.birt)}${marrRows(id)}${evRow('Died','died',p.events.deat)}${evRow('Buried','buried',p.events.buri)}</div>`;
@@ -962,6 +975,8 @@ function personPage(id){
     h+=`<div class="card"><h3>Parents ${linkStat(id)==='l'?bd('l'):''}</h3>`+((fa||mo)?`<ul class="plist">${fa?plink(fa):''}${mo?plink(mo):''}</ul>`:`<p class="empty">Not recorded.</p>`)+`</div>`;
     const sibs=(famcOf(id)?.chil||[]).filter(c=>c!==id).map(c=>P[c]);
     if(sibs.length)h+=`<div class="card"><h3>Brothers and sisters</h3><ul class="plist">${sibs.map(s=>plink(s)).join('')}</ul></div>`;
+    const hs=halfSibsOf(id);
+    if(hs.length)h+=`<div class="card"><h3>Half-brothers and half-sisters</h3><ul class="plist">${hs.map(s=>{const q=sharedParent(id,s.id);return plink(s,q?esc(`Through ${q.name}`):'')}).join('')}</ul></div>`;
     for(const f of famsOf(id)){
       const sp=spouseIn(f,id);
       const mt=f.marr&&(f.marr.date||f.marr.place)?`Married ${[f.marr.date,f.marr.place].filter(Boolean).join(', ')}`:'';
